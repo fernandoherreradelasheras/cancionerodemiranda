@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
@@ -1121,7 +1121,7 @@
                               </note>
                            </supplied>
                         </layer>
-                        <annot plist="#suidu82">Añanadidas las dos últimas notas del compás que son ilegibles en el manuscrito por casusa de la tinta</annot>
+                        <annot plist="#suidu82">Añadidas las dos últimas notas del compás que son ilegibles en el manuscrito por causa de la tinta.</annot>
                      </staff>
                      <staff n="5">
                         <layer n="1">
@@ -1472,6 +1472,7 @@
                      <tie startid="#ndnvyuv" endid="#nz6fbaq"/>
                      <tie startid="#n12jvdx4" endid="#nrg218u"/>
                      <tie startid="#n1tcsb81" endid="#n1et02ke"/>
+                     <tie staff="3" startid="#n1223kf" endid="#nl42f3"/>
                   </measure>
                   <measure n="9">
                      <staff n="1">
@@ -2249,24 +2250,42 @@
                      <staff n="2">
                         <layer n="1">
                            <note xml:id="neyc6c7" dur="2" pname="g" oct="4" facs="#zone-111"/>
-                           <corr xml:id="c9809fk">
-                              <note xml:id="n1c9809fk" dur="1" pname="g" oct="4" facs="#zone-117">
-                                 <verse n="1">
-                                    <syl wordpos="t">ro,</syl>
-                                 </verse>
-                                 <verse n="2">
-                                    <syl wordpos="t">to?,</syl>
-                                 </verse>
-                                 <verse n="3">
-                                    <syl wordpos="t">is,</syl>
-                                 </verse>
-                                 <verse n="4">
-                                    <syl wordpos="t">pre</syl>
-                                 </verse>
-                              </note>
-                           </corr>
+                           <choice xml:id="c98239">
+                              <corr xml:id="c9809fk">
+                                 <note xml:id="n1c9809fk" dur="1" pname="g" oct="4" facs="#zone-117">
+                                    <verse n="1">
+                                       <syl wordpos="t">ro,</syl>
+                                    </verse>
+                                    <verse n="2">
+                                       <syl wordpos="t">to?,</syl>
+                                    </verse>
+                                    <verse n="3">
+                                       <syl wordpos="t">is,</syl>
+                                    </verse>
+                                    <verse n="4">
+                                       <syl wordpos="t">pre</syl>
+                                    </verse>
+                                 </note>
+                              </corr>
+                              <sic xml:id="s29839">
+                                 <note xml:id="n1c9809fksic" dur="1" pname="b" accid="f" oct="4" facs="#zone-117">
+                                    <verse n="1">
+                                       <syl wordpos="t">ro,</syl>
+                                    </verse>
+                                    <verse n="2">
+                                       <syl wordpos="t">to?,</syl>
+                                    </verse>
+                                    <verse n="3">
+                                       <syl wordpos="t">is,</syl>
+                                    </verse>
+                                    <verse n="4">
+                                       <syl wordpos="t">pre</syl>
+                                    </verse>
+                                 </note>
+                              </sic>
+                           </choice>
                         </layer>
-                        <annot plist="#c9809fk">Mi bemol en el original (Si bemol con la transposición). Corregimos para evitar la disonancia con el Fa (Do) del tiple 1º</annot>
+                        <annot plist="#c98239">Mi bemol en el original (Si bemol con la transposición). Corregimos para evitar la disonancia con el Fa (Do) del tiple 1º</annot>
                      </staff>
                      <staff n="3">
                         <layer n="1">
