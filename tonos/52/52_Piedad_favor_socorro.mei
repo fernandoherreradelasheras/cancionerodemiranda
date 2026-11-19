@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
@@ -2167,13 +2167,22 @@
                      </staff>
                      <staff n="3">
                         <layer n="1">
-                           <corr xml:id="corr02_c20" cert="high">
-                              <note xml:id="note_corr02_c20" dur="1" dots="1" pname="c" oct="5" facs="#zone-568">
-                                 <verse n="1">
-                                    <syl wordpos="t">rro!,</syl>
-                                 </verse>
-                              </note>
-                           </corr>
+                           <app xml:id="corr02_c20">
+                              <lem source="#P-Cug_MM234">
+                                 <note xml:id="note_corr02_c20" dur="1" dots="1" pname="c" oct="5" facs="#zone-568">
+                                    <verse n="1">
+                                       <syl wordpos="t">rro!,</syl>
+                                    </verse>
+                                 </note>
+                              </lem>
+                              <rdg source="#P-La_47-VI-11">
+                                 <note dur="1" dots="1" pname="c" accid="s" oct="5">
+                                    <verse n="1">
+                                       <syl wordpos="t">rro!,</syl>
+                                    </verse>
+                                 </note>
+                              </rdg>
+                           </app>
                         </layer>
                         <annot plist="#corr02_c20">El testimonio del CPMHL trae sostenido explícito. Coimbra no tiene sostenido explícito pero 
                         se podría entender que aún aplica el de c. 17. Sin embargo un Do#5 tenido sonaría
@@ -2719,7 +2728,7 @@
                               </verse>
                            </note>
                         </layer>
-                        <annot plist="#ncocm11">Esta es la única voz que canta "ay". La fuente del CPMHL diverge en la nota pedal anterior y en esta con notas breves sobre la misma nota que sostienen la repetición del texto "y es pedir puerto al golfo". Coimbra, que coincide con el CdM en las notas pedal, en su habitual economía de escritura no escribe la letra para esta voz pero se deduce el monosílabo de la imposibilidad humana de cantar un melisma de ocho compases de duración.</annot>
+                        <annot plist="#ncocm11">Esta es la única voz que canta «¡ay!». Coimbra diverge en la nota pedal anterior y en esta: las divide en notas más breves sobre la misma altura, que darían cabida a la repetición del texto «y es pedir puerto al golfo». Como suele, Coimbra escribe la letra en una sola voz y no la trae en esta. El monosílabo se deduce de la imposibilidad de cantar un melisma de ocho compases.</annot>
                      </staff>
                      <staff n="3">
                         <layer n="1">
@@ -3107,7 +3116,7 @@
                      </staff>
                      <staff n="2">
                         <layer n="1">
-                           <note dur="1" dots="1" pname="g" oct="4" facs="#zone-145">
+                           <note xml:id="n52t2m36" dur="1" dots="1" pname="g" accid="s" oct="4" facs="#zone-145">
                               <verse n="1">
                                  <syl wordpos="t">vor,</syl>
                               </verse>
@@ -4065,7 +4074,7 @@
                   <measure n="54">
                      <staff n="1">
                         <layer n="1">
-                           <note dur="2" pname="c" oct="5" facs="#zone-232">
+                           <note xml:id="n52t1m54" dur="2" pname="c" oct="5" facs="#zone-232">
                               <verse n="1">
                                  <syl con="d" wordpos="i">pom</syl>
                               </verse>
@@ -4150,19 +4159,21 @@
                      </staff>
                      <staff n="5">
                         <layer n="1">
-                           <note dur="1" dots="1" pname="f" oct="3" facs="#zone-787"/>
+                           <choice xml:id="ch52g55">
+                              <corr>
+                                 <note xml:id="n52g55a" dur="2" pname="a" oct="2"/>
+                                 <note xml:id="n52g55b" dur="1" pname="d" oct="3"/>
+                              </corr>
+                              <sic>
+                                 <note dur="1" dots="1" pname="f" oct="3" facs="#zone-787"/>
+                              </sic>
+                           </choice>
                         </layer>
+                        <annot plist="#ch52g55 #ch52g56 #ch52g57 #ch52g59">El guion del CPMHL, único testimonio de esta parte, omite el La2-Re3 que acompaña a las voces en el c. 55 y adelanta un compás el resto del pasaje, hasta alargar el La2 final por los cc. 59-60. Así, el Fa3 del c. 55 forma quinta aumentada y séptima mayor con el acorde de La de las voces, y el La2 del c. 59 deja en 6/4 el acorde de Re. Restituimos el bajo de los cc. 51-54. El manuscrito trae Fa3 en el c. 55, Do♯3-Re3 en el c. 56, La2-Re3 en los cc. 57 y 58 y La2 tenido en los cc. 59-60.</annot>
                      </staff>
+                     <bracketSpan staff="5" startid="#n52g55a" endid="#n52g55b" func="coloration" lwidth="0.5vu"/>
                      <bracketSpan staff="2" startid="#nd2l8nv4" endid="#n6h0k1ye" func="coloration" lwidth="0.5vu"/>
                      <bracketSpan staff="4" startid="#ne00sl5e" endid="#n1bl0wd9" func="coloration" lwidth="0.5vu"/>
-                     <app type="dissonant_analysis">
-                        <lem/>
-                        <rdg type="dissonant_analysis">
-                           <harm type="rdiss" n="6" staff="3" tstamp="1" place="above">
-                              <rend label="disonancia no clasificada, intervalo de 2ª o 7ª" color="red">Z</rend>
-                           </harm>
-                        </rdg>
-                     </app>
                   </measure>
                   <measure n="56">
                      <staff n="1">
@@ -4197,11 +4208,17 @@
                      </staff>
                      <staff n="5">
                         <layer n="1">
-                           <note dur="2" pname="c" accid="s" oct="3" facs="#zone-788"/>
-                           <note xml:id="ns62hmx5" dur="1" pname="d" oct="3" facs="#zone-789"/>
+                           <choice xml:id="ch52g56">
+                              <corr>
+                                 <note xml:id="n52g56a" dur="1" dots="1" pname="f" oct="3"/>
+                              </corr>
+                              <sic>
+                                 <note dur="2" pname="c" accid="s" oct="3" facs="#zone-788"/>
+                                 <note xml:id="ns62hmx5" dur="1" pname="d" oct="3" facs="#zone-789"/>
+                              </sic>
+                           </choice>
                         </layer>
                      </staff>
-                     <bracketSpan staff="5" startid="#ns62hmx5" endid="#nco0sijr" func="coloration" lwidth="0.5vu"/>
                   </measure>
                   <measure n="57">
                      <staff n="1">
@@ -4235,16 +4252,25 @@
                      </staff>
                      <staff n="5">
                         <layer n="1">
-                           <note dur="2" pname="a" oct="2" facs="#zone-790"/>
-                           <note dur="1" pname="d" oct="3" facs="#zone-791"/>
+                           <choice xml:id="ch52g57">
+                              <corr>
+                                 <note xml:id="n52g57a" dur="2" pname="c" accid="s" oct="3"/>
+                                 <note xml:id="n52g57b" dur="1" pname="d" oct="3"/>
+                              </corr>
+                              <sic>
+                                 <note dur="2" pname="a" oct="2" facs="#zone-790"/>
+                                 <note dur="1" pname="d" oct="3" facs="#zone-791"/>
+                              </sic>
+                           </choice>
                         </layer>
                      </staff>
                      <bracketSpan staff="1" startid="#nzcin153" endid="#n9ge0d1k" func="coloration" lwidth="0.5vu"/>
+                     <bracketSpan staff="5" startid="#n52g57a" endid="#n52g59b" func="coloration" lwidth="0.5vu"/>
                   </measure>
                   <measure n="58">
                      <staff n="1">
                         <layer n="1">
-                           <note dur="2" pname="c" oct="5" facs="#zone-249">
+                           <note xml:id="n52t1m58" dur="2" pname="c" oct="5" facs="#zone-249">
                               <accid accid="s" func="edit" enclose="paren"/>
                               <verse n="1">
                                  <syl con="d" wordpos="i">lo</syl>
@@ -4330,23 +4356,19 @@
                      </staff>
                      <staff n="5">
                         <layer n="1">
-                           <note xml:id="n1eli6eg" dur="1" dots="1" pname="a" oct="2" facs="#zone-794"/>
+                           <choice xml:id="ch52g59">
+                              <corr>
+                                 <note xml:id="n52g59a" dur="2" pname="a" oct="2"/>
+                                 <note xml:id="n52g59b" dur="1" pname="d" oct="3"/>
+                              </corr>
+                              <sic>
+                                 <note xml:id="n1eli6eg" dur="1" dots="1" pname="a" oct="2" facs="#zone-794"/>
+                              </sic>
+                           </choice>
                         </layer>
                      </staff>
                      <bracketSpan staff="2" startid="#nc67oa6d" endid="#ndh937tz" func="coloration" lwidth="0.5vu"/>
                      <bracketSpan staff="4" startid="#nqgfdalq" endid="#n0m57ucx" func="coloration" lwidth="0.5vu"/>
-                     <tie startid="#n1eli6eg" endid="#ng8wzh6"/>
-                     <app type="dissonant_analysis">
-                        <lem/>
-                        <rdg type="dissonant_analysis">
-                           <harm type="rdiss" n="4" staff="4" tstamp="2" place="above">
-                              <rend label="disonancia no clasificada, intervalo de 4ª" color="red">z</rend>
-                           </harm>
-                           <harm type="rdiss" n="8" staff="2" tstamp="2" place="above">
-                              <rend label="nota de paso ascendente acentuada">V</rend>
-                           </harm>
-                        </rdg>
-                     </app>
                   </measure>
                   <measure n="60">
                      <staff n="1">
@@ -5300,7 +5322,7 @@
                   <measure n="76">
                      <staff n="1">
                         <layer n="1">
-                           <note dur="2" pname="g" oct="4" facs="#zone-333">
+                           <note xml:id="n52t1m76" dur="2" pname="g" oct="4" facs="#zone-333">
                               <accid accid="s" func="edit" enclose="paren"/>
                               <verse n="1">
                                  <syl con="d" wordpos="m">po</syl>
@@ -5666,7 +5688,7 @@
                      </staff>
                      <staff n="2">
                         <layer n="1">
-                           <note dur="2" pname="g" oct="4" facs="#zone-370">
+                           <note xml:id="n52t2m84" dur="2" pname="g" oct="4" facs="#zone-370">
                               <accid accid="s" func="edit" enclose="paren"/>
                               <verse n="1">
                                  <syl con="d" wordpos="i">lo</syl>
@@ -7352,9 +7374,17 @@
                      </staff>
                      <staff n="5">
                         <layer n="1">
-                           <note xml:id="nnm825gv" dur="2" pname="d" oct="3" facs="#zone-849"/>
+                           <choice xml:id="ch52g102">
+                              <corr>
+                                 <note xml:id="nnm825gv" dur="2" pname="d" oct="3"/>
+                              </corr>
+                              <sic>
+                                 <note dur="2" pname="a" oct="2" facs="#zone-849"/>
+                              </sic>
+                           </choice>
                            <note dur="1" pname="d" oct="3" facs="#zone-850"/>
                         </layer>
+                        <annot plist="#ch52g102">La2 en el manuscrito, que deja en 6/4 el acorde de Re de las voces. Corregimos a Re3, con el tenor.</annot>
                      </staff>
                      <bracketSpan staff="5" startid="#nnm825gv" endid="#nmt7v2ng" func="coloration" lwidth="0.5vu"/>
                      <app type="dissonant_analysis">
