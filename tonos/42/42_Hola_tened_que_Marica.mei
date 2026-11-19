@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
@@ -4752,21 +4752,14 @@
                      </staff>
                      <staff n="5">
                         <layer n="1">
-                           <note dur="1" pname="d" oct="4"/>
+                           <note xml:id="ng42m48a" dur="2" dots="1" pname="d" oct="4"/>
+                           <note xml:id="ng42m48b" dur="4" pname="c" oct="4"/>
                            <note xml:id="g42_m48_2" dur="2" pname="b" oct="3"/>
                         </layer>
                      </staff>
                      <tie startid="#g42_m48_2" endid="#g42_m49_1"/>
                      <tie startid="#nit06vp" endid="#n1rw5xus"/>
                      <tie startid="#n18eyhua" endid="#nekvftk"/>
-                     <app type="dissonant_analysis">
-                        <lem/>
-                        <rdg type="dissonant_analysis">
-                           <harm type="rdiss" n="4" staff="4" tstamp="2.5" place="above">
-                              <rend label="nota de paso descendente">p</rend>
-                           </harm>
-                        </rdg>
-                     </app>
                   </measure>
                   <measure n="49">
                      <staff n="1">
@@ -4827,28 +4820,13 @@
                      </staff>
                      <staff n="5">
                         <layer n="1">
-                           <note xml:id="g42_m49_1" dur="2" pname="b" oct="3"/>
-                           <note dur="1" pname="g" oct="3"/>
+                           <note xml:id="g42_m49_1" dur="4" pname="b" oct="3"/>
+                           <note xml:id="ng42m49b" dur="4" pname="a" oct="3"/>
+                           <note xml:id="ng42m49c" dur="2" dots="1" pname="g" oct="3"/>
+                           <note xml:id="ng42m49d" dur="4" pname="f" accid.ges="s" oct="3"/>
                         </layer>
                      </staff>
                      <tie startid="#n1feiuqx" endid="#n1ig5ljp"/>
-                     <app type="dissonant_analysis">
-                        <lem/>
-                        <rdg type="dissonant_analysis">
-                           <harm type="rdiss" n="4" staff="4" tstamp="1.5" place="above">
-                              <rend label="nota de paso descendente">p</rend>
-                           </harm>
-                           <harm type="rdiss" n="10" staff="1" tstamp="1.5" place="above">
-                              <rend label="nota de paso descendente">p</rend>
-                           </harm>
-                           <harm type="rdiss" n="4" staff="4" tstamp="3.5" place="above">
-                              <rend label="nota de paso descendente">p</rend>
-                           </harm>
-                           <harm type="rdiss" n="10" staff="1" tstamp="3.5" place="above">
-                              <rend label="nota de paso descendente">p</rend>
-                           </harm>
-                        </rdg>
-                     </app>
                   </measure>
                   <measure n="50">
                      <staff n="1">
@@ -6372,7 +6350,7 @@
                               </verse>
                            </note>
                         </layer>
-                        <annot plist="#cois92">Sostenido en el manuscrito. Interpretamos error del copista según el pasaje paralelo en c.26</annot>
+                        <annot plist="#cois92">Fa♯5 en el manuscrito (Do♯5 en la transposición), que formaría quinta aumentada con el Fa4 del tenor. Se corrige a Do5 como en el pasaje paralelo del c. 26.</annot>
                      </staff>
                      <staff n="3">
                         <layer n="1">
@@ -7226,15 +7204,12 @@
                      </staff>
                      <staff n="2">
                         <layer n="1">
-                           <corr xml:id="cu4ertio9">
-                              <note xml:id="ndifu82" dur="1" dots="1" pname="d" oct="5" facs="#zone-486">
-                                 <verse n="1">
-                                    <syl wordpos="t">mor,</syl>
-                                 </verse>
-                              </note>
-                           </corr>
+                           <note xml:id="ndifu82" dur="1" dots="1" pname="b" oct="4" facs="#zone-486">
+                              <verse n="1">
+                                 <syl wordpos="t">mor,</syl>
+                              </verse>
+                           </note>
                         </layer>
-                        <annot plist="#cu4ertio9">Mi en el manuscrito (Si con la transposición). Corregimos para evitar el unísono en Mi (Si) y las disonancias con el Re (La) del tiple 1º.</annot>
                      </staff>
                      <staff n="3">
                         <layer n="1">
@@ -7272,6 +7247,17 @@
                      <bracketSpan staff="1" startid="#nvyx3cw2" endid="#nl6vks9z" func="coloration" lwidth="0.5vu"/>
                      <tie startid="#n16thw2" endid="#nck32yd"/>
                      <tie staff="3" startid="#nfyzfuqk" endid="#nyp2ngt1"/>
+                     <app type="dissonant_analysis">
+                        <lem/>
+                        <rdg type="dissonant_analysis">
+                           <harm type="rdiss" n="10" staff="1" tstamp="2" place="above">
+                              <rend label="anticipación descendente">a</rend>
+                           </harm>
+                           <harm type="rdiss" n="10" staff="1" tstamp="3" place="above">
+                              <rend label="suspensión falsa abordada por grado descendente">f</rend>
+                           </harm>
+                        </rdg>
+                     </app>
                   </measure>
                   <measure n="86">
                      <staff n="1">
@@ -7341,7 +7327,7 @@
                               <rend label="suspensión binaria">s</rend>
                            </harm>
                            <harm type="rdiss" n="8" staff="2" tstamp="1" place="above">
-                              <rend label="échappée inferior inversa">j</rend>
+                              <rend label="solo disonante contra disonancia conocida desc.">y</rend>
                            </harm>
                            <harm type="rdiss" n="10" staff="1" tstamp="1" place="above">
                               <rend label="suspensión binaria">s</rend>
