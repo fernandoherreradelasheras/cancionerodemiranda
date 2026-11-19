@@ -165,5 +165,6 @@ segundo caso también el tenor, se adelantan al tiple 1º con el comienzo del ve
 ## La edición
 
 La voz del alto, cuyo librete está perdido, es reconstrucción editorial. La única elección de peso está en los enlaces
-entre versos (cc. 3-4 y 9-10), donde la reconstrucción hace esperar al alto con el tiple 1º en lugar de adelantarlo con
-el tiple 2º.
+entre versos. En el primero (cc. 3-4), donde solo se adelanta el tiple 2º, el alto espera con el tiple 1º y el tenor. En
+el segundo (cc. 9-10) se adelanta con el tiple 2º y el tenor: sin él, esas dos voces y el guion dejarían en el c. 10 una
+triple octava desnuda en tiempo fuerte al comenzar el verso.
