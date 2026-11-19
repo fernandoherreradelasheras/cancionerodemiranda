@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
@@ -1133,22 +1133,44 @@
                   <measure n="6">
                      <staff n="1">
                         <layer n="1">
-                           <note dur="2" pname="f" oct="4" facs="#zone-24">
-                              <verse n="1">
-                                 <syl con="d" wordpos="i">pa</syl>
-                              </verse>
-                           </note>
-                           <note dur="2" pname="f" oct="4" facs="#zone-25">
-                              <verse n="1">
-                                 <syl wordpos="t">ra</syl>
-                              </verse>
-                           </note>
-                           <note dur="2" pname="f" oct="4" facs="#zone-26">
-                              <verse n="1">
-                                 <syl con="d" wordpos="i">pe</syl>
-                              </verse>
-                           </note>
+                           <app xml:id="app46m6t1">
+                              <lem source="#P-Ln_MM4802-1">
+                                 <note xml:id="genid-3" dur="2" pname="f" oct="4" facs="#zone-24">
+                                    <verse n="1">
+                                       <syl con="d" wordpos="i">pa</syl>
+                                    </verse>
+                                 </note>
+                                 <note dur="2" pname="f" oct="4" facs="#zone-25">
+                                    <verse n="1">
+                                       <syl wordpos="t">ra</syl>
+                                    </verse>
+                                 </note>
+                                 <note dur="2" pname="f" oct="4" facs="#zone-26">
+                                    <verse n="1">
+                                       <syl con="d" wordpos="i">pe</syl>
+                                    </verse>
+                                 </note>
+                              </lem>
+                              <rdg source="#P-La_47-VI-11">
+                                 <note dur="2" pname="f" accid="s" oct="4">
+                                    <verse n="1">
+                                       <syl con="d" wordpos="i">pa</syl>
+                                    </verse>
+                                 </note>
+                                 <note dur="2" pname="f" accid.ges="s" oct="4">
+                                    <verse n="1">
+                                       <syl wordpos="t">ra</syl>
+                                    </verse>
+                                 </note>
+                                 <note dur="2" pname="f" accid.ges="s" oct="4">
+                                    <verse n="1">
+                                       <syl con="d" wordpos="i">pe</syl>
+                                    </verse>
+                                 </note>
+                              </rdg>
+                           </app>
                         </layer>
+                        <annot plist="#app46m6t1">El CPMHL trae Fa♯4, con el sostenido escrito ante la primera mínima. Seguimos el Fa natural del CdM, que concuerda con su Alto (Sol♯ en el c. 7) y con la enmienda del Tiple 1º en el c. 7.</annot>
                      </staff>
                      <staff n="2">
                         <layer n="1">
@@ -1211,7 +1233,7 @@
                               </verse>
                            </note>
                         </layer>
-                        <annot plist="#corr.m7.ti1">Sol en la fuente. Mi mantiene las 3as con el tema del Alto (cf. c.6 y c.11), evita el unísono con la sensible y da Fa-Mi-Re por grados. Probable error de 3a.</annot>
+                        <annot plist="#corr.m7.ti1">Sol en los dos testimonios. En el CPMHL es la llegada del Fa♯ anterior; en el CdM, que lee Fa natural, forma unísono aumentado con el Sol♯ del Alto, voz que solo trae este testimonio. Mi mantiene las 3as con el tema del Alto (cf. cc. 6 y 11) y da Fa-Mi-Re por grados. Por la misma razón se altera el Sol3 del guion en este compás.</annot>
                      </staff>
                      <staff n="2">
                         <layer n="1">
@@ -1331,7 +1353,7 @@
                               </verse>
                            </note>
                         </layer>
-                        <annot plist="#n.m8.ten.g">Sol = 7a del contrasujeto (cf. Ti1 c.5, Alto c.10). La 2a con el guion es solo registral. Sin enmienda.</annot>
+                        <annot plist="#n.m8.ten.g">Sol = 7a del contrasujeto (cf. Tiple 1º, cc. 5 y 10). La 2a con el guion es solo registral. Sin enmienda.</annot>
                      </staff>
                      <staff n="5">
                         <layer n="1">
@@ -2288,15 +2310,20 @@
                      </staff>
                      <staff n="3">
                         <layer n="1">
-                           <corr xml:id="c29839i">
-                              <note xml:id="genid-1" dur="1" dots="1" pname="c" oct="4" facs="#zone-160">
-                                 <verse n="1">
-                                    <syl wordpos="t">nar,</syl>
-                                 </verse>
-                              </note>
-                           </corr>
+                           <choice xml:id="c29839i">
+                              <corr>
+                                 <note xml:id="genid-1" dur="1" dots="1" pname="c" oct="4">
+                                    <verse n="1">
+                                       <syl wordpos="t">nar,</syl>
+                                    </verse>
+                                 </note>
+                              </corr>
+                              <sic>
+                                 <note dur="1" pname="c" oct="4" facs="#zone-160"/>
+                              </sic>
+                           </choice>
                         </layer>
-                        <annot plist="#c29839i">Semibreve sin puntillo en el manuscrito</annot>
+                        <annot plist="#c29839i">Semibreve sin puntillo en el manuscrito.</annot>
                      </staff>
                      <staff n="4">
                         <layer n="1">
@@ -2808,7 +2835,8 @@
                                  <syl con="d" wordpos="i">a</syl>
                               </verse>
                            </note>
-                           <note dur="2" pname="b" accid.ges="f" oct="4" facs="#zone-217">
+                           <note dur="2" pname="b" accid.ges="n" oct="4" facs="#zone-217">
+                              <accid accid="n" func="edit" enclose="paren"/>
                               <verse n="1">
                                  <syl con="d" wordpos="m">ca</syl>
                               </verse>
@@ -3134,13 +3162,13 @@
                                  </note>
                               </corr>
                               <sic xml:id="s98120">
-                                 <note xml:id="idasd" dur="2" pname="b" accid="n" oct="3" facs="#zone-254">
+                                 <note xml:id="idasd" dur="2" pname="a" accid="s" oct="3" facs="#zone-254">
                                     <verse n="1">
                                        <syl con="b">que</syl>
                                        <syl>es</syl>
                                     </verse>
                                  </note>
-                                 <note xml:id="ndf9g8" dur="2" pname="b" accid="n" oct="3" facs="#zone-255">
+                                 <note xml:id="ndf9g8" dur="2" pname="a" accid="s" oct="3" facs="#zone-255">
                                     <verse n="1">
                                        <syl>la</syl>
                                     </verse>
@@ -3148,7 +3176,7 @@
                               </sic>
                            </choice>
                         </layer>
-                        <annot plist="#cieur0">El manuscrito trae La# La#, grafía de la época para Si natural Si natural. Esos Si naturales chocan con el acorde de La (La en el guion, Do# en el tenor, La en el tiple 2º) que resuelve en Re menor en el c. 36. Se suprime el sostenido, probable error de copia inducido por los Do# del tenor o por los Fa# anteriores del alto.</annot>
+                        <annot plist="#cieur0">El manuscrito trae La♯3 La♯3. El sostenido choca con el acorde de La (La en el guion, Do♯ en el tenor, La en el tiple 2º), que resuelve en Re menor en el c. 36. Se suprime, probable error de copia inducido por los Do♯ del tenor o por los Fa♯ anteriores del alto.</annot>
                      </staff>
                      <staff n="4">
                         <layer n="1">
@@ -3290,7 +3318,8 @@
                                  <syl con="d" wordpos="i">a</syl>
                               </verse>
                            </note>
-                           <note dur="2" pname="c" oct="4" facs="#zone-272">
+                           <note dur="2" pname="c" accid.ges="s" oct="4" facs="#zone-272">
+                              <accid accid="s" func="edit" enclose="paren"/>
                               <verse n="1">
                                  <syl con="d" wordpos="m">ca</syl>
                               </verse>
@@ -3926,7 +3955,7 @@
                               </rdg>
                            </app>
                         </layer>
-                        <annot plist="#coi29834">El Cancionero de Miranda lee Do#5-Mi5-Fa5. El CPMHL duplica el Mi5 y traslada el Fa5 al primer tercio del c.47; adoptamos su lectura, solidaria de la del c.47, donde ese mismo testimonio prolonga el Re5 hasta el c.48. La lección del CdM no es defectuosa: el unísono en Re5 con el Tiple 2º que se produciría en el c.47 se alcanza por movimiento contrario (Fa5-Re5 frente a Do5-Re5) y la sonoridad de octavas vacías sobre el Re3 del guion es habitual en el repertorio.</annot>
+                        <annot plist="#coi29834 #clif9810">El Cancionero de Miranda lee Do♯5-Mi5-Fa5 | Re5 (semibreve perfecta) | Re5. El CPMHL duplica el Mi5, traslada el Fa5 al primer tercio del c. 47 y prolonga el Re5 hasta el c. 48; adoptamos su lectura. La lección del CdM no es defectuosa: el unísono en Re5 con el Tiple 2º que se produciría en el c. 47 se alcanza por movimiento contrario (Fa5-Re5 frente a Do5-Re5) y la sonoridad de octavas vacías sobre el Re3 del guion es habitual en el repertorio.</annot>
                      </staff>
                      <staff n="2">
                         <layer n="1">
@@ -3993,7 +4022,7 @@
                                  </note>
                               </lem>
                               <rdg class="#vgrp-tiple1-c46" source="#P-Ln_MM4802-1">
-                                 <note dur="1" pname="d" oct="5" facs="#zone-349">
+                                 <note dur="1" dots="1" pname="d" oct="5" facs="#zone-349">
                                     <verse n="1">
                                        <syl con="u" wordpos="t">cha</syl>
                                     </verse>
@@ -4001,7 +4030,6 @@
                               </rdg>
                            </app>
                         </layer>
-                        <annot plist="#clif9810">Semibreve en el manuscrito. Tomamos la versión del CPMHL que la fusiona con la del siguiente compás</annot>
                      </staff>
                      <staff n="2">
                         <layer n="1">
@@ -4185,7 +4213,8 @@
                                  <syl con="d" wordpos="i">di</syl>
                               </verse>
                            </note>
-                           <note dur="2" pname="b" accid.ges="f" oct="4" facs="#zone-375">
+                           <note dur="2" pname="b" accid.ges="n" oct="4" facs="#zone-375">
+                              <accid accid="n" func="edit" enclose="paren"/>
                               <verse n="1">
                                  <syl con="b" wordpos="t">cha</syl>
                                  <syl>el</syl>

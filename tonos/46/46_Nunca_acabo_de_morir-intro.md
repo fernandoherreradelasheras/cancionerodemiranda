@@ -51,6 +51,6 @@ vuelve a las entradas escalonadas (cc. 83-90). Tras ellas, el *dal segno* devuel
 
 Se edita el tono a partir de las tres partes del Cancionero de Miranda y la voz de tenor y el guion del CPMHL. Este
 guion del CPMHL no se limita a doblar la voz más grave (el mismo tenor conservado en el CPMHL). En varios lugares del
-estribillo se aparta del tenor y forma quintas u octavas paralelas con alguna de las voces (cc. 29, 30-31, 34 y 49),
+estribillo, y alguna vez en las coplas, se aparta del tenor y forma quintas u octavas paralelas con alguna de las voces,
 siempre entre una voz y el guion, nunca entre dos voces. Se conservan como lectura de la fuente, sin enmienda, porque la
 regularidad con que aparecen indica una práctica del acompañamiento y no errores de copia.
