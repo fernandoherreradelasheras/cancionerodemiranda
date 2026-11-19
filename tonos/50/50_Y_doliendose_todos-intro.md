@@ -70,6 +70,5 @@ entradas escalonadas de *suspendieron las voces* (cc. 27-44).
 
 Las cuartas que los tiples forman sobre el bajo, retardos como los de los cc. 10 y 52 o notas de paso como las de los
 cc. 53 y 69, están ya entre los tiples y el tenor de la fuente y, como suelen hacer los guiones conservados del
-cancionero, el guion las mantiene al doblar al tenor. Las del alto son de la misma clase: notas de paso en la entrada
-imitativa de *y doliéndose* (cc. 10-11) y en la de *suspendieron* (c. 56), y retardos 4-3 que resuelven en la tercera
-(cc. 19 y 95).
+cancionero, el guion las mantiene al doblar al tenor. Las del alto son de la misma clase: una nota de paso en la entrada
+de *suspendieron* (c. 56) y retardos 4-3 que resuelven en la tercera (cc. 19 y 95).
