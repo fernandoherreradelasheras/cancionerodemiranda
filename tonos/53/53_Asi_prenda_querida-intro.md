@@ -27,7 +27,7 @@ saberse mirado «con agrado».
 
 Lo conservado permite seguir la forma del tono, pero no su textura completa. El estribillo se abre con una bajada lenta,
 fa-mi-re-do, sobre *Así, así*, con el tiple 2º y el tenor en movimiento paralelo (cc. 1-5), y *prenda querida* cadencia
-a re (c. 8). Toda la frase vuelve después a la cuarta baja (cc. 9-16), con el tiple 2º más ornamentado.
+a re (c. 8). Toda la frase vuelve después a la quinta baja (cc. 9-16), con el tiple 2º más ornamentado.
 
 *Que no temo rigores* se declama en notas repetidas (cc. 20-24), y el resto del estribillo alterna este verso y *cuando
 sois mía* en frases cortas. El pasaje más expresivo de lo conservado es *rigores* en los cc. 35-38: el tiple 2º sostiene
@@ -37,8 +37,8 @@ el mismo ritmo que el tenor (cc. 35-37), de modo que entre las dos voces complet
 *cuando sois mía* en una cadencia a re (cc. 45-47).
 
 Las coplas cambian de carácter, con una declamación rápida en corcheas. El tenor empieza solo (c. 48) y le sigue el
-tiple 2º, y en la primera copla ese tiple salta una octava, de fa4 a fa5, sobre *altiva* (c. 53). El último verso se
-dice dos veces, la segunda con la cadencia final a re (cc. 55-58).
+tiple 2º, que en el c. 53 repite a la octava alta el salto de sexta del tenor, la-fa, sobre *altiva*. El último verso
+se dice dos veces, la segunda con la cadencia final a re (cc. 55-58).
 
 ## La edición
 
@@ -59,11 +59,12 @@ encima cuando canta grave.
 
 Las escasas notas visibles en el resto del folio que no fue arrancado sirven de ayuda para la reconstrucción. En el
 estribillo sobrevive el comienzo del tercer sistema, con tres notas descendentes con texto repetido, y el comienzo del
-cuarto sistema, con tres notas con el texto *no temo*, un silencio y otras tres notas que repiten el texto. El primer
-bloque solo encaja en el c. 25, donde las otras voces cantan *cuando sois*. El segundo bloque podría corresponder a los
-cc. 35-37 o a los cc. 37-39, los únicos compases en que estas notas caben en el pentagrama y encajan con las demás
-voces. Optamos por la opción más temprana porque así las dos entradas del tiple 1º coinciden con la duración del *¡ay!*
-del tiple 2º. Al vuelto, el retazo de papel del tiple 1º contiene las siete últimas notas de las coplas.
+cuarto sistema, con tres notas con el texto *no temo*, un silencio y otras dos notas que empiezan a repetirlo, tras las
+que el papel está roto. El primer bloque solo encaja en el c. 25, donde las otras voces cantan *cuando sois*. El segundo
+bloque podría corresponder a los cc. 35-37 o a los cc. 37-39, los únicos compases en que estas notas caben en el
+pentagrama y encajan con las demás voces. Optamos por la opción más temprana porque así las dos entradas del tiple 1º
+coinciden con la duración del *¡ay!* del tiple 2º. Al vuelto, el retazo de papel del tiple 1º contiene las siete últimas
+notas de las coplas.
 
 Como los cc. 6-8 son la misma música que los cc. 25-27, el fragmento del c. 25 fija también el c. 6, y en las llegadas a
 re de los cc. 7-8, 26-27 y 44-47 el tiple 1º se queda en la4, como en los cc. 57-58.
