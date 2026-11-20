@@ -105,10 +105,10 @@ natural, una segunda aumentada. En las voces de la fuente de todo el cancionero 
 *En amar que no en la mar* traslada a la música el juego de palabras: *en amar* y *en la mar* usan la misma célula, una
 nota repetida y una subida de grado, la segunda vez un grado más abajo (si-si-do y la-la-si en el tiple 2º, cc. 26-27).
 
-En la segunda vuelta, las entradas de *ya no quiero navegar* se aprietan hasta quedar a dos tiempos de distancia, cuando
-al principio estaban a compás y medio o dos, y el tiple 1º lleva la misma frase a do♯5 (c. 18) y a re♯5 (c. 20). Las
-voces solo se juntan en bloque en *que no en la* (c. 28), que conduce a la cadencia final a la, con la tercera mayor
-sostenida dos compases.
+En la segunda vuelta, las entradas de *ya no quiero navegar* se suceden con regularidad cada dos tiempos (cc. 17-19), y
+el tiple 1º lleva la misma frase a do♯5 (c. 18) y a re♯5 (c. 20). En la primera, tras unas entradas iniciales más
+espaciadas, habían llegado a quedar a un solo tiempo de distancia (cc. 8-9). Las voces solo se juntan en bloque en *que
+no en la* (c. 28), que conduce a la cadencia final a la, con la tercera mayor sostenida dos compases.
 
 La copla (cc. 31-52) cambia a compás ternario y a una homofonía en mínimas. El tiple 2º lleva casi siempre la voz más
 aguda, y el tiple 1º solo lo supera de forma continuada en los cc. 48-49, sobre *bonanza*, con el re5 que es su techo en
