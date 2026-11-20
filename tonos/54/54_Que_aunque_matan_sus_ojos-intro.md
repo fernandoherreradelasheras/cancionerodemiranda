@@ -78,6 +78,6 @@ conservado. En cc. 60-63, donde tiple 2º y tenor se responden a un compás de d
 
 La reconstrucción de la voz del alto, al depender de un tiple 1º también reconstruido, es más conjetural que aquellas
 que completan tres voces. El alto calla de c. 26 t2 a c. 31 t1. En cc. 29-31 ha de hacerlo, porque el tenor no canta y
-el guion sigue ahí al tiple 2º. Dobla al tenor en terceras en cc. 14-16 y 61-62, y en c. 45 acompaña las negras de
+el guion sigue ahí al tiple 2º. Dobla al tenor en terceras en cc. 14-15 y 61-62, y en c. 45 acompaña las negras de
 *quien se* del tiple 1º, únicas de esa célula en el tono, para que no queden aisladas. La fuente no determina la tercera
 de las llegadas a re, que aquí es fa♯ en cc. 26, 50 y 67.
