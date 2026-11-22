@@ -29,5 +29,5 @@ del cancionero: lo dobla al unísono en todo el tono, salvo el re4 del c. 9 y la
 a la octava baja, con un ritmo más sencillo que funde las notas repetidas, como las de los pedales de mi y de sol del
 estribillo (cc. 21 y 25), y omite las de paso. Solo conserva las corcheas del tenor en los cc. 9 y 18, porque fundirlas
 dejaría el do de los tiples en cuarta sobre el bajo. Cuando las voces entran después del primer tiempo, el guion suena
-ya desde él con la nota de la entrada (cc. 1, 4, 14 y 18). Las séptimas que los tiples forman sobre el pedal de mi del
-tenor (cc. 22 y 29-30) son retardos y apoyaturas de la fuente, que el guion mantiene al doblar al tenor.
+ya desde él con la nota de la entrada (cc. 1, 4, 9, 14 y 18). Las séptimas que los tiples forman sobre el pedal de mi
+del tenor (cc. 22 y 29-30) son retardos y apoyaturas de la fuente, que el guion mantiene al doblar al tenor.
