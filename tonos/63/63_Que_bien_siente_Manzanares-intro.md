@@ -129,10 +129,10 @@ sus orillas, / lo blanco de su cristal*, van seguidos.
 La primera frase prepara una cadencia a re: el tenor salta de sol a do♯ y sube a re (cc. 2-3), y el tiple ataca sobre
 ese re la cuarta sol. Pero el tenor baja a si en el c. 4 y el tiple resuelve allí en fa♯, de modo que la frase termina
 en si. En la segunda, el tiple recita en la4 todo *pisa alguna deidad* (cc. 6-8) mientras el tenor lleva la cadencia a
-re (c. 8). La tercera sube al agudo del tiple, mi5, y cadencia a do (c. 10) y a re (c. 12). La cuarta llega a sol dos
-veces seguidas: primero desde el fa natural del tenor, sin sensible (cc. 13-14), y enseguida con una cadencia perfecta,
-con el fa♯ en el tiple (cc. 14-15). El fa natural del tenor y el fa♯ del tiple, separados por un solo tiempo, forman una
-falsa relación.
+re (c. 8). La tercera sube al agudo del tiple, mi5 (c. 10), y termina en sol: el bajo la-re-sol de los cc. 11-12 pasa
+por re sin detenerse, y el tiple sube a re desde do natural. La cuarta llega también a sol, dos veces seguidas: primero
+desde el fa natural del tenor, sin sensible (cc. 13-14), y enseguida con una cadencia perfecta, con el fa♯ en el tiple
+(cc. 14-15). El fa natural del tenor y el fa♯ del tiple, separados por un solo tiempo, forman una falsa relación.
 
 Los libretes del tiple y del tenor fijan además cómo se repite la música. Una señal al final del primer pentagrama y al
 comienzo del segundo marca el tercer verso (c. 9) como punto de vuelta, de modo que los dos últimos versos, *lo verde de
