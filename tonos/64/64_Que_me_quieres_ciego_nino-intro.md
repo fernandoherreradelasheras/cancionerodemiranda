@@ -30,19 +30,16 @@ por tanto, formales y musicales antes que lingüísticos.
 
 ## La música
 
-Musicalmente el tono es de una llaneza notable, incluso para el bloque al que
-pertenece. Veinticinco compases de ritmo ternario, armadura de un bemol y final en
-sol bastan para las siete coplas. La escritura es homofónica y silábica de principio
-a fin, con las tres voces declamando a la vez sobre la misma sílaba, y no hay un solo
-pasaje imitativo ni un solo pasaje contrastante entre el tiple y el tenor, algo que
-nuestra reconstrucción editorial asimilará por prudencia. La música se articula en cuatro
-frases, una por verso, separadas por silencios y cerradas con cadencias claras: la
-primera y la tercera en sol, la segunda en re, y la cuarta, más extensa, de nuevo en
-sol. La única concesión al adorno llega en esa última frase, donde tiple y alto se
-lanzan a un breve giro en valores menores mientras el tenor sostiene la nota, un
-detalle mínimo pero bien colocado, justo sobre la palabra *flor* de *gastar la flor de
-mis años*. Esa sobriedad, sin contrastes de compás ni juego de texturas, es coherente
-con el estrato antiguo al que la forma parece remitir.
+Musicalmente el tono es de una llaneza notable, incluso para el bloque al que pertenece. Veinticinco compases de ritmo
+ternario, armadura de un bemol y final en sol bastan para las siete coplas. La escritura es homofónica y silábica de
+principio a fin, con el tiple y el tenor declamando a la vez sobre la misma sílaba, y no hay un solo pasaje imitativo ni
+un solo pasaje contrastante entre ellos, algo que nuestra reconstrucción editorial asimilará por prudencia. La música se
+articula en cuatro frases, una por verso, cerradas con cadencias claras: la primera en sol, la segunda en re, la tercera
+en si bemol y la cuarta, más extensa, de nuevo en sol. Las tres primeras empiezan tras un silencio; la cuarta entra sin
+pausa, en el último tiempo del c. 18. La única concesión al adorno llega en esa última frase, donde el tiple se lanza a
+un breve giro en valores menores mientras el tenor sostiene la nota, un detalle mínimo pero bien colocado, justo sobre
+la palabra *flor* de *gastar la flor de mis años*. Esa sobriedad, sin contrastes de compás ni juego de texturas, es
+coherente con el estrato antiguo al que la forma parece remitir.
 
 ## La edición
 
@@ -52,10 +49,11 @@ homofónica de principio a fin, sin un solo pasaje imitativo en el que hubiera q
 restituir una entrada, la reconstrucción del alto se reduce prácticamente a elegir en cada
 acorde la nota que completa la armonía de las dos voces conservadas.
 
-El guion se ha reconstruido como un *basso seguente* sobre el tenor, que canta en todos
-los compases, siguiendo la práctica dominante en los guiones conservados del cancionero.
-Lo dobla nota a nota, fundiendo sus notas repetidas: a la octava baja en las frases que
-rondan do4-re4 y al unísono desde los saltos descendentes del tenor (cc. 8, 13 y 20),
-hasta la nota final, de nuevo a la octava baja. Cuando las voces callan en el primer
-tiempo, suena ya en él con la nota de la entrada (cc. 7 y 12). La única cuarta sobre el
-bajo es una nota de paso del alto en el c. 7, en sextas con el tiple como en el c. 1.
+El guion se ha reconstruido como un *basso seguente* sobre el tenor, que canta en todos los compases, siguiendo la
+práctica dominante en los guiones conservados del cancionero. Lo dobla nota a nota, fundiendo sus notas repetidas: a la
+octava baja en las frases que rondan do4-re4 y al unísono desde los saltos descendentes del tenor (cc. 8, 13 y 20),
+hasta la nota final, de nuevo a la octava baja. Cuando las voces callan en el primer tiempo, suena ya en él con la nota
+de la entrada (cc. 7 y 12). Las cuartas que el tiple forma sobre el bajo (el retardo del c. 10, la bordadura de los cc.
+16-17 y la nota de paso del c. 20) están ya entre las voces de la fuente, y el guion las mantiene al doblar al tenor.
+Las del alto son una nota de paso en el c. 7, en sextas con el tiple como en el c. 1, y el retardo de la cláusula final
+(cc. 22-23), preparado en el c. 21.
