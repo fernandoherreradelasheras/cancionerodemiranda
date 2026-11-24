@@ -22,6 +22,15 @@ La misma ficción, una jornada de caza en la que las damas son flores que dejan 
 aldea* de Francisco Manuel de Melo con música también de Fray Felipe[^melo]. Los textos no coinciden, y Melo celebra en
 broma lo que aquí se lamenta, pero los dos apuntan al mismo tipo de jornadas de la corte portuguesa.
 
+El título de Melo remite a *Corte na Aldeia e Noites de Inverno* (1619), de Francisco Rodrigues Lobo, el diálogo en que
+unos caballeros retirados en una aldea discuten de cortesía durante las noches de invierno: la corte que falta se
+conserva en la aldea. El tono 51 parte de esa misma figura y la deshace, porque la corte que estaba en la aldea se
+marcha al bosque y quien habla es la aldea que se queda. Fray Felipe sirvió en la corte de Lisboa entre 1653 o 1654 y
+1668, en los últimos años como maestro de música de la Real Cámara de Alfonso VI, y es razonable situar en ese medio las
+dos piezas. El otro tono del cancionero en que la corte sale al campo, *Más valéis vos, Antona* (tono 58), es también de
+Fray Felipe, pero allí la corte es la de Madrid: las endechas de Bocángel llevan a la romería de Santiago el Verde, y su
+estribillo popular pone a una sola mujer por encima de *la corte toda*.
+
 [^melo]: Francisco Manuel de Melo, *La Avena de Tersícore*, tono XIV, en *Obras métricas*, 1665, t. II, pp. 62-63:
     *tengan, tengan, tengan las flores / que se huyen al monte / de haber muerto a toda la corte*.
 
