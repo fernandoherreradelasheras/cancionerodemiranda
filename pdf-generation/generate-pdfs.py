@@ -1133,6 +1133,28 @@ def derive_armor(mei_file, transposition):
     return original, encoded
 
 
+def derive_high_clefs(mei_file):
+    """True when the source is written in claves altas: the top staff's original
+    clef is G2. The original clef comes from the first <rdg type="app_clefs">,
+    which lists only the staves whose clef differs from the modern one; a staff
+    absent from it keeps its clef, so the first scoreDef gives it.
+
+    Deriving it from the transposition was wrong: tono 34 is transposed a fourth
+    down by an indication in the guion although it is written in claves bajas."""
+    root = ET.parse(mei_file).getroot()
+    top = min(root.xpath('(//mei:scoreDef)[1]//mei:staffDef/@n', namespaces=NSMAP), key=int)
+    clef = root.xpath(f'(//mei:rdg[@type="app_clefs"])[1]//mei:staffDef[@n="{top}"]/mei:clef',
+                      namespaces=NSMAP)
+    if clef:
+        shape, line = clef[0].get('shape'), clef[0].get('line')
+    else:
+        staff_def = root.xpath(f'(//mei:scoreDef)[1]//mei:staffDef[@n="{top}"]', namespaces=NSMAP)[0]
+        inner = staff_def.xpath('mei:clef', namespaces=NSMAP)
+        shape = inner[0].get('shape') if inner else staff_def.get('clef.shape')
+        line = inner[0].get('line') if inner else staff_def.get('clef.line')
+    return (shape, line) == ('G', '2')
+
+
 def prepare_tono_data(data, status):
     """Resolve file paths and enrich a tono's config for building: full paths,
     the parsed poem, authors/status/organic, armor, high-clefs flag. Returns the
@@ -1164,7 +1186,7 @@ def prepare_tono_data(data, status):
     encoding = data['encodingProperties']
     original, encoded = derive_armor(data['meiFile'], encoding.get('encodedTransposition', ''))
     encoding['originalArmor'], encoding['encodedArmor'] = original, encoded
-    data['high_clefs'] = original != encoded
+    data['high_clefs'] = derive_high_clefs(data['meiFile'])
     return data
 
 
