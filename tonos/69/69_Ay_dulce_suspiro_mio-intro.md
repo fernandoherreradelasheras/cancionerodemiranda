@@ -156,6 +156,5 @@ voces cambian de acorde en la negra. Cuando las voces callan en el primer tiempo
 entrada (cc. 1, 7, 17, 39, 47, 51 y 56). Donde el tenor calla (cc. 24-25), el tiple repite un grado más alto su frase de
 los cc. 17-19, y el guion sigue la secuencia con el bajo correspondiente.
 
-Las cuartas que el tiple forma sobre el bajo (cc. 56 y 62) están ya entre el tiple y el tenor de la fuente. Las del alto
-son 6/4 de paso y cadenciales en terceras con el tiple (cc. 8-9 y 28), la misma fórmula que la fuente usa en los cc. 56
-y 62.
+Las cuartas que el tiple forma sobre el bajo (cc. 2 y 62) están ya entre el tiple y el tenor de la fuente. Las del alto
+son 6/4 de paso y cadenciales en terceras con el tiple (cc. 9 y 28), la misma fórmula que la fuente usa en el c. 62.
