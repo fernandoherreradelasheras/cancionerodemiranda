@@ -23,19 +23,26 @@ Sobre origen textual del tono ***Helado sol en llamas***, véase la introducció
 
 ## Fuentes musicales
 
-El proceso de adaptación musical de este tono es casi tan complejo e interesate que el textual. La música del estribillo del tono del Cancionero de Miranda, *Pajarillo que cantas amante*, es una elaboración a cuatro voces de un tono a solo que **Cristobal Galán** compuso sobre el texto íntegro de la canción *Pajarillo que cantas ausente* del ***Eurídice y Orfeo*** de **Antonio de Solís**. El tiple 2º de nuestra versión a cuatro voces reproduce con notable fidelidad la melodía del solo de Galán al que se le añade una voz ornamental por encima con terceras y sextas paralelas alternando pasajes en imitación libre con otos con textua homofónica. El tenor proporciona un bajo funcional, a veces con línea independiente. Esta adaptación ignora las coplas que aparecen después del estribillo de Galán.
+El proceso de adaptación musical de este tono es casi tan complejo e interesate que el textual. La música del estribillo del tono del Cancionero de Miranda, *Pajarillo que cantas amante*, es una elaboración a cuatro voces del estribillo de un tono a solo que **Cristobal Galán** compuso sobre el texto de la canción *Pajarillo que cantas ausente* del ***Eurídice y Orfeo*** de **Antonio de Solís**. La obra de Solís se estrenó en Pamplona entre 1643 y 1644 antes de ser reelaborada para su representada en 1655 en el Coliseo del Buen Retiro[^solis]. Es poco probable que Galán compusiera el tono como parte de las representaciones de 1655, fecha en la que aún ejercía de maestro de capilla de la catedral de Cagliari. La representación en el Alcázar de Madrid en febero de 1684[^catom] encaja mejor con la biografía de Cristóbal Galán, pues en esas fechas era maestro de capilla de la Real Capilla. Stein propone a Manuela de Escamilla para el *la misma* que aparece en el encabezado de *Pajarillo que cantas ausente* de la compilación poética US-NYhsa Ms. B 2497 (ff. 51v-52r) y que reza: `Otro romanze que cantó la misma en la misma comedia y en el Retiro, y es la comedia de Uridice y Orfeo`[^gods]. De ser correcta esta identificación, documentaría otras representación madrileña porterior a la de 1655, fecha en la que Escamilla participaba ya en comedias en Madrid pero contaba con apenas siete años y se limitaba a «representar las terceras damas de la graciosidad». En cualquier caso, es posible que Galán compusiera el tono sobre el texto de Solís como obra autónoma sin relación a ninguna representación teatral.
 
-La fuente principal de el tono de Galán se encuentra en el manuscrito de la **Hispanic Society de Nueva York** US-NYhsa 380/824a/38,1 cuyo origen está en el entorno de la **Catedral de Burgos**[^1].
+[^gods]: STEIN, Louise K.: *Songs of Mortals, Dialogues of the Gods*, Oxford 1993. p 390.
+
+[^solis]: FERNÁNDEZ RODRÍGUEZ, Natalia: *Imagen, cuerpo y representación de la mujer en Eurídice y Orfeo de Antonio de Solís*, Criticón, 144, 2022. pp 69-86.
+
+[^catcom]: FERRER VALLS, Teresa et al. Base de datos de comedias mencionadas en la documentación teatral (1540-1700). CATCOM. Publicación en web: https://catcom.uv.es/
+
+La fuente principal del tono de Galán se encuentra en el manuscrito de la **Hispanic Society de Nueva York** US-NYhsa 380/824a/38,1 cuyo origen está en el entorno de la **Catedral de Burgos**[^1] y ha sido editado por Lola Josa y Mariano Lambea[^lambea]. El original está en el primer tono accidental, con final en sol y un bemol en la armadura, y Josa y Lambea lo transportan a la cuarta inferior. Destacan además como «muy oportunos» los cromatismos ascendentes del acompañamiento sobre *suspende* (cc. 24 y 26 de su edición), que el arreglo a cuatro conserva en el tenor (c. 71). 
+
+[^1]: ROS-Fábregas, Emilio: La biblioteca musical de Federico de Olmeda (1865 1909) en la "Hispanic Society of América" de Nueva York. Separata de la Revista De Musicología. Volumen XX, n.° 1, Enero-Diciembre de 1997
+
 
 ![Portada y coplas del manuscrito US-NYhsa 380/824a/38,1](assets/33_pajarillo_hsa.jpg)
 
-[^1]: ROS-Fábregas, Emilio: LA biblioteca musical de Federico de Olmeda (1865 1909) en la "Hispanic Society of América" de Nueva York. Separata de la Revista De Musicología. Volumen XX, n.° 1, Enero-Diciembre de 1997
-
-Lola Josa y Mariano Lambea editan el tono de Galán a partir de esta fuente[^lambea]. El original está en el primer tono accidental, con final en sol y un bemol en la armadura, y lo transportan a la cuarta inferior, la misma transposición que se aplica en esta edición al Cancionero de Miranda, cuyos libretes están en la misma tonalidad que el manuscrito de Nueva York. Destacan además como «muy oportunos» los cromatismos ascendentes del acompañamiento sobre *suspende* (cc. 24 y 26 de su edición), que el arreglo a cuatro conserva en el tenor (c. 71). Entre los testimonios poéticos que reúnen, uno de los de la propia Hispanic Society (Ms. B 2497) indica que el romance lo cantó en la comedia y en el Retiro «la mesma» cantante del anterior, que Louise Stein identifica con Manuela de Escamilla.
-
 [^lambea]: JOSA, Lola y LAMBEA, Mariano: *Manojuelo poético-musical de Nueva York*, nº 34, «Pajarillo que cantas ausente»: comentario en pp. 83-84, texto poético en pp. 139-140 y transcripción musical en pp. 289-290. Disponible en https://digital.csic.es/handle/10261/30987
 
-Existe otra fuente más atípica que requerirá estudiar de nuevo fuentes textuales para poder encajar todas las piezas. Se trata de una compilación de arias manuscrita conservada en la biblioteca del Conservatorio Real de Bruselas[^2].
+En el Archivo Histórico Arquidiocesano de Guatemala, con la signatura provisional GCA-Gaha Papeles de Música, S.232-08, se conserva un pliego con borradores en partitura de trece obras entre las que se encuentra un fragmento del tono a solo de Galán. El tono se puede identificar gracias a los fragmentos de la letra copiados bajo la música, unicos en el pliego: `no c    no      calla detente detente llo`.
+
+Existe otra fuente musical más atípica aún de este tono de Cristóbal Galán que requerirá consultar de nuevo fuentes textuales para poder encajar todas las piezas. Se trata de una compilación de arias manuscrita conservada en la biblioteca del Conservatorio Real de Bruselas[^2].
 
 ![Folio del B-Bc Ms. 15321 con el comienzo del tono de Galán](assets/33_pajarillo.jpg)
 
@@ -48,6 +55,10 @@ La descripción del volumen en la ficha catalográfica indica que se trata de 12
 [^3]: https://catalog.b-bc.org/cgi-bin/koha/opac-detail.pl?biblionumber=5263
 [^4]: NESTOLA, Barbara: Musica e stile francese nell'opera italiana tra Venezia, Roma e Napoli (1680--1715). Publicado en Analecta musicologica 52: Europäische Musiker in Venedig, Rom und Neapel (1650--1750)
 
+
+El tono del Cancionero de Miranda no hace uso ni de la música ni del texto de las coplas de Galán, *Calla, avecilla ignorante*. Para la música de las coplas del tono del Cancionero de Miranda, *Helado sol en llamas*, no se conoce ninguna otra fuente musical.
+
+
 ### Conclusiones
 
 El análisis detallado de las fuentes textuales y musicales de estos dos tonos revela un complejo proceso de recopilación, adaptación y reelaboración que abarca diversos contextos geográficos y litúrgicos. La intrincada red de relaciones entre los villancicos de Vicente Sánchez (Zaragoza, 1668), las versiones de Córdoba (1669) y Barbastro (1677), el villancico de Benito Bello de Torices recogido por Vermell (compilado en Borja a partir de 1690), y la canción de la comedia Eurídice y Orfeo de Antonio de Solís, demuestra una intensa labor de compilación y adaptación textual que transformó materiales de diversa procedencia, tanto sacros como profanos, tanto líricos como teatrales, en nuevas composiciones.
@@ -58,8 +69,8 @@ Dado el contexto de intensa actividad compilatoria y adaptativa textual que rode
 
 ## Difusión y pervivencia
 
-La difusión por tierras napolitanas es una muestra de la popularidad que debió de alcanzar el tono de Galán. Encontramos
-más trazas de esta popularidad en el archivo de la Catedral de Valladolid, donde encontramos una partichela suelta para
+La difusión hasta Burgos, Nápoles, Lisboa o Guatemala es una muestra de la popularidad que debió de alcanzar el tono de Galán durante la segunda mitad del siglo XVII.
+Encontramos más trazas de esta popularidad en el archivo de la Catedral de Valladolid, donde encontramos una partichela suelta para
 bajoncillos con la anotación de *"Pajarillos"* (E-V leg. 51/13) y otra de tenor *"Pajarillo que al alba saludas"* (E-V
 leg. 85/5). En los prolijos apuntes de Miguel Gómez Camargo del archivo de aquella catedral encontramos varias
 anotaciones que bien podrían ser contrafactas a lo divino del tono de Galán como la *"Pajarillo que lloras a muerte"*
@@ -69,12 +80,14 @@ anotaciones que bien podrían ser contrafactas a lo divino del tono de Galán co
 
 ## La música
 
+La presencia de este tono 
+
 Cada copla reúne dos cuartetas, y la alternancia métrica coincide con la de la textura: la cuarteta heptasílaba la canta
 el tiple 1º a solo (cc. 1-15) y la hexasílaba, las cuatro voces (cc. 16-32), en una escritura casi siempre homofónica
 que repite al final el último verso.
 
-El estribillo, cuyo tiple 2º sigue la melodía de Galán, interrumpe el canto donde el texto lo manda: *calla, no cantes*
-lo dice primero el tiple 1º solo (cc. 47-49) y lo retoman después las demás voces, una tras otra (cc. 50-52).
+El estribillo reelabora el solo de Galán, cuya melodía el tiple 2º sigue con notable fidelidad y añade una voz ornamental por encima con terceras y sextas paralelas alternando pasajes en imitación libre con otros con textura homofónica. El tenor proporciona un bajo funcional, a veces con línea independiente. La música interrumpe el canto donde el texto lo manda: *calla, no cantes* lo dice primero el tiple 1º solo (cc. 47-49) y lo retoman después las demás voces, una tras otra (cc. 50-52).
+
 
 ## La edición
 
