@@ -40,20 +40,21 @@ guitarra* recopilada por *Juan Antonio de Iza Zamácola* y publicada por primera
 
 ## La música
 
-La música sigue la cuarteta verso a verso: a cada verso le corresponde una frase musical, y cada frase acaba en cadencia. El
-primero y el último, que son los dos que dicen *imposible*, van en homofonía, llevan signo de repetición (cc. 1-4 y
-16-18) y cadencian sobre do. La copla empieza y acaba, pues, con la misma palabra y la misma cadencia, aunque el poema
-haya cambiado entretanto el sentido de la palabra.
+Cada verso de la cuarteta tiene su propia frase musical y termina en cadencia. El primero y el último van en
+homofonía, llevan signo de repetición (cc. 1-4 y 15-18) y cadencian sobre do. En la primera copla, la palabra
+*imposible* enlaza así dos frases con la misma cadencia, aunque su sentido haya cambiado entre una y otra.
 
-En medio, el segundo verso abandona la homofonía. *Y sus memorias me rinden* empieza en el tenor y las demás voces le
-van respondiendo a un compás de distancia cada una (cc. 5-7), hasta cadenciar sobre la (c. 10), lejos del do en que
-acaban las otras tres frases. En el c. 11 las voces callan mientras el guion mantiene el la, y la pregunta del tercer
-verso entra en negras (*¿quién dirá*); después vuelven las blancas y la cadencia sobre do de *me muero* (c. 14).
+En *Y sus memorias me rinden*, el tenor y el alto reconstruido entran juntos en el c. 5. Les responde el tiple
+segundo en el c. 6 y el primero en el c. 7. Las voces cadencian sobre la (c. 10), lejos del do en que acaban
+las otras tres frases. Durante los dos primeros tiempos del c. 11, el guion mantiene el la mientras las voces
+callan. En el tercer tiempo comienza la pregunta *¿quién dirá* con dos negras. La sílaba *rá* cae ya en la
+primera blanca del c. 12. La frase cadencia sobre do en *me muero* (c. 14).
 
 ## La edición
 
 La voz del alto, cuyo librete está perdido, es reconstrucción editorial. En los versos homofónicos hay poco margen de
-decisión, porque las demás voces van juntas en homofonía y el guion conservado fija el bajo. El margen es mayor en las entradas
-escalonadas del segundo verso (cc. 5-10), donde había que decidir cuándo entra el alto. El guion, que aquí sigue al
-tenor a la octava baja, no empieza hasta el c. 5, a la vez que él, así que el alto no puede entrar antes. En la
-reconstrucción entra con el tenor, va en terceras paralelas por encima de él y llega con él a la cadencia sobre la.
+decisión, porque las voces conservadas van juntas y el guion fija el bajo. En el segundo verso (cc. 5-10) se ha
+optado por hacer entrar al alto con el tenor. El guion dobla al tenor a la octava baja en la entrada, pero en el
+c. 6 repite el do bajo las dos notas que se han suplido en el tenor. El alto canta en terceras sobre el tenor
+hasta el primer tiempo del c. 8. En el segundo se une al tiple segundo en el la y enseguida vuelve a las
+terceras con el tenor. Ambas voces cierran el verso a distancia de quinta.
