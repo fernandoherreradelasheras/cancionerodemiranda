@@ -1,6 +1,6 @@
 El tono ***Perlas iban cogiendo*** pone en música seis cuartetas heptasílabas con asonancia á-o en los versos pares
-(*Tajo*, *claro*, *hallaron*, *alto*…), un romancillo de endechas, con una misma música de dieciséis compases en
-compás ternario seguida de una breve coda del guion.
+(*Tajo*, *claro*, *hallaron*, *alto*…), un romancillo de endechas, con una misma música de veinte compases en
+compás ternario que repite el último verso.
 
 ## El texto
 
@@ -20,9 +20,9 @@ el 18 y, aquí, la perla que las ninfas del Tajo encuentran en la propia reina.
 
 La copla es una declamación homofónica estricta, con una frase de cuatro compases por verso cortada por un silencio
 de las voces. Las cuatro frases comparten un mismo molde rítmico, que remata cada verso con la misma figura con puntillo
-en el tercer compás, y las dos primeras llevan signo de repetición (cc. 1-8). Las cadencias recorren do en *cogiendo*
-(c. 3), la en *Tajo* (c. 7), sol en *reina* (c. 11) y re en *claro* (c. 16). Al final, el guion repite solo el bajo
-del último verso (cc. 17-20), como una breve coda instrumental.
+en el tercer compás. Las cadencias recorren do en *cogiendo* (c. 3), la en *Tajo* (c. 7), sol en *reina* (c. 11) y re
+en *claro* (c. 16). El último verso se canta dos veces (cc. 13-20): los libretes de las voces lo indican con signos de
+repetición y el guion lo escribe por extenso.
 
 ## La edición
 
