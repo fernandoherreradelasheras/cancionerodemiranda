@@ -93,3 +93,11 @@ decisión es escaso, con el bajo fijado por el guion conservado. Es mayor en las
 (cc. 13-22), aunque las voces conservadas dejan trazado el camino: entran alternando mi y si, el tiple 1º en mi5, el
 tiple 2º en si4 y el tenor en si3. La reconstrucción da al alto la entrada que falta en esa serie, en mi4, entre la
 del tiple 2º y la del tenor (c. 16).
+
+Los cc. 17-19 repiten los cc. 14-16 sobre el mismo bajo, con las voces intercambiadas: el tenor retoma la línea del
+tiple 2º y el alto, una octava más abajo, la del tiple 1º (do♯, re, do♯, la, si). El alto sigue ese modelo nota por nota
+también en la cola del motivo, la bajada de tercera hasta la3 en la última sílaba de *admira* (c. 18) y la subida a si3
+en *sol*, aunque así va en octavas con el guion. No es una licencia de la edición: la fuente escribe esas mismas octavas
+entre el guion y la voz que canta la cola del motivo en las dos entradas anteriores, la del tiple 1º (cc. 15-16) y la
+del tiple 2º (cc. 17-18). Si el alto repitiera el do♯ en lugar de bajar al la, atacaría esa nota a la vez que el tiple
+2º, que empieza con ella su segunda entrada, y le taparía la cabeza del motivo.
