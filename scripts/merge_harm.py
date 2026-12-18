@@ -2,6 +2,7 @@ import lxml.etree as ET
 import sys
 import argparse
 import re
+from fractions import Fraction
 
 xml_ns = 'http://www.w3.org/XML/1998/namespace'
 mei_ns = 'http://www.music-encoding.org/ns/mei'
@@ -54,6 +55,218 @@ disonancias_map = {
 }
 
 
+# --- Suspension agents labelled as weak dissonances --------------------------
+#
+# humlib's "dissonant" filter (the one verovio applies) classifies each
+# dissonant note through an if / else if chain in which the weak-dissonance
+# branch (passing tones, neighbours, échappées...) comes before the suspension
+# branch. A note enters the weak branch as long as it is not longer than the
+# previous note of its own voice, and there its label depends only on the
+# melodic contour of that voice: whether the note it clashes with is a
+# suspension is never checked. Once labelled, the suspension branch is not tried
+# for that note. As a result, a voice acting as the agent of a suspension gets
+# "g" when its previous note is shorter than the dissonant one, but a
+# weak-dissonance label when it is just as long.
+#
+# Example: tono 14, m. 10, beat 1. Tiple 2 re-attacks D5, a seventh against E3
+# in the guion and E4 in the tenor; both reach E by step from D and then leap
+# down to A. humlib labels the D5 as a suspension ("s") and the tenor, which
+# comes from a quarter note, as its agent ("g"); but the guion, which comes from
+# a half note, gets "E" (upper échappée). Replacing that half note by two quarter
+# notes in the kern makes the guion get "g".
+#
+# Fix (correct_suspension_agents): a note with a weak-dissonance label, attacked
+# at the same tstamp at which another voice has a suspension, dissonant against
+# the suspended note and consonant with every other voice, is the agent of that
+# suspension and gets the matching agent label (s/o -> g, S -> G). If it is also
+# dissonant against some voice that is not suspended, humlib's label is kept,
+# since the weak dissonance may be real. Dissonance follows humlib: seconds and
+# sevenths (compound too) and fourths whose lower note is the lowest sounding one.
+#
+# As a safeguard, humlib's suspension label alone is not taken as proof: a
+# suspension only counts here if its note is held from before the tstamp or
+# repeats the pitch of the previous note of its voice; otherwise that note is
+# treated as any other voice. The suspension may be in the bass (2-3): e.g. tono
+# 47, m. 46, where the guion holds A3 while tiple 2 moves C5-B4 into the second.
+
+# humlib labels produced by the weak-dissonance branch
+WEAK_DISSONANCE_LABELS = set('PpNnEeJjAaCcKkIiDdQqBbVvWwTt')
+# Label of the suspended note -> label of its agent
+SUSPENSION_AGENT_LABELS = {'s': 'g', 'o': 'g', 'S': 'G'}
+EVENT_TAGS = {'note', 'rest', 'space', 'chord', 'mRest', 'mSpace', 'multiRest'}
+LONG_DURATIONS = {'breve': Fraction(2), 'long': Fraction(4), 'maxima': Fraction(8)}
+PNAMES = 'cdefgab'
+EPS = 1e-4
+
+
+def harm_label(harm):
+    rend = harm.find(f".//{{{mei_ns}}}rend")
+    el = rend if rend is not None else harm
+    return (el.text or '').strip()
+
+
+def set_harm_label(harm, label):
+    rend = harm.find(f".//{{{mei_ns}}}rend")
+    el = rend if rend is not None else harm
+    el.text = label
+
+
+def meter_units(root):
+    """meter.unit in force at each <measure>, in document order."""
+    unit, units = 4, {}
+    for el in root.iter(f"{{{mei_ns}}}scoreDef", f"{{{mei_ns}}}staffDef",
+                        f"{{{mei_ns}}}meterSig", f"{{{mei_ns}}}measure"):
+        tag = ET.QName(el).localname
+        if tag in ('scoreDef', 'staffDef') and el.get('meter.unit'):
+            unit = int(el.get('meter.unit'))
+        elif tag == 'meterSig' and el.get('unit'):
+            unit = int(el.get('unit'))
+        elif tag == 'measure':
+            units[el] = unit
+    return units
+
+
+def layer_events(el, ratio=Fraction(1)):
+    """Events of a layer in order, with the ratio of the enclosing <tuplet>s."""
+    for child in el:
+        if not isinstance(child.tag, str):
+            continue
+        tag = ET.QName(child).localname
+        if tag in EVENT_TAGS:
+            yield child, ratio
+        elif tag == 'tuplet':
+            num = int(child.get('num', '3'))
+            numbase = int(child.get('numbase', '2'))
+            yield from layer_events(child, ratio * Fraction(numbase, num))
+        else:
+            yield from layer_events(child, ratio)
+
+
+def event_duration(ev, ratio):
+    """Duration in whole notes, or None when it cannot be worked out."""
+    if ev.get('grace'):
+        return Fraction(0)
+    dur = ev.get('dur')
+    if dur in LONG_DURATIONS:
+        base = LONG_DURATIONS[dur]
+    elif dur and dur.isdigit():
+        base = Fraction(1, int(dur))
+    else:
+        return None
+    total, add = base, base
+    for _ in range(int(ev.get('dots', '0'))):
+        add /= 2
+        total += add
+    return total * ratio
+
+
+def diatonic(note):
+    return int(note.get('oct')) * 7 + PNAMES.index(note.get('pname'))
+
+
+def note_spans(measure, unit):
+    """Per staff: list of (start, end, [diatonic pitches]) in beats (tstamp,
+    starting at 1), rests included with no pitches. A staff with a layer that
+    cannot be measured is left out."""
+    spans = {}
+    for staff in measure.findall(f"{{{mei_ns}}}staff"):
+        lst = []
+        for layer in staff.findall(f"{{{mei_ns}}}layer"):
+            pos = Fraction(0)
+            for ev, ratio in layer_events(layer):
+                d = event_duration(ev, ratio)
+                if d is None:
+                    lst = None
+                    break
+                notes = ([ev] if ET.QName(ev).localname == 'note' else
+                         ev.findall(f"{{{mei_ns}}}note") if ET.QName(ev).localname == 'chord' else [])
+                pitches = [diatonic(n) for n in notes if n.get('pname') and n.get('oct')]
+                if d > 0:
+                    lst.append((1 + float(pos * unit), 1 + float((pos + d) * unit), pitches))
+                pos += d
+            if lst is None:
+                break
+        if lst is not None:
+            spans[staff.get('n')] = lst
+    return spans
+
+
+def is_dissonant(a, b, lowest):
+    """humlib's criterion: 2nds and 7ths, and 4ths over the lowest sounding note."""
+    low, high = min(a, b), max(a, b)
+    ic = (high - low) % 7
+    return ic in (1, 6) or (ic == 3 and low == lowest)
+
+
+def is_held(staff, t, spans, prev_spans):
+    """True if the note of `staff` sounding at tstamp `t` was already sounding
+    before `t`, or is attacked at `t` repeating a pitch of the previous event of
+    its staff (looked for in the previous measure if it starts the measure)."""
+    lst = spans.get(staff, [])
+    current = [(on, end, ps) for (on, end, ps) in lst if on - EPS <= t < end - EPS and ps]
+    if not current:
+        return False
+    on, _, pitches = current[0]
+    if on < t - EPS:
+        return True
+    previous = [ps for (o, end, ps) in lst if abs(end - on) < EPS]
+    if not previous and abs(on - 1) < EPS and prev_spans and prev_spans.get(staff):
+        previous = [max(prev_spans[staff], key=lambda ev: ev[1])[2]]
+    return bool(previous) and bool(set(previous[-1]) & set(pitches))
+
+
+def correct_suspension_agents(measure, unit, prev_measure=None, prev_unit=4):
+    """Relabel, in the <harm>s of one measure of verovio's analysis, the
+    suspension agents labelled as weak dissonances (see the comment above).
+    Returns the list of corrections made."""
+    by_tstamp = {}
+    for harm in measure.findall(f".//{{{mei_ns}}}harm"):
+        by_tstamp.setdefault(harm.get('tstamp'), []).append(harm)
+
+    spans, corrections = None, []
+    for tstamp, harms in by_tstamp.items():
+        suspended = [h for h in harms if harm_label(h) in SUSPENSION_AGENT_LABELS]
+        if not suspended or tstamp is None:
+            continue
+        if spans is None:
+            spans = note_spans(measure, unit)
+            prev_spans = note_spans(prev_measure, prev_unit) if prev_measure is not None else None
+        t = float(tstamp)
+        suspended = [h for h in suspended if is_held(h.get('staff'), t, spans, prev_spans)]
+        if not suspended:
+            continue
+        sounding = {st: [p for (on, end, ps) in lst if on - EPS <= t < end - EPS for p in ps]
+                    for st, lst in spans.items()}
+        attacked = {st: [p for (on, end, ps) in lst if abs(on - t) < EPS for p in ps]
+                    for st, lst in spans.items()}
+        all_pitches = [p for ps in sounding.values() for p in ps]
+        if not all_pitches:
+            continue
+        lowest = min(all_pitches)
+        suspended_staves = {h.get('staff') for h in suspended}
+
+        for harm in harms:
+            old = harm_label(harm)
+            staff = harm.get('staff')
+            notes = attacked.get(staff)
+            if old not in WEAK_DISSONANCE_LABELS or not notes:
+                continue
+            partners = [h for h in suspended if h.get('staff') != staff and
+                        any(is_dissonant(x, y, lowest)
+                            for x in notes for y in sounding.get(h.get('staff'), []))]
+            if not partners:
+                continue
+            if any(is_dissonant(x, y, lowest)
+                   for st, ps in sounding.items()
+                   if st != staff and st not in suspended_staves
+                   for x in notes for y in ps):
+                continue
+            new = SUSPENSION_AGENT_LABELS[harm_label(partners[0])]
+            set_harm_label(harm, new)
+            corrections.append((staff, tstamp, old, new, partners[0].get('staff')))
+    return corrections
+
+
 def measures_of(root, mdiv=None):
     """The measures to merge, restricted to a single <mdiv> when asked for.
 
@@ -102,12 +315,21 @@ def process_mei_files(file1_path, file2_path, output_path, mdiv=None):
               f"File1{where}: {len(measures1)}, File2: {len(measures2)}")
         return False
 
+    units = meter_units(root2)
+    prev_measure2 = None
+
     # Paired by position, not by @n: fix_mei_measure_ns.xsl numbers the analysis
     # from 1, so the numbering only coincides for the first mdiv of a score.
     for measure1, measure2 in zip(measures1, measures2):
         harm_elements = measure2.findall(f".//{{{mei_ns}}}harm")
 
         if harm_elements:
+            for staff, tstamp, old, new, sus_staff in correct_suspension_agents(
+                    measure2, units.get(measure2, 4),
+                    prev_measure2, units.get(prev_measure2, 4)):
+                print(f"m. {measure1.get('n')}, staff {staff}, tstamp {tstamp}: "
+                      f"'{old}' -> '{new}' (agent of the suspension in staff {sus_staff})")
+
             # The apparatus is selected by @type, both on the <app> and on the
             # reading: without it on the <app> score-viewer lists the analysis as
             # an editorial choice instead of handling it as a display option
@@ -124,7 +346,9 @@ def process_mei_files(file1_path, file2_path, output_path, mdiv=None):
                 rdg.append(harm_copy)
             
             measure1.append(app)
-    
+
+        prev_measure2 = measure2
+
     try:
         tree1.write(output_path, encoding='utf-8', xml_declaration=True)
         return True
