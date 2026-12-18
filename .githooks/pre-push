@@ -39,32 +39,50 @@ download_schema() {
     echo "$schema_file"
 }
 
+# Print "<sha> <path>" for every MEI file added, modified or renamed in the
+# commits being pushed. git passes one line per ref on stdin:
+#   <local ref> <local sha> <remote ref> <remote sha>
 get_modified_mei_files() {
     local remote="$1"
-    local url="$2"
-    
-    local remote_branch=$(git rev-parse --abbrev-ref --symbolic-full-name @{u} 2>/dev/null || echo "origin/main")
-    
-    if [ -z "$remote_branch" ] || [ "$remote_branch" = "origin/main" ]; then
-        # Try to find the default branch
-        local default_branch=$(git symbolic-ref refs/remotes/origin/HEAD 2>/dev/null | sed 's@^refs/remotes/origin/@@' || echo "main")
-        remote_branch="origin/$default_branch"
-    fi
-    
-    # Get list of modified files (added, modified, renamed) that are MEI files
-    git diff --name-only --diff-filter=AMR "$remote_branch"...HEAD | grep -i '\.mei$' || true
+    local zero=$(git hash-object --stdin </dev/null | tr '0-9a-f' '0')
+    local local_ref local_sha remote_ref remote_sha base
+
+    while read -r local_ref local_sha remote_ref remote_sha; do
+        # Deleting a remote ref: nothing to validate.
+        [ "$local_sha" = "$zero" ] && continue
+
+        if [ "$remote_sha" != "$zero" ] && git cat-file -e "$remote_sha^{commit}" 2>/dev/null; then
+            # Existing remote ref: changes since the common ancestor.
+            base=$(git merge-base "$remote_sha" "$local_sha" 2>/dev/null || true)
+            if [ -n "$base" ]; then
+                git diff --name-only --diff-filter=AMR "$base" "$local_sha"
+            else
+                git ls-tree -r --name-only "$local_sha"
+            fi
+        else
+            # New remote ref (or remote tip not fetched): files touched by the
+            # commits not yet on any branch of this remote that still exist in
+            # the pushed tree.
+            git log --format= --name-only --diff-filter=AMR "$local_sha" --not --remotes="$remote" |
+                sort -u |
+                while IFS= read -r f; do
+                    [ -n "$f" ] && git cat-file -e "$local_sha:$f" 2>/dev/null && echo "$f"
+                done
+        fi | grep -i '\.mei$' | sed "s|^|$local_sha |" || true
+    done | sort -u -k2,2
 }
 
 validate_mei_file() {
     local schema_file="$1"
-    local mei_file="$2"
-    local temp_dir="$3"
+    local sha="$2"
+    local mei_file="$3"
+    local temp_dir="$4"
 
     print_status "Validating $mei_file..."
 
     local staged_copy="$temp_dir/$(echo "$mei_file" | tr '/' '_')"
-    if ! git show "HEAD:$mei_file" > "$staged_copy" 2>/dev/null; then
-        print_error "No se pudo extraer $mei_file desde HEAD."
+    if ! git show "$sha:$mei_file" > "$staged_copy" 2>/dev/null; then
+        print_error "No se pudo extraer $mei_file desde ${sha:0:8}."
         return 1
     fi
 
@@ -87,7 +105,7 @@ main() {
     print_status "Starting MEI file validation for push to $remote ($url)"
     
     local mei_files
-    mei_files=$(get_modified_mei_files "$remote" "$url")
+    mei_files=$(get_modified_mei_files "$remote")
     
     if [ -z "$mei_files" ]; then
         print_status "No MEI files modified. Skipping validation."
@@ -95,7 +113,7 @@ main() {
     fi
     
     print_status "Found MEI files to validate:"
-    echo "$mei_files" | sed 's/^/  - /'
+    echo "$mei_files" | cut -d' ' -f2- | sed 's/^/  - /'
     
     local temp_dir
     temp_dir=$(mktemp -d)
@@ -111,10 +129,10 @@ main() {
     local total_files=0
     local valid_files=0
     
-    while IFS= read -r mei_file; do
+    while read -r sha mei_file; do
         if [ -n "$mei_file" ]; then
             total_files=$((total_files + 1))
-            if validate_mei_file "$schema_file" "$mei_file" "$temp_dir"; then
+            if validate_mei_file "$schema_file" "$sha" "$mei_file" "$temp_dir"; then
                 valid_files=$((valid_files + 1))
             else
                 validation_failed=1
