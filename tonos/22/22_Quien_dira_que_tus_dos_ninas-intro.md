@@ -30,8 +30,9 @@ cadencian en los mismos grados.
 
 ## La música
 
-Cada uno de los tres primeros versos es una frase con su propia cadencia. El primero se
-detiene en la (c. 3), y un compás de guion solo lo separa del siguiente. El segundo repite
+Cada uno de los tres primeros versos es una frase con su propia cadencia. El primero, con
+signo de repetición, se detiene en la (c. 3), y un compás de guion solo enlaza tanto con la
+repetición como con el verso siguiente. El segundo repite
 tres veces su final, *tal traza, tal traza, tal traza*, y cierra cada repetición con una
 cadencia frigia sobre si (cc. 8, 9 y 10): la insistencia en una cadencia que no da reposo
 deja el verso en suspenso hasta que el tercero vuelve a la, ahora con cadencia perfecta
