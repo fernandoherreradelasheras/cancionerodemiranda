@@ -46,10 +46,12 @@ el canto que suena sobre él.
 
 Para la reconstrucción editorial de voz del alto, cuyo librete está perdido, la primera
 sección de las coplas (cc. 1 - 27) presenta poco margen al tratarse de canto en homofonía.
-En el final de las coplas el alto repite primero (cc. 27-28) el tema presentado por el tiple 2º
-y luego ha de anticipar (cc. 28-29) el que se propará después al resto de voces. En el estribillo
+En el final de las coplas el alto repite primero a la octava baja (cc. 27-28) el tema presentado
+por el tiple 2º y luego ha de anticipar (cc. 28-29) el que se propagará después al resto de voces. En el estribillo
 tiene que ser el alto el que introduzca en solitario el tema en los dos primeros compases
-(cc. 38-39) a los que luego se irán sumando el resto de voces progresivamente. A partir del c.66-c67, 
+(cc. 38-39) a los que luego se irán sumando el resto de voces progresivamente. En los cc. 60-62,
+con el tenor en silencio, el alto es la voz más grave del trío y canta la línea que el guion dobla
+a la octava baja, la misma con que dobla al tenor desde el c. 62. A partir del c.66-c67, 
 donde el tenor dobla al tiple 1º, el alto dobla al tiple 2º ya que, de otro modo, esta voz intermedia 
 quedaría sepultada entre el resto. De aquí al final, este esquema se alterna con partes de canto
 homofónico entre las cuatro voces en las que el alto completa la armonía.
