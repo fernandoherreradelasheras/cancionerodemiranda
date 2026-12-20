@@ -102,10 +102,10 @@ sube, con un ritmo más sencillo que funde las notas repetidas y omite las de pa
 lleva un bajo armónico propio. Alterna do y sol bajo las primeras entradas de *Abejuela* (cc. 1-6) y da la fundamental
 de cada entrada de *mira* en la cadena de quintas descendentes do-fa-si♭-mi♭ (cc. 23-26). Bajo el solo del tiple 2º (cc.
 65-71) repite el bajo que el tenor da a esa misma melodía en los cc. 54-56, primero un grado más abajo y luego a la
-octava alta, y en el c. 85 dobla la melodía del tiple 1º, la misma que el tenor canta como bajo dos compases después. En
+octava alta, y en los cc. 85-86, donde solo cantan el tiple 1º y el alto, dobla al alto, que es la voz más grave. En
 los silencios de un tiempo que separan las frases (cc. 1, 13, 23, 45, 53, 92 y 104) ataca la nota o la armonía de la
 entrada siguiente. Con el tenor cantando, solo se aparta de él para dar la fundamental donde doblarlo dejaría una cuarta
-o un 6/4 sobre el bajo (cc. 10, 12 y 22) y para pasar a la octava baja en el c. 79. Las cuartas que los tiples forman
+o un 6/4 sobre el bajo (cc. 10, 12 y 22). Las cuartas que los tiples forman
 sobre el bajo en el estribillo son notas de paso (cc. 15, 27, 29, 32, 35 y 50) o retardos y apoyaturas que resuelven en
 la tercera (cc. 51, 90, 96 y 100-101); están ya entre los tiples y el tenor de la fuente y, como suelen hacer los
 guiones conservados del cancionero, el guion las mantiene al doblar al tenor.
