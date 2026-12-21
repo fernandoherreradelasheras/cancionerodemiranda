@@ -53,11 +53,14 @@ guion aclara: `solos por quinto tom, os altos, os tiples, os tenores, os altos`.
 
 La voz del alto, cuyo librete está perdido, es reconstrucción editorial, que en este tono requiere también del texto de
 su solo en cada copla, tal como se explica más arriba. En el estribillo, de escritura imitativa, la reconstrucción
-integra el alto en las cadenas de entradas de las demás voces, y ahí el margen de decisión es considerable. En un
-pasaje es el propio guion el que señala la línea perdida: en los cc. 17-20 abandona su bajo y toma el ritmo vocal de la
-línea inferior del dúo de *que me llevan suspiros al aire*, que ninguna de las voces conservadas canta. Se la damos al
-alto, que cruza así por debajo del tenor y pasa a ser la voz más grave; las octavas que forma con el guion son las del
-*basso seguente* que la dobla. Para el
-solo de las coplas, en cambio, la fuente da una base firme: durante esos compases el guion repite nota por nota el bajo
-que sostiene los solos del tiple 2º y del tenor, que cantan sobre él una misma melodía, y la reconstrucción le da al
-alto esa misma melodía.
+integra el alto en las cadenas de entradas de las demás voces, y ahí el margen de decisión es considerable. En un pasaje
+es el propio guion el que señala la línea perdida: en los cc. 17-20 abandona su bajo y toma el ritmo vocal de la línea
+inferior del dúo de *que me llevan suspiros al aire*, que ninguna de las voces conservadas canta. Se la damos al alto,
+que cruza así por debajo del tenor y pasa a ser la voz más grave; las octavas que forma con el guion son las del *basso
+seguente* que la dobla. En *al bien de mis males* (cc. 21-30) el alto es la última entrada: entra en el c. 25, un compás
+después del tenor, con la cadena de retardos descendente que cantan el tiple 1º y el tenor. En los huecos anteriores, a
+un compás de las demás entradas, el bajo ya ha cambiado bajo la cadena y las ligaduras caerían en séptimas o novenas
+atacadas contra él. Por eso el alto canta el pasaje una sola vez, como el tenor, y deja solo al tiple 1º en la segunda
+exposición (cc. 26-30). Para el solo de las coplas, en cambio, la fuente da una base firme: durante esos compases el
+guion repite nota por nota el bajo que sostiene los solos del tiple 2º y del tenor, que cantan sobre él una misma
+melodía, y la reconstrucción le da al alto esa misma melodía.
