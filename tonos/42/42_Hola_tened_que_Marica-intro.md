@@ -118,10 +118,12 @@ completa la armonía. En *fulminando sus donaires* se empareja con el tenor (cc.
 terceras y sextas, la línea que el tiple 2º repetirá al unísono dos compases después, cuando los tiples retomen el
 pasaje (cc. 6-7). En *sobre las flores se cae*, que los tiples cantan contra el verso anterior en el tenor, cierra la
 cadena de entradas escalonadas del tiple 1º (c. 10) y el tiple 2º (c. 11) en el c. 12. En el estribillo canta en acorde
-con las demás voces *corrido va el Amor* y la cadena de *ay* (cc. 40-45 y 75-80). Calla en el dúo en canon del tenor y
-el tiple 1º sobre *no volverá el Amor* (cc. 29-34) y, en su repetición (cc. 35-40), toma con las mismas notas el lugar
-del tiple 1º. En *y corriendo sangre de él* entra imitando al tiple 1º al unísono un compás después (c. 49), antes del
-tiple 2º (c. 50), y en el dúo siguiente del tenor y el tiple 1º (cc. 52-63) calla, como el tiple 2º.
+con las demás voces *corrido va el Amor* y la cadena de *ay* (cc. 40-45 y 75-80). En *corrido va* (cc. 25-26 y 71-72)
+completa el fabordón de los tiples sobre el re tenido del tenor y en *va* baja a do, por debajo del tenor, para dar el
+acorde de fa completo sin la séptima que el re formaría con el do del tiple 2º. Calla en el dúo en canon del tenor y el
+tiple 1º sobre *no volverá el Amor* (cc. 29-34) y, en su repetición (cc. 35-40), toma con las mismas notas el lugar del
+tiple 1º. En *y corriendo sangre de él* entra imitando al tiple 1º al unísono un compás después (c. 49), antes del tiple
+2º (c. 50), y en el dúo siguiente del tenor y el tiple 1º (cc. 52-63) calla, como el tiple 2º.
 
 El guion se ha reconstruido como un *basso seguente* sobre el tenor, que es la práctica dominante en los guiones
 conservados del cancionero. Lo dobla a la octava baja cuando el tenor canta en torno a su do y su re centrales y al
