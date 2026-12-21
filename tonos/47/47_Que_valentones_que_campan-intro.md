@@ -77,7 +77,9 @@ fuente fijan el acorde de cada sílaba, el margen de decisión ha sido escaso. E
 que decidir dónde entra el alto y a qué altura toma el sujeto, y en algunos pasajes también que no entre. Bajo *de
 encontrar a Jacinta* del tiple 2º (cc. 25-27) y en los ecos finales de *siempre acuchillan* (cc. 93-96), los tiples
 bajan al registro del alto y el tenor sube al suyo, de modo que las tres voces de la fuente ocupan ya las notas del
-acorde: allí el alto calla, o se alterna con el tenor.
+acorde: allí el alto calla, o se alterna con el tenor. En *siempre acuchillan* (cc. 69-72) el alto toma el sujeto a la
+octava baja, como el tenor, porque a la altura de los tiples quedaría por encima del tiple 1º y una tercera por encima
+de su ámbito en el resto del tono; a cambio baja hasta fa y cruza por debajo del tenor en la carrera de *acuchillan*.
 
 El guion se ha reconstruido como un *basso seguente* sobre el tenor, que es la práctica dominante en los guiones
 conservados del cancionero: lo dobla al unísono cuando el tenor canta en su registro grave y a la octava baja cuando
