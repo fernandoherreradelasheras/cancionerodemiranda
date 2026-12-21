@@ -37,3 +37,13 @@ La voz del alto, cuyo librete está perdido, es reconstrucción editorial. En la
 sobre el bajo del guion conservado, el margen de decisión es escaso. En el estribillo, construido sobre entradas
 imitativas y repeticiones de palabras sueltas (*quiebra*, *corre*, *vete*), la reconstrucción es más conjetural: ha
 habido que decidir dónde entra el alto y qué motivo de las demás voces retoma.
+
+En los pasajes en que las voces se contestan por parejas *anda* y *vete* (cc. 47-50, 54-57, 79-82 y 92-94), el tiple 2º
+repite al tiple 1º a la misma altura, y el alto repite del mismo modo al tenor: *anda* baja una tercera y *vete* sube de
+la sensible a la tónica. Lo apoya el guion, que lleva esas mismas notas cuando el tenor calla y solo puede estar
+cantando el alto. Como los tiples de la fuente, el alto y el tenor coinciden al unísono en la nota en que una pareja
+releva a la otra.
+
+Al guion le faltan dos compases en el cambio de pauta de los cc. 36-38: trae una sola vez el si-do y el sol♯-la que el
+tenor repite. Se suplen los cc. 36 y 38 doblando al tenor, y así se mantiene el fa5 del tiple 2º en el c. 36, que repite
+el c. 35 con los tiples intercambiados.
