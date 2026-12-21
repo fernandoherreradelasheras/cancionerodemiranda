@@ -81,7 +81,9 @@ La voz del alto, cuyo librete está perdido, es reconstrucción editorial. Esta 
 música, la parte del texto que al comienzo del estribillo canta el alto a solo. Para ese texto cantado por el alto, el
 guion fija el número de sílabas y el segundo diálogo (donde el tenor hace el solo) da el modelo, del que salen *Cintia,
 deidad*, *de Cintia* y *Porque no puede serlo / de cosa más linda*. Más conjetural es el comienzo *¡Viva Cintia!* (cc.
-23-28), que no tiene paralelo en los solos del tenor.
+23-28), que no tiene paralelo en los solos del tenor. La música de esas llamadas la da el guion, que dobla al alto a la
+octava baja en la primera (cc. 23-24); con esa misma octava, la segunda (cc. 25-26) repite la llamada a la quinta baja
+en lugar de subir a la altura de los tiples, aunque llegue así a sol3, la nota más grave del alto en todo el tono.
 
 Para la música, en la homofonía de las coplas y de la parte final del estribillo (cc. 1-10, 39-43 y 70-81) el margen de
 decisión alto es escaso, ya que el alto ha de completar la armonía. En las imitaciones (cc. 11-20 y 55-69) ha habido que
