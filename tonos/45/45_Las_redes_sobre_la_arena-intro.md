@@ -76,9 +76,15 @@ apretada, hasta la cadencia final sobre la (cc. 22-32).
 El guion, que el Cancionero de Miranda no trae para este tono, se toma del Cancionero Poético-Musical Hispánico de
 Lisboa, que aporta también algunas lecturas del tiple 2º; el alto, que falta en ambos cancioneros, es reconstrucción
 editorial. La primera sección de las coplas, homofónica, se limita a completar la armonía. Para las entradas imitativas
-escalonadas de la sección final, se ha decidido entrar en el segundo tiempo del c. 6 frente a entrar al final del c. 5
-por un detalle interno: entre el c. 5 y el c. 6 hay octavas paralelas entre el tiple 2º y el guion, algo que sería solo
-aceptable si el tiple 2º fuera la voz más grave que el *basso seguente* doble una octava por abajo. Como en esa parte el
-tenor está callando, la única opción para que el tiple 2º sea la voz más grave es que el alto calle también. Algo
-parecido sucede en el estribillo en el c. 24: solo si el alto calla sería aceptable el unísono en Re4 entre el tiple 1º,
-que sería la voz más grave, y el guion.
+escalonadas de la sección final, se ha decidido que el alto entre en la última corchea del segundo tiempo del c. 6, un
+tiempo después del tenor y con su mismo ritmo y contorno, de modo que las cuatro voces entran escalonadas por parejas
+(tiple 2º y tiple 1º; tenor y alto), frente a entrar al final del c. 5, por un detalle interno: entre el c. 5 y el c. 6
+hay octavas paralelas entre el tiple 2º y el guion, algo que sería solo aceptable si el tiple 2º fuera la voz más grave
+que el *basso seguente* doble una octava por abajo. Como en esa parte el tenor está callando, la única opción para que
+el tiple 2º sea la voz más grave es que el alto calle también. Algo parecido sucede en el estribillo en el c. 24: solo
+si el alto calla sería aceptable el unísono en Re4 entre el tiple 1º, que sería la voz más grave, y el guion. El
+estribillo empieza con la misma disposición: el alto entra con la cabeza de *¡Qué poco importan quejas* un tiempo
+después del tiple 1º y una octava por debajo (c. 8), igual que el tenor sigue al tiple 2º en el c. 9, y cierra la frase
+repitiendo *quejas* en la semicadencia del c. 10, mientras el tiple 1º canta solo *qué poco valen ansias*. En los cc.
+8-9 el guion lleva una línea propia (la3 re4 do4 si♭3 la3) que podría ser también la de un alto que entrara a la vez que
+el tiple 1º; se ha preferido mantener en el estribillo las entradas escalonadas de las coplas.
