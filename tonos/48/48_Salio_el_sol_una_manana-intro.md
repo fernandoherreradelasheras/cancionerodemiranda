@@ -80,10 +80,14 @@ y el tenor baja a la2. Los cc. 80-81 repiten los dos anteriores como un eco (con
 La voz del alto, cuyo librete está perdido, es reconstrucción editorial. Esta reconstrucción incluye, además de la
 música, la parte del texto que al comienzo del estribillo canta el alto a solo. Para ese texto cantado por el alto, el
 guion fija el número de sílabas y el segundo diálogo (donde el tenor hace el solo) da el modelo, del que salen *Cintia,
-deidad*, *de Cintia* y *Porque no puede serlo / de cosa más linda*. Más conjetural es el comienzo *¡Viva Cintia!* (cc.
-23-28), que no tiene paralelo en los solos del tenor. La música de esas llamadas la da el guion, que dobla al alto a la
-octava baja en la primera (cc. 23-24); con esa misma octava, la segunda (cc. 25-26) repite la llamada a la quinta baja
-en lugar de subir a la altura de los tiples, aunque llegue así a sol3, la nota más grave del alto en todo el tono.
+deidad*, *de Cintia* y *Porque no puede serlo / de cosa más linda*.
+
+Más conjetural es el comienzo *¡Viva Cintia!* (cc. 23-28), que no tiene paralelo en los solos del tenor. El guion lleva
+ahí una línea propia de un bajo, la-mi-sol-re, y no se ha querido dar al alto esa misma línea a la octava. Se ha tomado
+como modelo la aclamación a cuatro de los cc. 39-40, donde las voces repiten nota en *viva* y suben al llegar a
+*Cintia*, como vuelven a hacer en las entradas de los cc. 57-62. El alto canta la línea con que la dice allí el tiple
+2º, fa♯-fa♯-la-si, un tono más abajo y con su mismo ritmo (cc. 23-24). La segunda llamada la repite a la quinta
+inferior, como hace el guion (cc. 25-26), y la tercera, solo *Cintia*, vuelve a las notas de la primera (cc. 27-28).
 
 Para la música, en la homofonía de las coplas y de la parte final del estribillo (cc. 1-10, 39-43 y 70-81) el margen de
 decisión alto es escaso, ya que el alto ha de completar la armonía. En las imitaciones (cc. 11-20 y 55-69) ha habido que
