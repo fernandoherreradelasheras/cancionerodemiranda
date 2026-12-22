@@ -225,6 +225,7 @@
             <zone xml:id="zone-75" ulx="459" uly="966" lrx="460" lry="967"/>
             <zone xml:id="zone-76" ulx="543" uly="984" lrx="544" lry="985"/>
             <zone xml:id="zone-77" ulx="624" uly="968" lrx="625" lry="969"/>
+            <zone xml:id="zone-300" ulx="692" uly="948" lrx="693" lry="949"/>
             <zone xml:id="zone-84" ulx="769" uly="926" lrx="770" lry="927"/>
             <zone xml:id="zone-88" ulx="836" uly="947" lrx="837" lry="948"/>
             <zone xml:id="zone-89" ulx="907" uly="993" lrx="908" lry="994"/>
@@ -1024,7 +1025,8 @@
                      <staff n="5">
                         <layer n="1">
                            <note xml:id="g44_m2_1" dur="4" pname="c" accid="s" oct="3"/>
-                           <note xml:id="g44_m2_2" dur="4" pname="f" accid.ges="s" oct="2"/>
+                           <note xml:id="g44_m2_2a" dur="8" pname="d" oct="3"/>
+                           <note xml:id="g44_m2_2" dur="8" pname="f" accid.ges="s" oct="2"/>
                            <note xml:id="g44_m2_3" dur="4" pname="g" accid="s" oct="2"/>
                            <note xml:id="g44_m2_4" dur="4" pname="a" oct="2"/>
                         </layer>
@@ -2288,13 +2290,7 @@
                      </staff>
                      <staff n="2">
                         <layer n="1">
-                           <choice xml:id="cueio113">
-                              <corr/>
-                              <sic>
-                                 <note xml:id="n44t2m6sic" dur="2" pname="d" accid="s" oct="5"/>
-                              </sic>
-                           </choice>
-                           <note xml:id="n44t2m6e" dur="1" pname="e" oct="5" facs="#zone-84">
+                           <note xml:id="n44t2m6d" dur="2" pname="d" accid="s" oct="5" facs="#zone-300">
                               <verse n="1">
                                  <syl con="d" wordpos="i">fir</syl>
                               </verse>
@@ -2311,12 +2307,12 @@
                                  <syl con="d" wordpos="i">che</syl>
                               </verse>
                            </note>
+                           <note xml:id="n44t2m6e" dur="2" pname="e" oct="5" facs="#zone-84"/>
                         </layer>
-                        <annot plist="#cueio113 #n44t2m6e">Mínima en Sol♯ antes de la semibreve en La en el manuscrito (Re♯ y Mi con la transposición). Se elimina la mínima, que desplaza el tiple 2º respecto a las demás voces, y se compensa con dos semínimas suplidas en el c. 10.</annot>
                      </staff>
                      <staff n="3">
                         <layer n="1">
-                           <note dur="1" pname="b" oct="4">
+                           <note xml:id="n44alm6b" dur="1" pname="b" oct="4">
                               <verse n="1">
                                  <syl con="d" wordpos="i">fir</syl>
                               </verse>
@@ -2361,6 +2357,17 @@
                            <note xml:id="g44_m6_1" dur="1" pname="b" oct="2"/>
                         </layer>
                      </staff>
+                     <tie startid="#n44alm6b" endid="#n44alm7b"/>
+                     <tie startid="#n44t2m6e" endid="#n44t2m7e"/>
+                     <slur startid="#n44t2m6d" endid="#n44t2m7e"/>
+                     <app type="dissonant_analysis">
+                        <lem/>
+                        <rdg type="dissonant_analysis">
+                           <harm type="rdiss" n="8" staff="2" tstamp="3" place="above">
+                              <rend label="suspensión falsa abordada por grado descendente">f</rend>
+                           </harm>
+                        </rdg>
+                     </app>
                   </measure>
                   <measure n="7">
                      <staff n="1">
@@ -2403,6 +2410,7 @@
                      </staff>
                      <staff n="2">
                         <layer n="1">
+                           <note xml:id="n44t2m7e" dur="2" pname="e" oct="5" facs="#zone-84"/>
                            <note xml:id="genid-1" dur="2" pname="d" accid="s" oct="5" facs="#zone-88">
                               <verse n="1">
                                  <syl wordpos="t">me,</syl>
@@ -2420,27 +2428,11 @@
                                  <syl wordpos="t">ios,</syl>
                               </verse>
                            </note>
-                           <note xml:id="n2i39102" dur="2" pname="b" oct="4" facs="#zone-89">
-                              <verse n="1">
-                                 <syl con="d" wordpos="i">sur</syl>
-                              </verse>
-                              <verse n="2">
-                                 <syl>nem</syl>
-                              </verse>
-                              <verse n="3">
-                                 <syl>por</syl>
-                              </verse>
-                              <verse n="4">
-                                 <syl con="d" wordpos="i">zom</syl>
-                              </verse>
-                              <verse n="5">
-                                 <syl con="d" wordpos="i">sem</syl>
-                              </verse>
-                           </note>
                         </layer>
                      </staff>
                      <staff n="3">
                         <layer n="1">
+                           <note xml:id="n44alm7b" dur="2" pname="b" oct="4"/>
                            <note dur="2" pname="f" accid.ges="s" oct="4">
                               <verse n="1">
                                  <syl wordpos="t">me,</syl>
@@ -2456,23 +2448,6 @@
                               </verse>
                               <verse n="5">
                                  <syl wordpos="t">ios,</syl>
-                              </verse>
-                           </note>
-                           <note xml:id="noxdn53k" dur="2" pname="d" accid="s" oct="4">
-                              <verse n="1">
-                                 <syl con="d" wordpos="i">sur</syl>
-                              </verse>
-                              <verse n="2">
-                                 <syl>nem</syl>
-                              </verse>
-                              <verse n="3">
-                                 <syl>por</syl>
-                              </verse>
-                              <verse n="4">
-                                 <syl con="d" wordpos="i">zom</syl>
-                              </verse>
-                              <verse n="5">
-                                 <syl con="d" wordpos="i">sem</syl>
                               </verse>
                            </note>
                         </layer>
@@ -2520,11 +2495,27 @@
                            <note xml:id="g44_m7_1" dur="1" pname="b" oct="2"/>
                         </layer>
                      </staff>
+                     <dir startid="#n7y8zm8" place="above">brando</dir>
                      <tie startid="#g44_m7_1" endid="#g44_m8_1"/>
                      <tie startid="#nzavug3" endid="#njtlwdc"/>
                      <tie startid="#n7y8zm8" endid="#nutyc4v"/>
-                     <tie startid="#n2i39102" endid="#n2i39103"/>
-                     <tie staff="3" startid="#noxdn53k" endid="#nmi4d2oc"/>
+                     <app type="dissonant_analysis">
+                        <lem/>
+                        <rdg type="dissonant_analysis">
+                           <harm type="rdiss" n="2" staff="5" tstamp="1" place="above">
+                              <rend label="agente de suspensión binaria">g</rend>
+                           </harm>
+                           <harm type="rdiss" n="4" staff="4" tstamp="1" place="above">
+                              <rend label="solo disonante contra disonancia conocida desc.">y</rend>
+                           </harm>
+                           <harm type="rdiss" n="8" staff="2" tstamp="1" place="above">
+                              <rend label="suspensión binaria">s</rend>
+                           </harm>
+                           <harm type="rdiss" n="10" staff="1" tstamp="1" place="above">
+                              <rend label="agente de suspensión binaria">g</rend>
+                           </harm>
+                        </rdg>
+                     </app>
                   </measure>
                   <measure n="8">
                      <staff n="1">
@@ -2568,7 +2559,23 @@
                      </staff>
                      <staff n="2">
                         <layer n="1">
-                           <note xml:id="n2i39103" dur="4" pname="b" oct="4" facs="#zone-89"/>
+                           <note xml:id="n2i39102" dur="2" dots="1" pname="b" oct="4" facs="#zone-89">
+                              <verse n="1">
+                                 <syl con="d" wordpos="i">sur</syl>
+                              </verse>
+                              <verse n="2">
+                                 <syl>nem</syl>
+                              </verse>
+                              <verse n="3">
+                                 <syl>por</syl>
+                              </verse>
+                              <verse n="4">
+                                 <syl con="d" wordpos="i">zom</syl>
+                              </verse>
+                              <verse n="5">
+                                 <syl con="d" wordpos="i">sem</syl>
+                              </verse>
+                           </note>
                            <note dur="4" pname="b" oct="4" facs="#zone-94">
                               <verse n="1">
                                  <syl wordpos="t">da</syl>
@@ -2586,29 +2593,28 @@
                                  <syl wordpos="t">pre</syl>
                               </verse>
                            </note>
-                           <note xml:id="n2i39104" dur="2" pname="b" oct="4" facs="#zone-95">
-                              <verse n="1">
-                                 <syl con="d" wordpos="i">pa</syl>
-                              </verse>
-                              <verse n="2">
-                                 <syl con="d" wordpos="m">dig</syl>
-                              </verse>
-                              <verse n="3">
-                                 <syl con="d" wordpos="m">lan</syl>
-                              </verse>
-                              <verse n="4">
-                                 <syl con="u">das</syl>
-                              </verse>
-                              <verse n="5">
-                                 <syl>de</syl>
-                              </verse>
-                           </note>
                         </layer>
                      </staff>
                      <staff n="3">
                         <layer n="1">
-                           <note xml:id="nmi4d2oc" dur="4" pname="d" accid.ges="s" oct="4"/>
-                           <note dur="4" pname="e" oct="4">
+                           <note dur="2" dots="1" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl con="d" wordpos="i">sur</syl>
+                              </verse>
+                              <verse n="2">
+                                 <syl>nem</syl>
+                              </verse>
+                              <verse n="3">
+                                 <syl>por</syl>
+                              </verse>
+                              <verse n="4">
+                                 <syl con="d" wordpos="i">zom</syl>
+                              </verse>
+                              <verse n="5">
+                                 <syl con="d" wordpos="i">sem</syl>
+                              </verse>
+                           </note>
+                           <note dur="4" pname="g" oct="4">
                               <verse n="1">
                                  <syl wordpos="t">da</syl>
                               </verse>
@@ -2623,23 +2629,6 @@
                               </verse>
                               <verse n="5">
                                  <syl wordpos="t">pre</syl>
-                              </verse>
-                           </note>
-                           <note xml:id="neooz9ff" dur="2" pname="g" oct="4">
-                              <verse n="1">
-                                 <syl con="d" wordpos="i">pa</syl>
-                              </verse>
-                              <verse n="2">
-                                 <syl con="d" wordpos="m">dig</syl>
-                              </verse>
-                              <verse n="3">
-                                 <syl con="d" wordpos="m">lan</syl>
-                              </verse>
-                              <verse n="4">
-                                 <syl con="u">das</syl>
-                              </verse>
-                              <verse n="5">
-                                 <syl>de</syl>
                               </verse>
                            </note>
                         </layer>
@@ -2691,19 +2680,20 @@
                      <tie startid="#g44_m8_1" endid="#g44_m9_1"/>
                      <tie startid="#n1tgb5ef" endid="#n166mn93"/>
                      <tie startid="#n4mkyui" endid="#n1tnh4xz"/>
-                     <tie startid="#n2i39104" endid="#n2i39105"/>
-                     <tie staff="3" startid="#neooz9ff" endid="#n631069"/>
                      <app type="dissonant_analysis">
                         <lem/>
                         <rdg type="dissonant_analysis">
-                           <harm type="rdiss" n="4" staff="4" tstamp="2" place="above">
-                              <rend label="solo disonante contra disonancia conocida desc.">y</rend>
+                           <harm type="rdiss" n="6" staff="3" tstamp="1" place="above">
+                              <rend label="agente de suspensión binaria">g</rend>
                            </harm>
-                           <harm type="rdiss" n="6" staff="3" tstamp="2" place="above">
-                              <rend label="nota cambiata larga ascendente">K</rend>
+                           <harm type="rdiss" n="10" staff="1" tstamp="1" place="above">
+                              <rend label="suspensión binaria">s</rend>
                            </harm>
                            <harm type="rdiss" n="10" staff="1" tstamp="3" place="above">
-                              <rend label="disonancia no clasificada, intervalo de 4ª" color="red">z</rend>
+                              <rend label="suspensión falsa abordada por grado ascendente">F</rend>
+                           </harm>
+                           <harm type="rdiss" n="8" staff="2" tstamp="4" place="above">
+                              <rend label="solo disonante contra disonancia conocida desc.">y</rend>
                            </harm>
                         </rdg>
                      </app>
@@ -2747,7 +2737,23 @@
                      </staff>
                      <staff n="2">
                         <layer n="1">
-                           <note xml:id="n2i39105" dur="4" pname="b" oct="4" facs="#zone-95"/>
+                           <note xml:id="n2i39104" dur="2" dots="1" pname="b" oct="4" facs="#zone-95">
+                              <verse n="1">
+                                 <syl con="d" wordpos="i">pa</syl>
+                              </verse>
+                              <verse n="2">
+                                 <syl con="d" wordpos="m">dig</syl>
+                              </verse>
+                              <verse n="3">
+                                 <syl con="d" wordpos="m">lan</syl>
+                              </verse>
+                              <verse n="4">
+                                 <syl con="u">das</syl>
+                              </verse>
+                              <verse n="5">
+                                 <syl>de</syl>
+                              </verse>
+                           </note>
                            <note dur="4" pname="b" oct="4" facs="#zone-100">
                               <verse n="1">
                                  <syl wordpos="t">ra</syl>
@@ -2762,46 +2768,27 @@
                                  <syl con="d" wordpos="i">ven</syl>
                               </verse>
                            </note>
-                           <note xml:id="n2i39106" dur="4" pname="b" oct="4" facs="#zone-101">
-                              <verse n="1">
-                                 <syl con="d" wordpos="i">tan</syl>
-                              </verse>
-                              <verse n="2">
-                                 <syl wordpos="t">ções</syl>
-                              </verse>
-                              <verse n="3">
-                                 <syl>os</syl>
-                              </verse>
-                              <verse n="4">
-                                 <syl con="d" wordpos="i">á</syl>
-                              </verse>
-                              <verse n="5">
-                                 <syl con="d" wordpos="m">tu</syl>
-                              </verse>
-                           </note>
-                           <note xml:id="n2i39107" dur="4" pname="b" oct="4" facs="#zone-102">
-                              <verse n="1">
-                                 <syl wordpos="t">tas,</syl>
-                              </verse>
-                              <verse n="2">
-                                 <syl>de</syl>
-                              </verse>
-                              <verse n="3">
-                                 <syl con="d" wordpos="i">ho</syl>
-                              </verse>
-                              <verse n="4">
-                                 <syl con="b" wordpos="t">guas</syl>
-                                 <syl>os,</syl>
-                              </verse>
-                              <verse n="5">
-                                 <syl wordpos="t">ras,</syl>
-                              </verse>
-                           </note>
                         </layer>
                      </staff>
                      <staff n="3">
                         <layer n="1">
-                           <note xml:id="n631069" dur="4" pname="g" oct="4"/>
+                           <note dur="2" dots="1" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl con="d" wordpos="i">pa</syl>
+                              </verse>
+                              <verse n="2">
+                                 <syl con="d" wordpos="m">dig</syl>
+                              </verse>
+                              <verse n="3">
+                                 <syl con="d" wordpos="m">lan</syl>
+                              </verse>
+                              <verse n="4">
+                                 <syl con="u">das</syl>
+                              </verse>
+                              <verse n="5">
+                                 <syl>de</syl>
+                              </verse>
+                           </note>
                            <note dur="4" pname="f" accid.ges="s" oct="4">
                               <verse n="1">
                                  <syl wordpos="t">ra</syl>
@@ -2814,41 +2801,6 @@
                               </verse>
                               <verse n="5">
                                  <syl con="d" wordpos="i">ven</syl>
-                              </verse>
-                           </note>
-                           <note dur="4" pname="g" oct="4">
-                              <verse n="1">
-                                 <syl con="d" wordpos="i">tan</syl>
-                              </verse>
-                              <verse n="2">
-                                 <syl wordpos="t">ções</syl>
-                              </verse>
-                              <verse n="3">
-                                 <syl>os</syl>
-                              </verse>
-                              <verse n="4">
-                                 <syl con="d" wordpos="i">á</syl>
-                              </verse>
-                              <verse n="5">
-                                 <syl con="d" wordpos="m">tu</syl>
-                              </verse>
-                           </note>
-                           <note dur="4" pname="g" oct="4">
-                              <verse n="1">
-                                 <syl wordpos="t">tas,</syl>
-                              </verse>
-                              <verse n="2">
-                                 <syl>de</syl>
-                              </verse>
-                              <verse n="3">
-                                 <syl con="d" wordpos="i">ho</syl>
-                              </verse>
-                              <verse n="4">
-                                 <syl con="b" wordpos="t">guas</syl>
-                                 <syl>os</syl>
-                              </verse>
-                              <verse n="5">
-                                 <syl wordpos="t">ras</syl>
                               </verse>
                            </note>
                         </layer>
@@ -2913,6 +2865,20 @@
                         </layer>
                      </staff>
                      <tie startid="#n1iy7mus" endid="#nq598cl"/>
+                     <app type="dissonant_analysis">
+                        <lem/>
+                        <rdg type="dissonant_analysis">
+                           <harm type="rdiss" n="8" staff="2" tstamp="1" place="above">
+                              <rend label="agente de suspensión binaria">g</rend>
+                           </harm>
+                           <harm type="rdiss" n="10" staff="1" tstamp="1" place="above">
+                              <rend label="suspensión binaria">s</rend>
+                           </harm>
+                           <harm type="rdiss" n="10" staff="1" tstamp="2" place="above">
+                              <rend label="échappée superior">E</rend>
+                           </harm>
+                        </rdg>
+                     </app>
                   </measure>
                   <measure n="10">
                      <staff n="1">
@@ -2971,43 +2937,41 @@
                      </staff>
                      <staff n="2">
                         <layer n="1">
-                           <supplied xml:id="ciwu349">
-                              <note xml:id="n1ciwu349" dur="4" pname="b" oct="4">
-                                 <verse n="1">
-                                    <syl con="d" wordpos="i">tan</syl>
-                                 </verse>
-                                 <verse n="2">
-                                    <syl con="d" wordpos="i">Jo</syl>
-                                 </verse>
-                                 <verse n="3">
-                                    <syl>os</syl>
-                                 </verse>
-                                 <verse n="4">
-                                    <syl con="d" wordpos="i">á</syl>
-                                 </verse>
-                                 <verse n="5">
-                                    <syl con="d" wordpos="i">tu</syl>
-                                 </verse>
-                              </note>
-                              <note xml:id="n2ciwu349" dur="4" pname="b" oct="4">
-                                 <verse n="1">
-                                    <syl wordpos="t">tas,</syl>
-                                 </verse>
-                                 <verse n="2">
-                                    <syl wordpos="t">ve,</syl>
-                                 </verse>
-                                 <verse n="3">
-                                    <syl con="d" wordpos="i">ho</syl>
-                                 </verse>
-                                 <verse n="4">
-                                    <syl con="b" wordpos="t">guas</syl>
-                                    <syl>os</syl>
-                                 </verse>
-                                 <verse n="5">
-                                    <syl wordpos="t">ras</syl>
-                                 </verse>
-                              </note>
-                           </supplied>
+                           <note xml:id="n2i39106" dur="4" pname="b" oct="4" facs="#zone-101">
+                              <verse n="1">
+                                 <syl con="d" wordpos="i">tan</syl>
+                              </verse>
+                              <verse n="2">
+                                 <syl wordpos="t">ções</syl>
+                              </verse>
+                              <verse n="3">
+                                 <syl>os</syl>
+                              </verse>
+                              <verse n="4">
+                                 <syl con="d" wordpos="i">á</syl>
+                              </verse>
+                              <verse n="5">
+                                 <syl con="d" wordpos="m">tu</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="n2i39107" dur="4" pname="b" oct="4" facs="#zone-102">
+                              <verse n="1">
+                                 <syl wordpos="t">tas,</syl>
+                              </verse>
+                              <verse n="2">
+                                 <syl>de</syl>
+                              </verse>
+                              <verse n="3">
+                                 <syl con="d" wordpos="i">ho</syl>
+                              </verse>
+                              <verse n="4">
+                                 <syl con="b" wordpos="t">guas</syl>
+                                 <syl>os</syl>
+                              </verse>
+                              <verse n="5">
+                                 <syl wordpos="t">ras</syl>
+                              </verse>
+                           </note>
                            <note dur="4" pname="a" oct="4" facs="#zone-109">
                               <verse n="1">
                                  <syl con="d" wordpos="i">tan</syl>
@@ -3032,9 +2996,6 @@
                               <verse n="2">
                                  <syl wordpos="t">ve,</syl>
                               </verse>
-                              <verse n="3">
-                                 <syl con="d" wordpos="m">zon</syl>
-                              </verse>
                               <verse n="4">
                                  <syl wordpos="t">pes,</syl>
                               </verse>
@@ -3043,10 +3004,44 @@
                               </verse>
                            </note>
                         </layer>
-                        <annot plist="#ciwu349">Semínimas suplidas para compensar la mínima eliminada en el c. 6.</annot>
                      </staff>
                      <staff n="3">
                         <layer n="1">
+                           <note dur="4" pname="e" oct="4">
+                              <verse n="1">
+                                 <syl con="d" wordpos="i">tan</syl>
+                              </verse>
+                              <verse n="2">
+                                 <syl wordpos="t">ções</syl>
+                              </verse>
+                              <verse n="3">
+                                 <syl>os</syl>
+                              </verse>
+                              <verse n="4">
+                                 <syl con="d" wordpos="i">á</syl>
+                              </verse>
+                              <verse n="5">
+                                 <syl con="d" wordpos="m">tu</syl>
+                              </verse>
+                           </note>
+                           <note dur="4" pname="e" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="t">tas,</syl>
+                              </verse>
+                              <verse n="2">
+                                 <syl>de</syl>
+                              </verse>
+                              <verse n="3">
+                                 <syl con="d" wordpos="i">ho</syl>
+                              </verse>
+                              <verse n="4">
+                                 <syl con="b" wordpos="t">guas</syl>
+                                 <syl>os</syl>
+                              </verse>
+                              <verse n="5">
+                                 <syl wordpos="t">ras</syl>
+                              </verse>
+                           </note>
                            <note dur="4" pname="e" oct="4">
                               <verse n="1">
                                  <syl con="d" wordpos="i">tan</syl>
@@ -3076,23 +3071,6 @@
                               </verse>
                               <verse n="5">
                                  <syl wordpos="t">bres,</syl>
-                              </verse>
-                           </note>
-                           <note xml:id="n963298" dur="2" pname="e" oct="4">
-                              <verse n="1">
-                                 <syl con="d" wordpos="i">vo</syl>
-                              </verse>
-                              <verse n="2">
-                                 <syl con="d" wordpos="i">Jo</syl>
-                              </verse>
-                              <verse n="3">
-                                 <syl con="d" wordpos="m">zon</syl>
-                              </verse>
-                              <verse n="4">
-                                 <syl con="d" wordpos="i">gol</syl>
-                              </verse>
-                              <verse n="5">
-                                 <syl con="d" wordpos="i">po</syl>
                               </verse>
                            </note>
                         </layer>
@@ -3155,14 +3133,12 @@
                            <note xml:id="g44_m10_2" dur="2" pname="a" oct="2"/>
                         </layer>
                      </staff>
-                     <tie startid="#g44_m10_2" endid="#g44_m11_1"/>
-                     <slur staff="3" startid="#n963298" endid="#n844519"/>
                      <tie startid="#n1cg0nsv" endid="#nabhqsq"/>
                      <app type="dissonant_analysis">
                         <lem/>
                         <rdg type="dissonant_analysis">
                            <harm type="rdiss" n="6" staff="3" tstamp="1" place="above">
-                              <rend label="disonancia no clasificada, intervalo de 2ª o 7ª" color="red">Z</rend>
+                              <rend label="anticipación descendente">a</rend>
                            </harm>
                            <harm type="rdiss" n="8" staff="2" tstamp="4" place="above">
                               <rend label="nota de paso descendente">p</rend>
@@ -3218,6 +3194,9 @@
                               <verse n="2">
                                  <syl con="d" wordpos="i">Jo</syl>
                               </verse>
+                              <verse n="3">
+                                 <syl con="d" wordpos="m">zon</syl>
+                              </verse>
                               <verse n="4">
                                  <syl con="d" wordpos="i">gol</syl>
                               </verse>
@@ -3246,7 +3225,23 @@
                      </staff>
                      <staff n="3">
                         <layer n="1">
-                           <note xml:id="n844519" dur="2" pname="a" oct="4"/>
+                           <note dur="2" pname="a" oct="4">
+                              <verse n="1">
+                                 <syl con="d" wordpos="i">vo</syl>
+                              </verse>
+                              <verse n="2">
+                                 <syl con="d" wordpos="i">Jo</syl>
+                              </verse>
+                              <verse n="3">
+                                 <syl con="d" wordpos="m">zon</syl>
+                              </verse>
+                              <verse n="4">
+                                 <syl con="d" wordpos="i">gol</syl>
+                              </verse>
+                              <verse n="5">
+                                 <syl con="d" wordpos="i">po</syl>
+                              </verse>
+                           </note>
                            <note dur="2" pname="b" oct="4">
                               <verse n="1">
                                  <syl wordpos="t">zes.</syl>
@@ -3290,24 +3285,10 @@
                      </staff>
                      <staff n="5">
                         <layer n="1">
-                           <note xml:id="g44_m11_1" dur="2" pname="a" oct="2"/>
-                           <note xml:id="g44_m11_2" dur="2" pname="g" accid="s" oct="2"/>
+                           <note xml:id="g44_m11_1" dur="2" pname="f" accid="n" oct="3"/>
+                           <note xml:id="g44_m11_2" dur="2" pname="e" oct="3"/>
                         </layer>
                      </staff>
-                     <app type="dissonant_analysis">
-                        <lem/>
-                        <rdg type="dissonant_analysis">
-                           <harm type="rdiss" n="2" staff="5" tstamp="1" place="above">
-                              <rend label="suspensión binaria">s</rend>
-                           </harm>
-                           <harm type="rdiss" n="4" staff="4" tstamp="1" place="above">
-                              <rend label="suspensión binaria">s</rend>
-                           </harm>
-                           <harm type="rdiss" n="10" staff="1" tstamp="1" place="above">
-                              <rend label="agente de suspensión binaria">g</rend>
-                           </harm>
-                        </rdg>
-                     </app>
                   </measure>
                   <sb/>
                </section>
@@ -3912,7 +3893,8 @@
                      </staff>
                      <staff n="5">
                         <layer n="1">
-                           <note xml:id="g44_m20_1" dur="1" dots="1" pname="a" oct="2"/>
+                           <note xml:id="g44_m20_1" dur="2" pname="b" oct="2"/>
+                           <note xml:id="g44_m20_2" dur="1" pname="a" oct="2"/>
                         </layer>
                      </staff>
                   </measure>
@@ -4723,14 +4705,9 @@
                                  <syl con="d" wordpos="i">u</syl>
                               </verse>
                            </note>
-                           <note dur="2" pname="f" accid="n" oct="4" stem.dir="up">
+                           <note dur="1" pname="f" accid="n" oct="4">
                               <verse n="1">
                                  <syl wordpos="t">ma</syl>
-                              </verse>
-                           </note>
-                           <note dur="2" pname="f" accid.ges="n" oct="4" stem.dir="up">
-                              <verse n="1">
-                                 <syl con="d" wordpos="i">pe</syl>
                               </verse>
                            </note>
                         </layer>
@@ -4789,19 +4766,19 @@
                      </staff>
                      <staff n="3">
                         <layer n="1">
-                           <note dur="2" pname="d" oct="4" stem.dir="up">
+                           <note dur="2" pname="f" accid="n" oct="4" stem.dir="up">
+                              <verse n="1">
+                                 <syl con="d" wordpos="i">pe</syl>
+                              </verse>
+                           </note>
+                           <note dur="2" pname="f" accid.ges="n" oct="4" stem.dir="up">
                               <verse n="1">
                                  <syl wordpos="t">nha</syl>
                               </verse>
                            </note>
-                           <note dur="2" pname="c" oct="4" stem.dir="up">
+                           <note dur="2" pname="d" oct="4" stem.dir="up">
                               <verse n="1">
                                  <syl>com</syl>
-                              </verse>
-                           </note>
-                           <note dur="2" pname="f" accid="n" oct="4" stem.dir="up">
-                              <verse n="1">
-                                 <syl con="d" wordpos="i">ou</syl>
                               </verse>
                            </note>
                         </layer>
@@ -4868,7 +4845,7 @@
                         <layer n="1">
                            <note xml:id="nmebg1h" dur="1" dots="1" pname="a" oct="4">
                               <verse n="1">
-                                 <syl con="u" wordpos="t">tra</syl>
+                                 <syl con="d" wordpos="i">ou</syl>
                               </verse>
                            </note>
                         </layer>
@@ -4898,7 +4875,6 @@
                         </layer>
                      </staff>
                      <tie startid="#nmebg1h" endid="#n1b9ax50"/>
-                     <slur staff="3" startid="#nmebg1h" endid="#n121915"/>
                      <app type="dissonant_analysis">
                         <lem/>
                         <rdg type="dissonant_analysis">
@@ -4945,7 +4921,11 @@
                      <staff n="3">
                         <layer n="1">
                            <note xml:id="n1b9ax50" dur="2" pname="a" oct="4" stem.dir="up"/>
-                           <note xml:id="n121915" dur="1" pname="g" oct="4"/>
+                           <note xml:id="n121915" dur="1" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="t">tra</syl>
+                              </verse>
+                           </note>
                         </layer>
                      </staff>
                      <staff n="4">
