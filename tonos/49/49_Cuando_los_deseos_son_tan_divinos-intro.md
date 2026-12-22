@@ -81,6 +81,7 @@ los deseos*, ahora en valores más breves.
 ## La edición
 
 La voz del alto, perdida tanto en el Cancionero de Miranda como en el Cancionero poético-musical hispano de Lisboa, se
-toma del manuscrito de Múnich. Se han enmendado dos de sus lecturas, que se señalan en el aparato: el sostenido de los
-cc. 19-20, que el copista pone ante el re y no ante el fa, y el mi de *lástima* en el c. 43, que deja una novena sin
-resolver y el acorde de re sin tercera al final de la frase.
+toma del manuscrito de Múnich. Se han enmendado cuatro de sus lecturas, que se señalan en el aparato: el sostenido de los
+cc. 19-20, que el copista pone ante el re y no ante el fa; el mi de *lástima* en el c. 43, que deja una novena sin
+resolver y el acorde de re sin tercera al final de la frase; y el ritmo de los cc. 77 y 78-79, que se iguala con el de
+las otras voces.
