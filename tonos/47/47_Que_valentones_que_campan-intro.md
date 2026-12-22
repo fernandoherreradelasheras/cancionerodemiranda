@@ -63,8 +63,9 @@ luego sobre fa (cc. 55-57); *con valentía* suena tres veces, y la última se de
 sección: el tiple 1º expone solo el sujeto, el tiple 2º le responde a la misma altura dos compases después y el tenor
 entra con la segunda mitad, *siempre acuchillan*, a la octava baja (c. 67). El sujeto une dos ideas contrapuestas: *a
 las más libres almas* va en notas repetidas, y *acuchillan* en una carrera de semínimas que baja de re a fa por la
-segunda aumentada do♯-si♭ (tiple 1º, c. 67). La fuente escribe ese intervalo en todas las carreras, y en las que
-cadencian en la (cc. 78, 80 y 82) añade otra segunda aumentada, fa-sol♯, al cerrarlas. Las entradas se suceden sobre
+segunda aumentada do♯-si♭ (tiple 1º, c. 67). Ese intervalo se da en todas las carreras, aunque en dos de ellas (cc. 77 y
+81) el do♯ es editorial. En las que cadencian en la hay otra segunda aumentada, fa-sol♯, al cerrarlas: la fuente la
+escribe en dos (cc. 78 y 80), y en la tercera (c. 82) el sostenido es también editorial. Las entradas se suceden sobre
 una armonía que oscila entre re menor y la mayor, hasta que el sujeto se transporta a la quinta baja (cc. 83-87). El
 tono termina con una cadena de ecos: los dos tiples se pasan compás a compás *siempre acuchillan* en una fórmula
 descendente (cc. 91-96), antes de la cadencia final en re.
@@ -78,7 +79,7 @@ que decidir dónde entra el alto y a qué altura toma el sujeto, y en algunos pa
 encontrar a Jacinta* del tiple 2º (cc. 25-27) y en los ecos finales de *siempre acuchillan* (cc. 93-96), los tiples
 bajan al registro del alto y el tenor sube al suyo, de modo que las tres voces de la fuente ocupan ya las notas del
 acorde: allí el alto calla, o se alterna con el tenor. En *siempre acuchillan* (cc. 69-72) el alto toma el sujeto a la
-octava baja, como el tenor, porque a la altura de los tiples quedaría por encima del tiple 1º y una tercera por encima
+octava baja, como el tenor, porque a la altura de los tiples quedaría por encima del tiple 1º y una cuarta por encima
 de su ámbito en el resto del tono; a cambio baja hasta fa y cruza por debajo del tenor en la carrera de *acuchillan*.
 
 El guion se ha reconstruido como un *basso seguente* sobre el tenor, que es la práctica dominante en los guiones
