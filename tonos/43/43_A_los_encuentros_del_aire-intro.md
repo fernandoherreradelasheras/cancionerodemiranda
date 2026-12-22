@@ -53,13 +53,14 @@ bajo, y en el c. 62 lleva do-mi-fa♯ bajo las terceras de los tiples. Con el te
 donde mantiene el do bajo el la-si-do del tenor, que va en décimas con el tiple 1º, para que el re de paso del tiple no
 forme una cuarta sobre el bajo, y en la cadencia que cierra las coplas, frigia como las de los cc. 6-7 y 68-69: en el c.
 12 baja a do con el alto, que hace por debajo del tenor el descenso do-si, mientras el la del tiple 1º sube a si sin
-alterarse, y en el c. 13 da la fundamental si bajo el re♯ del tenor.
+alterarse, y en el c. 13 da la fundamental si bajo el re♯ del tenor. También se aparta de él en el c. 47, donde baja a
+si con el alto, por debajo del tenor, para que el sol tenido del tiple 1º no quede en cuarta sobre el bajo.
 
 Las cuartas que los tiples forman sobre el bajo son casi todas notas de paso de los tiples o del propio tenor (cc. 2, 8,
-21, 27, 37, 53, 59, 64-65 y 67-69), además del retardo del tenor en el c. 6, el del tiple 1º en el c. 47 y la bordadura
-del tiple 2º en el c. 60; están ya entre los tiples y el tenor de la fuente y, como suelen hacer los guiones conservados
-del cancionero, el guion las mantiene al doblar al tenor. La del c. 1, que nace al anticipar el bajo del compás
-siguiente, es la misma nota de paso que la fuente trae en el c. 2 sobre el tenor. Las del alto son el retardo de la
-cadencia del c. 7, una nota de paso en terceras con el tiple 2º en el c. 51 y la bordadura del c. 40, también en
-terceras con el tiple 2º, que repite la que el tiple 2º canta en el lugar paralelo del c. 60. Las octavas y quintas
-paralelas que el guion reproduce en los cc. 44-45 y 48-49 son las que forman en la fuente el tiple 1º y el tenor.
+21, 27, 37, 53, 59, 64-65 y 67-69), además del retardo del tenor en el c. 6 y la bordadura del tiple 2º en el c. 60;
+están ya entre los tiples y el tenor de la fuente y, como suelen hacer los guiones conservados del cancionero, el guion
+las mantiene al doblar al tenor. La del c. 1, que nace al anticipar el bajo del compás siguiente, es la misma nota de
+paso que la fuente trae en el c. 2 sobre el tenor. Las del alto son el retardo de la cadencia del c. 7, una nota de paso
+en terceras con el tiple 2º en el c. 51 y la bordadura del c. 40, también en terceras con el tiple 2º, que repite la que
+el tiple 2º canta en el lugar paralelo del c. 60. Las octavas y quintas paralelas que el guion reproduce en los cc.
+44-45 y 48-49 son las que forman en la fuente el tiple 1º y el tenor.
