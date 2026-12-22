@@ -132,9 +132,7 @@ la octava grave. Simplifica el ritmo del tenor fundiendo sus notas repetidas y e
 algunas notas de paso (cc. 4, 19 y 22), pero en el c. 5 conserva sus negras, porque reducirlas dejaría el fa♯ de paso
 del alto en cuarta aumentada sobre el bajo. En los compases en que callan todas las voces (cc. 20, 23, 66, 69 y 81)
 lleva un enlace de dos notas hacia la entrada siguiente; en el c. 8 ataca en el primer tiempo el re con que entrará el
-tenor, y bajo el si con que el tiple 1º cierra a solo el canon (c. 34) da la dominante mi. Con el tenor cantando solo se
-aparta de él en la cadencia del c. 84, donde da la fundamental mi bajo el si del tenor para no dejar el mi del alto en
-cuarta sobre el bajo.
+tenor, y bajo el si con que el tiple 1º cierra a solo el canon (c. 34) da la dominante mi.
 
 Las cuartas que los tiples forman sobre el bajo son notas de paso (cc. 2, 9, 18 y 26 y sus repeticiones), apoyaturas y
 retardos cadenciales que resuelven en la tercera (cc. 14, 33, 56, 62 y 86) o disonancias que nacen de la cadena de
