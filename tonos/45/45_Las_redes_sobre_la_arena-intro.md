@@ -67,9 +67,10 @@ homofonía hasta el último verso, *que las ondas convierten la piedra en agua*,
 de la cadencia sobre la (cc. 5-7).
 
 El estribillo, más de tres veces más largo, arranca con *¡Qué poco importan quejas* en entradas sucesivas que bajan por
-grados (cc. 8-10) y, tras un compás del guion solo, encadena *que siempre las finezas* en imitación hasta las notas
-largas de *nacieron desdichadas* (cc. 13-21). Toda la letra se canta después una segunda vez con música nueva, más
-apretada, hasta la cadencia final sobre la (cc. 22-32).
+grados (cc. 8-10) y, tras un compás en que el alto repite a solo *qué poco valen ansias* sobre el guion (c. 11) y la
+respuesta de las cuatro voces (c. 12), encadena *que siempre las finezas* en imitación hasta las notas largas de
+*nacieron desdichadas* (cc. 13-21). Toda la letra se canta después una segunda vez con música nueva, más apretada, hasta
+la cadencia final sobre la (cc. 22-32).
 
 ## La edición
 
@@ -82,9 +83,18 @@ tiempo después del tenor y con su mismo ritmo y contorno, de modo que las cuatr
 hay octavas paralelas entre el tiple 2º y el guion, algo que sería solo aceptable si el tiple 2º fuera la voz más grave
 que el *basso seguente* doble una octava por abajo. Como en esa parte el tenor está callando, la única opción para que
 el tiple 2º sea la voz más grave es que el alto calle también. Algo parecido sucede en el estribillo en el c. 24: solo
-si el alto calla sería aceptable el unísono en Re4 entre el tiple 1º, que sería la voz más grave, y el guion. El
-estribillo empieza con la misma disposición: el alto entra con la cabeza de *¡Qué poco importan quejas* un tiempo
-después del tiple 1º y una octava por debajo (c. 8), igual que el tenor sigue al tiple 2º en el c. 9, y cierra la frase
-repitiendo *quejas* en la semicadencia del c. 10, mientras el tiple 1º canta solo *qué poco valen ansias*. En los cc.
-8-9 el guion lleva una línea propia (la3 re4 do4 si♭3 la3) que podría ser también la de un alto que entrara a la vez que
-el tiple 1º; se ha preferido mantener en el estribillo las entradas escalonadas de las coplas.
+si el alto calla sería aceptable el unísono en Re4 entre el tiple 1º, que sería la voz más grave, y el guion.
+
+El arranque del estribillo admite dos lecturas. Desde el c. 8 hasta mediado el c. 9 el tenor calla y el guion lleva una
+línea (la3 re4 do4 si♭3 la3 si♭3 la3) que tiene las siete notas y el ritmo de *¡Qué poco importan quejas* y que va casi
+toda en décimas con el tiple 1º. Podría estar doblando a un alto que entrara a la vez que él y fuera ahí la voz más
+grave. Pero un bajo que acompañe nota contra nota esa melodía sale así sin necesidad de otra voz, y el guion tampoco
+sigue al tenor cuando este entra en el c. 9: solo lo dobla de continuo desde el c. 10. Se ha preferido por eso la
+entrada escalonada que sugieren las voces conservadas. El tiple 2º repite en el c. 9 la entrada del tiple 1º y el tenor
+lo sigue un tiempo después; del mismo modo, el alto sigue aquí un tiempo después al tiple 1º (c. 8), con la cabeza del
+motivo a la quinta inferior. Terminada la frase, se une al tiple 1º en *qué poco valen ansias* (cc. 9-10), en terceras
+sobre el tenor.
+
+En el c. 11 callan las tres voces conservadas, pero el guion se mueve con el mismo ritmo con que acompaña a todas en el
+compás siguiente. Se ha supuesto que cantaba ahí el alto, y se le ha dado a solo el motivo de *qué poco valen ansias*
+que canta el tiple 1º en el c. 12, una cuarta más abajo.
