@@ -388,7 +388,65 @@ it:
 An `<annot>` with no `@plist` inside the score is not an editorial note; inside
 the poem it is a text note (§8).
 
-### 4.3 Attributes that reach the page
+### 4.3 How to word the note
+
+A note on the music says **what the source reads where the edition departs from
+it**, in as few words as possible. The model is A-R Editions'
+[Critical Notes 101](https://www.areditions.com/blog/post/critical-notes-101) and
+[102](https://www.areditions.com/blog/post/critical-notes-102-syntax-made-simple),
+adapted to Spanish and to a transposed edition. (Text notes, §8.1, follow their
+own rules.)
+
+| The edition… | Formula | Example |
+|---|---|---|
+| replaces something | *X en el manuscrito.* | `Semibreve sin puntillo en el manuscrito.` |
+| omits something | *Con X en el manuscrito.* | `Con sostenido en el manuscrito.` |
+| adds something | *Sin X en el manuscrito.* | `Sin silencio en el manuscrito.` |
+| moves something | *En el manuscrito, X está en…* | `En el manuscrito, el sostenido está ante la nota anterior.` |
+| follows another witness | *X en A; lectura de B.* | `Do♯5 en el CdM; lectura del CPMHL.` |
+| cannot read the source | *Ilegible (causa).* + basis | `Ilegible por una mancha. Duración deducida de las demás voces.` |
+| keeps an odd reading | *Sic, X.* | `Sic, salto de tritono.` |
+
+- **Length.** One sentence, or two short ones: about 120 characters. Above 200
+  only when several bars, voices or witnesses have to be reported.
+- **Describe the source, not the edition.** The adopted reading is on the staff:
+  no *corregimos a Do5*, *se lee*, *optamos por*. The exception is a reading that
+  does not show in the score, such as the bars a repeat covers.
+- **Report only what changes.** If only the rhythm is emended, give only the
+  rhythm; if one note of a bar, only that note.
+- **Do not repeat the bar or the voice** of the note itself: the pipeline prints
+  them before the prose. Name them only to refer to another place.
+- **Give no reason that the score shows**: parallels, dissonances, the rhythm of
+  the other voices, a bar that does not add up. Keep a reason only when the reader
+  cannot see it on the spot, and in one clause: a parallel passage (`Como en el
+  c. 26.`), another tono, a physical fact of the source, the origin of borrowed
+  material.
+- **Do not weigh alternatives.** The edition decides; the discussion, if it
+  matters for understanding the piece, belongs in the introduction.
+- **A reading left as it stands needs no note**, unless the reader would take it
+  for a misprint: then *Sic*.
+- **Do not duplicate the notation.** *Ficta* in parentheses needs no note.
+- **Merge** what is the same in several voices or bars into one note, with every
+  target in the `@plist` (§4.2).
+
+Spelling:
+
+- **Transposed tonos** (`encodedTransposition` in `tonos.json`): the pitch of the
+  manuscript comes first, because that is what the reader of the facsimile sees,
+  and the pitch of the edition follows in parentheses. The first pair in the note
+  says so in full, the others do not: `Fa5 en el manuscrito (Do5 con la
+  transposición), como en el c. 26.`; `Re5-Mi5 (La4-Si4 con la transposición) en
+  el CdM; Re5-Fa5 (La4-Do5) en el CPMHL.` Durations and accidental signs with no
+  pitch need no equivalent.
+- Pitches with a capital, the sign and the octave (`Do♯5`, `Si♭4`, `Fa♮4`), never
+  `Do#5`; the octave may be left out when there is no doubt.
+- Bars as `c. 26` and `cc. 26-28`; voices in lower case (`tiple 1º`, `guion`).
+- `el manuscrito` for the partbooks of the cancionero when they are the only
+  witness; with concordances, `CdM`, `CPMHL` and the short name of the others
+  (`Coimbra`, `Múnich`, `Évora`).
+- Sung text between « ». Final full stop.
+
+### 4.4 Attributes that reach the page
 
 The editorial elements carry the usual MEI metadata, and the editions print it
 in brackets after the prose, translated, skipping anything the prose already
@@ -405,7 +463,7 @@ says:
 Use a code where a code exists: codes are translated and always printed, free
 prose is not, precisely because it tends to repeat the note.
 
-### 4.4 What each edition does with it
+### 4.5 What each edition does with it
 
 - **Performer edition**: every note in one ordered list, *Notas a la edición
   musical*, keyed by bar and voice. No marks on the score.
