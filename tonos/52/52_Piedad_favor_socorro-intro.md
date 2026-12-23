@@ -192,7 +192,7 @@ reparte en entradas sucesivas antes de la cadencia final sobre re.
 
 ## La edición
 
-La parte que falta en el Cancionero de Miranda se correponde a la del tercer tiple. Esta inusual configuración de tres tiples y tenor se confirma explicitamente mediante el testimonio conservado en el Cartapacio de Coimbra P-Cug MM 234, que además incluye una nota: `de tres Tip.`. Para completar esta parte, no se han podido consultar dos de las fuentes que se consideran completas: el manuscrito que estuvo en poder de Miguel Querol y el testimonio conservado en el archivo musical de la Colegiata de Alquézar. El Cancionero de Onteniente conserva solo una voz que ya tenemos y por tanto no puede aportar nada. Podemos encontrar la parte del Tiple 3º que falta en nuestro cancionero en dos fuentes. En el estribillo la transmiten el librete de Tiple 1º del Cancionero Poético-Musical Hispánico de Lisboa y el tercer tiple de Coimbra. En las coplas, en cambio, los dos tiples del CPMHL coinciden con los del Cancionero de Miranda, y la parte solo se conserva en el segundo tiple de Coimbra. Los libretes de tiple del CPMHL se cruzan, por tanto, de una sección a otra: el de Tiple 2º lleva en el estribillo la parte de nuestro Tiple 1º. El reparto de los testimonios por voces queda así:
+La parte que falta en el Cancionero de Miranda se corresponde a la del tercer tiple. Esta inusual configuración de tres tiples y tenor se confirma explícitamente mediante el testimonio conservado en el Cartapacio de Coimbra P-Cug MM 234, que además incluye una nota: `de tres Tip.`. Para completar esta parte, no se han podido consultar dos de las fuentes que se consideran completas: el manuscrito que estuvo en poder de Miguel Querol y el testimonio conservado en el archivo musical de la Colegiata de Alquézar. El Cancionero de Onteniente conserva solo una voz que ya tenemos y por tanto no puede aportar nada. Podemos encontrar la parte del Tiple 3º que falta en nuestro cancionero en dos fuentes. En el estribillo la transmiten el librete de Tiple 1º del Cancionero Poético-Musical Hispánico de Lisboa y el tercer tiple de Coimbra. En las coplas, en cambio, los dos tiples del CPMHL coinciden con los del Cancionero de Miranda, y la parte solo se conserva en el segundo tiple de Coimbra. Los libretes de tiple del CPMHL se cruzan, por tanto, de una sección a otra: el de Tiple 2º lleva en el estribillo la parte de nuestro Tiple 1º. El reparto de los testimonios por voces queda así:
 
 | voz | estribillo | coplas |
 |---|---|---|
@@ -202,6 +202,6 @@ La parte que falta en el Cancionero de Miranda se correponde a la del tercer tip
 | Tenor | CdM, CPMHL, Coimbra | CdM, CPMHL, Coimbra |
 | Guion | CPMHL | CPMHL |
 
-Estos dos testimonios presentan algunas variaciones, sobre todo en cuando a las alteraciones y utilizan un texto diferente para el final del estribillo que es necesario ajustar. 
+Estos dos testimonios presentan algunas variaciones, sobre todo en cuanto a las alteraciones y utilizan un texto diferente para el final del estribillo que es necesario ajustar. 
 
 El guion, ausente en el Cancionero de Miranda, se toma del CPMHL.
