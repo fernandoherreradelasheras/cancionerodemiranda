@@ -99,8 +99,8 @@ oleaje.
 *Porque hay tempestad mayor* cambia de carácter. Es el único motivo del tono con ritmo de puntillo y, frente a los
 anteriores, desciende. El tiple 1º lo entona desde mi5, su nota más aguda, una duodécima por encima de la entrada del
 tenor (cc. 11-12). Al llegar a *tempestad*, esa entrada del tiple y la del tenor en los cc. 24-25 pasan de re♯ a do
-natural, una segunda aumentada. En las voces de la fuente de todo el cancionero esta sucesión solo reaparece en el tono
-40.
+natural, una segunda aumentada, y el tiple 1º la repite en *en amar que no* (c. 27). En las voces de la fuente del resto
+del cancionero esta sucesión solo aparece en el tono 40.
 
 *En amar que no en la mar* traslada a la música el juego de palabras: *en amar* y *en la mar* usan la misma célula, una
 nota repetida y una subida de grado, la segunda vez un grado más abajo (si-si-do y la-la-si en el tiple 2º, cc. 26-27).
@@ -139,8 +139,7 @@ la fundamental cuando el tenor está en la tercera o la quinta del acorde: en el
 (c. 12, la-si-mi-la) y en la cadencia a sol del c. 7, donde da la dominante re bajo las corcheas de paso del tenor. En
 las coplas, homofónicas y con el tenor siempre presente, el guion lo sigue casi nota a nota.
 
-Las cuartas que los tiples forman sobre el bajo son casi todas corcheas de paso en parte débil (cc. 4, 6, 9, 17 y
-19-23). Unas están ya entre los tiples y el tenor de la fuente (cc. 9, 21 y 22); las demás aparecen porque el guion
-sostiene su nota bajo las corcheas del tenor o donde este calla, y son de la misma clase que las de la fuente. Las del
-alto son una nota de paso en terceras con el tiple 2º (c. 20) y el si con que dobla a la octava baja el del tiple 2º (c.
-21).
+Las cuartas que los tiples forman sobre el bajo son todas corcheas en parte débil (cc. 4, 6, 9, 17 y 19-23). Unas están
+ya entre los tiples y el tenor de la fuente (cc. 9, 21 y 22); las demás aparecen porque el guion sostiene su nota bajo
+las corcheas del tenor o donde este calla, y son de la misma clase que las de la fuente. La única del alto es una nota
+de paso en terceras con el tiple 2º (c. 20).
