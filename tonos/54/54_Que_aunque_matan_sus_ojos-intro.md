@@ -56,7 +56,7 @@ las fuentes contienen las partes fundamentales del material temático original.
 Del folio arrancado queda más papel cuanto más abajo: el comienzo de tres pentagramas, cada vez más largo, y los dos
 últimos del estribillo enteros. Al vuelto sobrevive el final de un pentagrama y parte del último de las coplas. El
 último bloque de cada sección queda fijado por el final de la música. El resto de la colocación se deduce del texto y de
-las demás voces. *Los mira* solo encaja en cc. 17-18, donde coincide con esas mismas palabras en el tiple 2º y el tenor
+las demás voces. *Los mira* solo encaja en cc. 17-19, donde coincide con esas mismas palabras en el tiple 2º y el tenor
 y forma un retardo 7-6 junto al 4-3 del tiple 2º. *Muere por ellos, tiene* va en cc. 27-29: los acentos caen en la parte
 fuerte, en c. 27 no canta ninguna otra voz conservada, y el tiple 2º repite sus primeras notas dos compases después
 sobre el mismo bajo. *Por ellos, por ellos tiene* va en cc. 33-37, a una tercera exacta bajo el tiple 2º. *Lo bizarro*
@@ -80,4 +80,5 @@ La reconstrucción de la voz del alto, al depender de un tiple 1º también reco
 que completan tres voces. El alto calla de c. 26 t2 a c. 31 t1. En cc. 29-31 ha de hacerlo, porque el tenor no canta y
 el guion sigue ahí al tiple 2º. Dobla al tenor en terceras en cc. 14-15 y 61-62, y en c. 45 acompaña las negras de
 *quien se* del tiple 1º, únicas de esa célula en el tono, para que no queden aisladas. La fuente no determina la tercera
-de las llegadas a re, que aquí es fa♯ en cc. 26, 50 y 67.
+de las llegadas a re, que aquí es fa♯ en cc. 26, 50 y 67
+y fa natural en c. 43.
