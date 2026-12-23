@@ -51,7 +51,7 @@ re a otra a mi, y el tiple 1º se queda en un fa♯5 repetido sobre un re♯ en 
 armonía alejada del resto de estas dos coplas. Lo demás es declamación homofónica en acordes con frases cortas que a
 menudo separa un compás entero de silencio en todas las voces (cc. 63, 90 y 94).
 
-Sus seis primeros versos de la tercera copla se dicen cada uno casi sobre una sola nota del bajo, y esas notas
+Los seis primeros versos de la tercera copla se dicen cada uno casi sobre una sola nota del bajo, y esas notas
 descienden por grados, la-sol-fa-mi-re-do, con un compás de silencio entre verso y verso (cc. 128-150). Esa bajada se
 interrumpe: *tu sol hecho cazador...* enlaza sin silencio con el primero de tres *¡Calla!* (cc. 150-152). Sobre *rueda*
 el tiple 1º emprende la única carrera de semimínimas del tono (cc. 157-158), que recogen el tiple 2º y luego el tenor,
@@ -63,5 +63,5 @@ el tiple 1º dice solo el último *sin luz y sin flor* (cc. 168-172).
 La voz del alto, cuyo librete está perdido, es reconstrucción editorial. En las partes homofónicas, que en este tono son
 mayoría, con el guion de la fuente y las voces conservadas fijando el acorde de cada sílaba, el margen de decisión es
 escaso. En las entradas de *a los bosques las flores* (cc. 10-24) y de *la aldea en su ausencia* (cc. 33-44), la
-recontrucción debe decidir si el alto participa y a qué altura. En la vuelta de las coplas se ha mantenido el mismo
+reconstrucción debe decidir si el alto participa y a qué altura. En la vuelta de las coplas se ha mantenido el mismo
 criterio cada vez: el alto canta con el bloque y calla en los solos del tiple 1º.
