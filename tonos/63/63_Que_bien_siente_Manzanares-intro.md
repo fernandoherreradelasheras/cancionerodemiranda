@@ -126,13 +126,13 @@ compases, una frase por verso. Las tres primeras frases empiezan tras un silenci
 entra sin pausa en la última negra del c. 12, de modo que en la primera copla los dos miembros paralelos, *lo verde de
 sus orillas, / lo blanco de su cristal*, van seguidos.
 
-La primera frase prepara una cadencia a re: el tenor salta de sol a do♯ y sube a re (cc. 2-3), y el tiple ataca sobre
-ese re la cuarta sol. Pero el tenor baja a si en el c. 4 y el tiple resuelve allí en fa♯, de modo que la frase termina
-en si. En la segunda, el tiple recita en la4 todo *pisa alguna deidad* (cc. 6-8) mientras el tenor lleva la cadencia a
-re (c. 8). La tercera sube al agudo del tiple, mi5 (c. 10), y termina en sol: el bajo la-re-sol de los cc. 11-12 pasa
-por re sin detenerse, y el tiple sube a re desde do natural. La cuarta llega también a sol, dos veces seguidas: primero
-desde el fa natural del tenor, sin sensible (cc. 13-14), y enseguida con una cadencia perfecta, con el fa♯ en el tiple
-(cc. 14-15). El fa natural del tenor y el fa♯ del tiple, separados por un solo tiempo, forman una falsa relación.
+La primera frase queda abierta: el tenor salta de sol a re♯ y sube a mi (cc. 2-3), pero baja enseguida a si, la
+dominante de ese mi, y en ella se detiene la frase (c. 4), con el tiple en fa♯. En la segunda, el tiple recita en la4
+todo *pisa alguna deidad* (cc. 6-8) mientras el tenor lleva la cadencia a re (c. 8). La tercera sube al agudo del tiple,
+mi5 (c. 10), y termina en sol: el bajo la-re-sol de los cc. 11-12 pasa por re sin detenerse, y el tiple sube a re desde
+do natural. La cuarta llega también a sol, dos veces seguidas: primero desde el fa natural del tenor, sin sensible (cc.
+13-14), y enseguida con una cadencia perfecta, con el fa♯ en el tiple (cc. 14-15). El fa natural del tenor y el fa♯ del
+tiple, separados por un solo tiempo, forman una falsa relación.
 
 Los libretes del tiple y del tenor fijan además cómo se repite la música. Una señal al final del primer pentagrama y al
 comienzo del segundo marca el tercer verso (c. 9) como punto de vuelta, de modo que los dos últimos versos, *lo verde de
@@ -145,12 +145,13 @@ El tono está escrito para tiple, alto y tenor. Tanto la voz de alto, cuyo libre
 como el guion, que la fuente no trae para este tono, son reconstrucción editorial. El margen de decisión del alto es
 escaso. Como el tono es homofónico y silábico, su ritmo y su letra vienen dados por las otras dos voces, y solo queda
 por decidir qué nota de cada sonoridad le corresponde. Tampoco hay un guion de la fuente que aclare la armonía donde el
-tiple y el tenor dejan un intervalo abierto, como la cuarta del c. 3.
+tiple y el tenor dejan un intervalo abierto, como la quinta del c. 4. Allí el alto canta re♯, la nota que el tenor acaba
+de dar en el compás anterior, aunque también cabría un re natural.
 
 El guion se ha reconstruido como un *basso seguente* sobre el tenor, que canta en todos los compases, siguiendo la
 práctica dominante en los guiones conservados del cancionero. Lo dobla nota a nota, al unísono en la primera frase (cc.
 1-4) y a la octava baja en las centrales, en las que el tenor sube a si3-re4 (cc. 5-11), con un ritmo más sencillo que
 funde las notas repetidas y omite el si de paso del c. 10. Vuelve al unísono en el salto la-re del tenor (c. 12) y pasa
 de nuevo a la octava baja en la cadencia final (cc. 15-16). En las tres entradas tras el silencio del primer tiempo (cc.
-1, 5 y 9) suena ya desde él con la nota de la entrada. La única cuarta sobre el bajo (c. 3) está ya entre el tiple y el
-tenor de la fuente, y en ese mismo compás el guion repite, al doblar al tenor, su salto de quinta disminuida sol-do♯.
+1, 5 y 9) suena ya desde él con la nota de la entrada. Al doblar al tenor, el guion repite también su salto de cuarta
+disminuida sol-re♯ (cc. 2-3).
