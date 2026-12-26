@@ -65,6 +65,6 @@ tiempo de los cc. 31 y 42, da mi, la fundamental de la sonoridad del tiple y el 
 daría un 6/4.
 
 Las cuartas que el tiple forma sobre el bajo, 6/4 cadenciales en su mayoría, están ya entre el tiple y el tenor de la
-fuente, y el guion las mantiene al doblar al tenor. Las del alto son retardos 4-3 preparados (cc. 3, 15 y 43) o notas de
-paso y bordaduras en terceras o sextas con el tiple (cc. 5, 6 y 28); la del c. 5 aparece porque el guion reduce el
-melisma del tenor.
+fuente, y el guion las mantiene al doblar al tenor. Las del alto son retardos 4-3 preparados (cc. 3, 15, 43 y 53-54) o
+bordaduras y notas de paso en terceras o sextas con el tiple (cc. 6 y 28); la del c. 5, en parte débil, aparece porque
+el guion reduce el melisma del tenor.
