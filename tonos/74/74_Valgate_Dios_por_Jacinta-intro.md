@@ -23,8 +23,9 @@ valoración: el amante no quiere la vida que le den unos ojos airados y perdona 
 
 El romance se imprimió con el número CCIX en las *Obras en verso* de Francisco de Borja y Aragón, príncipe de Esquilache
 (Madrid, 1648). El texto del tono no procede de ese impreso, sino de una tradición manuscrita anterior, la misma que
-recoge completo un cancionero zaragozano de 1626.[^zaragoza] Con él comparte lecturas como *valle* (el impreso,
-*baile*), el verbo *alcanzar* (el impreso, *de acertarse*) y el estribillo *No me den airados vida tus ojos*.
+recoge completo un cancionero zaragozano de 1626.[^zaragoza] Con él comparte lecturas como *valle* (el impreso, *baile*,
+que en la primera copla trae también el librete del bajo), el verbo *alcanzar* (el impreso, *de acertarse*) y el
+estribillo *No me den airados vida tus ojos*.
 
 [^zaragoza]: Biblioteca de la Universidad de Zaragoza, Ms-247, Ms-248 y Ms-249, en tres volúmenes. El poema está en el
     segundo (Ms-248), ff. 886r-886v.
@@ -79,8 +80,8 @@ El guion, que la fuente no trae, es reconstrucción editorial.
 Se ha reconstruido como un *basso seguente* sobre el bajo cantado, siguiendo la práctica dominante en los guiones
 conservados del cancionero: lo dobla al unísono en todo el tono, salvo el re4 de los cc. 42-43, que toma a la octava
 baja, y funde sus notas repetidas. Cuando el bajo calla en el primer tiempo, el guion suena ya en él: ataca la nota de
-la entrada (cc. 4, 12, 16 y 21), prolonga ligada la del compás anterior mientras los tiples sostienen la suya (cc. 33 y
-53) o da la fundamental de lo que cantan los tiples, si♭ bajo el retardo del tiple 1º en el c. 28 y sol bajo el sol del
-tiple 2º en el c. 42. Las séptimas atacadas de los cc. 14 y 18 y las demás disonancias sobre el bajo son las que los
+la entrada (cc. 4, 12, 16 y 21), prolonga ligada la del compás anterior mientras cantan los dos tiples (cc. 28 y 33),
+la repite cuando solo queda el tiple 1º (c. 53) o da la fundamental de lo que cantan los tiples, sol bajo el sol del
+tiple 2º en el c. 42. Las séptimas atacadas de los cc. 10, 14 y 18 y las demás disonancias sobre el bajo son las que los
 tiples forman con el bajo de la fuente.
 
