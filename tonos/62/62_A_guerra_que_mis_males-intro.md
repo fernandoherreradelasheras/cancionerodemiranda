@@ -90,13 +90,14 @@ conservados del cancionero. El tenor de este tono es grave (va de la2 a do4), y 
 también en las frases que suben a do4 (cc. 15-17, 52-53, 77-78 y 86-91), porque a la octava baja caería por debajo de
 fa2. Funde sus notas repetidas y, cuando las voces callan en el primer tiempo, ataca ya en él la nota con que entrará el
 tenor (cc. 1, 8, 79, 82 y 101). Donde el tenor calla, lleva un bajo armónico propio. En el compás vacío con que empieza
-el estribillo (c. 35) da sol, la dominante de la entrada en do. Bajo el *¡Oh gloria de tu ser!* del tiple 2º a solo, al
-que luego se suma el tiple 1º (cc. 36-41), el bajo es el primer eslabón de la imitación que sigue: los cc. 36-39 repiten
-a la cuarta baja la línea que el tenor canta en los cc. 42-45 bajo la misma melodía en el tiple 1º. En los cc. 59-60,
-donde los tiples repiten nota por nota la cláusula a la de las coplas, toma el mi que el tenor mantiene allí bajo ellos
-(cc. 4-6), y en el c. 96 sostiene el sol bajo el si tenido del alto antes de unirse al tenor.
+el estribillo (c. 35) sube de fa a sol, la dominante de la entrada en do, como suelen hacer los guiones conservados
+cuando callan todas las voces. Bajo el *¡Oh gloria de tu ser!* del tiple 2º a solo, al que luego se suma el tiple 1º
+(cc. 36-41), el bajo es el primer eslabón de la imitación que sigue: los cc. 36-39 repiten a la cuarta baja la línea que
+el tenor canta en los cc. 42-45 bajo la misma melodía en el tiple 1º. En los cc. 59-60, donde los tiples repiten nota
+por nota la cláusula a la de las coplas, toma el mi que el tenor mantiene allí bajo ellos (cc. 4-6), y en el c. 96
+sostiene el sol bajo el si tenido del alto antes de unirse al tenor.
 
 Las cuartas que los tiples forman sobre el bajo son 6/4 cadenciales (cc. 4-5, 13, 21, 27, 46, 67 y 77) y retardos (cc.
-19, 20, 26, 31 y 79) que están ya entre los tiples y el tenor de la fuente; como suelen hacer los guiones conservados
+19, 20, 26, 31-32 y 79) que están ya entre los tiples y el tenor de la fuente; como suelen hacer los guiones conservados
 del cancionero, el guion las mantiene al doblar al tenor. Las del alto son también un 6/4 cadencial (c. 75) y el re del
 c. 73, con el que dobla al tiple 1º.
