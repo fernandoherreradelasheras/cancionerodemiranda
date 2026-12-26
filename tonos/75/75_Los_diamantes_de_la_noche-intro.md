@@ -45,8 +45,8 @@ desciende sobre una nota larga del tenor, la (cc. 37-38) y sol (cc. 43-45), y la
 (c. 38) y a do (c. 46).
 
 *Pero más a tus ojos* empieza en notas repetidas y baja por grados. El tiple lo canta primero sin el tenor (cc. 46-47),
-y el tenor lo repite a la quinta baja (c. 48); más adelante el tenor lo dice solo, desde re4, su nota más aguda (cc.
-55-56), y el tiple le responde desde re5, también la más aguda de su parte (c. 57). En *que son dos soles* el tiple y el
+y el tenor lo repite a la quinta baja (c. 48); más adelante el tenor lo empieza solo, desde re4, su nota más aguda (c.
+55), y el tiple le responde desde re5, también la más aguda de su parte (c. 57). En *que son dos soles* el tiple y el
 tenor suben por grados hasta do (cc. 63-66). El último *pero más a tus ojos* va en bloque, con el tiple y el tenor en
 décimas (cc. 69-71), y el tono cierra con dos *que son dos soles* sobre un tenor que sube por grados de re a sol (cc.
 73-75), sostiene el sol (cc. 75-76) y cadencia a do (c. 77).
@@ -63,11 +63,11 @@ tenor y el tiple. Sus demás frases en el estribillo no imitan a las otras voces
 El guion se ha reconstruido como un *basso seguente* sobre el tenor, siguiendo la práctica dominante en los guiones
 conservados del cancionero. Como el tenor se mueve entre do3 y re4, lo dobla casi siempre al unísono; solo pasa a la
 octava baja en los pasajes agudos de los cc. 31-34 y 61-62, y vuelve a su registro en un silencio general (c. 35) o en
-un salto del tenor (c. 63). Funde las notas repetidas y omite las de paso (cc. 2 y 49), salvo la negra del c. 31, que
-evita una cuarta del tiple sobre el bajo, y sostiene con el tenor el pedal de dominante del c. 28. Cuando las voces o el
-tenor callan en el primer tiempo, el guion suena ya en él con la nota de la entrada (cc. 1, 20, 22, 26 y 35) o con la
-fundamental de lo que cantan el tiple y el alto (cc. 64 y 73); en el c. 48 da do3 y sube a do4 con la entrada del tenor,
-porque el do4 desde el primer tiempo daría un unísono con el alto. Donde el tenor calla más tiempo lleva un bajo propio:
-do-sol bajo la entrada a solo del alto que abre el estribillo (cc. 20-21), que prepara la del tenor, y re-mi-sol bajo el
-tiple y el alto en el c. 47. La única cuarta sobre el bajo (c. 61) es una nota de paso que el tiple forma ya con el
-tenor de la fuente.
+un salto del tenor (c. 63). Funde las notas repetidas y omite las de paso del c. 2, pero conserva la negra del c. 31,
+que evita una cuarta del tiple sobre el bajo, y sostiene con el tenor el pedal de dominante del c. 28. Cuando las voces
+o el tenor callan en el primer tiempo, el guion suena ya en él con la nota de la entrada (cc. 1, 20, 22, 26 y 35) o con
+la fundamental de lo que cantan el tiple y el alto (cc. 64 y 73); en el c. 48 da do3 y sube a do4 con la entrada del
+tenor, porque el do4 desde el primer tiempo daría un unísono con el alto. Donde el tenor calla más tiempo lleva un bajo
+propio: do-sol bajo la entrada a solo del alto que abre el estribillo (cc. 20-21), que prepara la del tenor, y re-mi-sol
+bajo el tiple y el alto en el c. 47. Las cuartas sobre el bajo de los cc. 7, 53 y 61 las forma ya el tiple con el tenor
+de la fuente, y la del alto en el c. 37 resuelve en la sensible.
