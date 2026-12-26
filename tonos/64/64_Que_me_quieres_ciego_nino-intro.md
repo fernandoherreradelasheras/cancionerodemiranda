@@ -55,5 +55,5 @@ octava baja en las frases que rondan do4-re4 y al unísono desde los saltos desc
 hasta la nota final, de nuevo a la octava baja. Cuando las voces callan en el primer tiempo, suena ya en él con la nota
 de la entrada (cc. 7 y 12). Las cuartas que el tiple forma sobre el bajo (el retardo del c. 10, la bordadura de los cc.
 16-17 y la nota de paso del c. 20) están ya entre las voces de la fuente, y el guion las mantiene al doblar al tenor.
-Las del alto son una nota de paso en el c. 7, en sextas con el tiple como en el c. 1, y el retardo de la cláusula final
-(cc. 22-23), preparado en el c. 21.
+Las del alto son una bordadura en el c. 4, en terceras con la del tiple, una nota de paso en el c. 7, en sextas con el
+tiple como en el c. 1, y el retardo de la cláusula final (cc. 22-23), preparado en el c. 21.
