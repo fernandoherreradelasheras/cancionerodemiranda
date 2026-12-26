@@ -42,7 +42,7 @@ onomástico de la lírica pastoril, donde reinan Filis, Anarda o Belisa, sino al
 libros de caballerías: es el de una doncella del *Florambel de Lucea* de Francisco de
 Enciso Zárate, cuya primera parte se imprimió en Valladolid en 1532. Otro indicio
 que apunta al pasado, pues remite a un género que fue lectura corriente en la primera
-mitad del siglo XVI y que afinales del XVII llevaba ya dos generaciones fuera de
+mitad del siglo XVI y que a finales del XVII llevaba ya dos generaciones fuera de
 circulación.
 
 ## La música
