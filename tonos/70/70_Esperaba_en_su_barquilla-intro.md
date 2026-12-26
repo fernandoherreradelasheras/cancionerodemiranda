@@ -30,9 +30,9 @@ anacrusa de dos corcheas en *Esperaba* y en *a quien ama* (cc. 1, 17 y 20), y *L
 repetidas (c. 7). Los melismas quedan para el final de los versos: *barquilla* (cc. 3-4), *Betis* (cc. 9-10), *Laura*
 (c. 16) y *eternamente* (cc. 19 y 22-23). Los versos tercero y cuarto se dicen dos veces, y la copla se detiene
 sucesivamente en mi (c. 6), la (c. 11), re (c. 14), sol (c. 17), do (c. 20) y sol (c. 24). El tiple y el tenor dicen el
-texto a la vez salvo en el segundo *a su dulcísima Laura* (cc. 14-16): el tenor entra un tiempo después y sube hasta
-mi4, su nota más aguda, mientras el tiple alcanza la suya, re5, al comienzo del pasaje. El último verso va primero a
-do, y desde allí el fa natural del tenor (c. 21) lleva a la cadencia final a sol.
+texto a la vez salvo en el segundo *a su dulcísima Laura* (cc. 14-16): el tenor imita al tiple a la octava, a una blanca
+de distancia, y los dos empiezan en su nota más aguda, re5 y re4. El último verso va primero a do, y desde allí el fa
+natural del tenor (c. 21) lleva a la cadencia final a sol.
 
 El estribillo está en compás ternario, también en bloque, salvo el *¡Ay de mí!*, que vuelve al binario (cc. 37-41). *De
 estas orillas* cadencia a re (c. 32) con el tenor subiendo por grados de mi a la, y al repetirse lo hace una quinta más
@@ -55,14 +55,14 @@ a la simplificación de los melismas y, en los cc. 14-16, donde el tenor se sepa
 
 El guion se ha reconstruido como un *basso seguente* sobre el tenor, siguiendo la práctica dominante en los guiones
 conservados del cancionero. Como el tenor se mantiene la mayor parte del tiempo entre sol2 y si3, el guion lo dobla casi
-siempre al unísono. Pasa a la octava baja en la frase de los cc. 14-19, que sube a do4-mi4, y vuelve a su registro en el
+siempre al unísono. Pasa a la octava baja en la frase de los cc. 14-19, que sube a do4-re4, y vuelve a su registro en el
 salto sol-do del c. 20; también baja a sol2 en la cadencia del c. 51, para subir por cuarta al do3 del tenor. Funde las
-notas repetidas, como en los pedales de si (c. 46) y de re (c. 57), y omite el salto de octava del c. 11 y el re de paso
-del c. 15, que formaría una cuarta con el alto; conserva en cambio las corcheas de la anacrusa de los cc. 1 y 17, porque
-fundirlas daría quintas o cuartas con el alto. Cuando las voces callan en el primer tiempo, el guion suena ya en él con
-la nota de la entrada o la sostiene desde el compás anterior (cc. 1, 6, 17, 20, 26, 42 y 53). Con el tenor cantando,
-solo se aparta de él en la cadencia del c. 16, donde da desde el tercer tiempo la fundamental re de la dominante bajo el
-la del tenor y sostiene el retardo 4-3 que el tiple hace en ese tiempo.
+notas repetidas, como en los pedales de si (c. 46) y de re (c. 57), y omite el salto de octava del c. 11 y el si de paso
+del c. 15; conserva en cambio las corcheas de la anacrusa de los cc. 1 y 17, porque fundirlas daría quintas o cuartas
+con el alto. Cuando las voces callan en el primer tiempo, el guion suena ya en él con la nota de la entrada o la
+sostiene desde el compás anterior (cc. 1, 6, 17, 20, 26, 42 y 53). Con el tenor cantando, solo se aparta de él en la
+cadencia del c. 16, donde da desde el tercer tiempo la fundamental re de la dominante bajo el la del tenor y sostiene el
+retardo 4-3 que el tiple hace en ese tiempo.
 
-Las otras tres cuartas sobre el bajo, la apoyatura del tiple en el primer tiempo del c. 16 y sus retardos de los cc. 19
-y 51, están ya entre el tiple y el tenor de la fuente, y el guion las mantiene al doblar al tenor.
+Las demás cuartas del tiple sobre el bajo, que son los retardos de los cc. 9-10, 19, 22-23, 35, 51 y 57-58 y una nota de
+paso en el c. 39, están ya entre el tiple y el tenor de la fuente, y el guion las mantiene al doblar al tenor.
