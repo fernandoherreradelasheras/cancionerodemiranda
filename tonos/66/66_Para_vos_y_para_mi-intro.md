@@ -67,8 +67,7 @@ compás después, una octava más alto, en *Para vos* (cc. 1-3) y en *los deseng
 a sol. Al repetirse este verso se invierten los papeles: empieza el tiple, una cuarta más alto que la primera vez, le
 sigue el bajo un compás después, y la frase termina en re (c. 17). En *para vos porque los dais* el bajo sube por grados
 de re a sol y el tiple repite la línea un compás después, una cuarta más alta, hasta do5 (cc. 17-21); los dos *para mí*
-siguen alternando las voces (cc. 21-25), y la copla termina en re (c. 28). El bajo hace en el c. 9 un paso cromático,
-mi-mi♭.
+siguen alternando las voces (cc. 21-25), y la copla termina en re (c. 28).
 
 El estribillo empieza con un *¡Ay!* del tiple a solo, sostenido dos compases en re5 (cc. 30-31), y el bajo le responde
 con el suyo cuando el tiple sigue con *grave sentimiento*. El primer verso se dice tres veces, cada una sobre una
@@ -100,4 +99,4 @@ y funde sus notas repetidas. En los primeros tiempos en que el bajo calla suena 
 3, 7, 13, 21, 23, 34, 41, 56 y 60). Bajo el *¡Ay!* a solo del tiple con que empieza el estribillo (cc. 30-31) sostiene
 sol, la fundamental del *ay* con que responden el alto y el bajo en el c. 32; en el compás vacío del c. 38 lleva el
 enlace fa-sol hacia la entrada en do, y en el silencio del bajo del c. 66 baja a la octava para volver al unísono con su
-entrada. El paso cromático mi-mi♭ del c. 9 es el del bajo de la fuente, que el guion dobla.
+entrada.
