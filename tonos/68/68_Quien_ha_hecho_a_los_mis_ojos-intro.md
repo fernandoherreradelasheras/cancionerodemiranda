@@ -38,10 +38,11 @@ La primera mitad de la copla va en bloque. El primer verso se recita casi sobre 
 se alarga con la repetición de *para mirar*, y la frase se detiene en mi, con sol♯ en el tiple (cc. 10-11). La segunda
 mitad pasa a la imitación. El tenor entra tras dos compases de silencio y el tiple dos compases después, con la misma
 línea una octava más alta: sube un grado desde mi, baja a re, salta una quinta en *tiene* y, tras volver a re, asciende
-por grados hasta sol con un paso cromático, fa-fa♯, en *hechos* (cc. 18 y 20).
+por grados hasta sol, con fa♯ en *hechos* (cc. 18 y 20).
 
-Los dos versos se repiten desde el c. 27, ya sin imitación. El último *de llorar* se ensancha en notas largas y entradas
-escalonadas, que empiezan con el tenor solo en do♯ (c. 33), y la copla vuelve a terminar en mi (cc. 38-39).
+Los dos versos se repiten desde el c. 27, ya sin imitación. En *fuentes* el tiple da un paso cromático, sol-sol♯ (c.
+32). El último *de llorar* se ensancha en notas largas y entradas escalonadas, que empiezan con el tenor solo en do♯ (c.
+33), y la copla vuelve a terminar en mi (cc. 38-39).
 
 El estribillo es homofónico, con cadencias a la en *empleo* (c. 44) y *deseo* (c. 55) y a sol en *desista* (c. 47).
 *Pues no se atreve la vista* empieza en el tiple y en el tenor con las tres mismas notas que *cobardes para mirar* (cc.
@@ -58,17 +59,17 @@ alturas.
 
 El margen es mayor en la parte imitativa. Los cuatro compases de silencio del tiple y los dos del tenor revelan que era
 la voz perdida la que empezaba la sección (c. 12), y la distancia regular de dos compases entre las entradas hace pensar
-que lo hacía con el mismo motivo. El alto lo expone completo, con su paso cromático (c. 16), desde si3, una quinta por
+que lo hacía con el mismo motivo. El alto lo expone completo, con do♯ en *hechos* (c. 16), desde si3, una quinta por
 encima del tenor y una cuarta por debajo del tiple. La altura de esa entrada es una decisión editorial, igual que la
-continuación: el final de *llorar*, que se prolonga hasta el c. 20 para dar la quinta del acorde al *hechos* del tiple,
-el silencio de los cc. 21-22 y la nueva entrada del c. 23. También es libre su entrada en el último *de llorar* (c. 35).
+continuación: el final de *llorar*, que se prolonga hasta el c. 21 para completar los acordes bajo el *hechos* del
+tiple, el silencio del c. 22 y la nueva entrada del c. 23. También es libre su entrada en el último *de llorar* (c. 35).
 
 El guion se ha reconstruido como un *basso seguente* sobre el tenor, siguiendo la práctica dominante en los guiones
 conservados del cancionero. Como el tenor canta en un registro grave (de sol2 a do4), lo dobla casi siempre al unísono;
 solo pasa a la octava baja en la frase de los cc. 44-47, que ronda si3-do4, y vuelve al unísono en el silencio de las
 voces del c. 48. Funde las notas repetidas y, cuando las voces callan en el primer tiempo, suena ya en él con la nota de
 la entrada (cc. 1, 5, 27, 40, 48, 56 y 63). Con el tenor cantando, solo se aparta de él para dar la fundamental del
-acorde: fa bajo su descenso do-si-la en el c. 24, sol bajo su si en el c. 25 y la bajo el do♯ con que canta solo la
-cláusula del c. 33. Bajo la entrada a solo del alto (cc. 12-14) lleva un bajo propio que empieza a la quinta baja de su
-primera nota, como el tenor bajo la entrada del tiple en el c. 16. No hay ninguna cuarta sobre el bajo, y el paso
-cromático fa-fa♯ del c. 18 es el del tenor de la fuente.
+acorde, la bajo el do♯ con que canta solo la cláusula del c. 33. Bajo la entrada a solo del alto (cc. 12-14) lleva un
+bajo propio que empieza a la quinta baja de su primera nota, como el tenor bajo la entrada del tiple en el c. 16. Las
+cuartas sobre el bajo están también entre el tiple y el tenor: las de los cc. 37, 43 y 54 bajan a la tercera, sol♯, y la
+aumentada do-fa♯ del c. 24 se resuelve al bajar el tenor a si.
