@@ -20,9 +20,10 @@ ojos*), y en el último verso se nombra a sí misma en tercera persona: *porque 
 Las coplas, en compás binario, van casi enteras en bloque, con silencios de negra que separan los versos (cc. 3, 6, 12,
 16 y 19). El primer verso se dice dos veces y llega a re (c. 6); el segundo, a fa (c. 9). En *indicios* el tiple repite
 a la octava, dos tiempos después, la entrada del tenor (cc. 9-10), y el verso termina en una cadencia frigia a la (c.
-12). *De su dolor* se dice dos veces y llega a fa (c. 16). El último verso, *y de su pena infinita*, se dice tres veces:
-en la segunda el tenor baja por grados de la3 a do3 y vuelve a subir hasta un la tenido (cc. 20-24), sobre el que el
-tiple hace un melisma en *infinita* que lleva a la cadencia final a re (c. 25).
+12). *De su dolor* se dice dos veces y llega a fa (c. 16). El último verso, *y de su pena infinita*, se dice dos veces y
+se repite después su final: la segunda vez el tenor baja por grados de la3 a do3 (cc. 20-21), y en la repetición vuelve
+a subir hasta un la tenido (cc. 22-24), sobre el que el tiple hace un melisma en *infinita* que lleva a la cadencia
+final a re (c. 25).
 
 El estribillo, en compás ternario, dice cuatro veces su primer verso, *Y pues ves lo que padezco*, siempre en bloque, y
 llega a do (cc. 30 y 44) y a la (c. 40). La tercera vez el tiple y el tenor suben juntos por grados, en décimas, con
@@ -44,7 +45,9 @@ Tanto la voz de alto, cuyo librete está perdido en todo el cancionero, como el 
 tono, son reconstrucción editorial. En casi todo el tono el tiple y el tenor dicen el texto a la vez, y el alto toma de
 ellos el ritmo y la letra, de modo que las decisiones afectan sobre todo a las alturas. El margen es mayor en los pocos
 pasajes en que el tiple y el tenor se separan: en *indicios* (cc. 9-11) el alto calla mientras las otras dos voces se
-imitan, y en el melisma de *falta* (cc. 46-48) entra después de ellas con el mismo diseño.
+imitan, y en el melisma de *falta* (cc. 46-48) entra después de ellas con el mismo diseño. La fuente no escribe ningún
+sostenido: son editoriales las sensibles del alto en las cadencias a re (cc. 5, 24, 51 y 70) y las del tiple en las
+cadencias a sol (c. 18) y a la (cc. 39 y 62).
 
 El guion se ha reconstruido como un *basso seguente* sobre el tenor, que canta en todos los compases, siguiendo la
 práctica dominante en los guiones conservados del cancionero. Elige el registro por frases: al unísono en la primera
@@ -52,6 +55,7 @@ práctica dominante en los guiones conservados del cancionero. Elige el registro
 octava baja en las que rondan re4-do4 (cc. 11-16, 27 y 53-54), y de nuevo al unísono en las graves. Sobre los silencios
 de negra que separan las frases el guion sostiene su nota (cc. 3, 6, 12 y 16), y en dos de ellos cambia de registro (cc.
 6 y 16). Funde las notas repetidas y reduce los melismas del tenor (cc. 4 y 46), pero conserva sus corcheas donde
-fundirlas dejaría quintas u octavas con el alto o el tiple, o una cuarta o una segunda sobre el bajo (cc. 3, 4, 7 y 48).
-Cuando las voces callan en el primer tiempo, el guion suena ya en él con la nota de la entrada (cc. 1, 27, 31 y 53). La
-única cuarta sobre el bajo (c. 54) y la séptima del c. 23 están ya entre el tiple y el tenor de la fuente.
+fundirlas dejaría quintas u octavas con el alto o el tiple, o una cuarta o una segunda sobre el bajo (cc. 3, 4, 7, 17 y
+48). Cuando las voces callan en el primer tiempo, el guion suena ya en él con la nota de la entrada (cc. 1, 27, 31 y
+53). Las cuartas que el tiple forma sobre el bajo, retardos que resuelven en la tercera (cc. 39 y 61-62) o notas de paso
+(c. 54), y la séptima del c. 23 están ya entre el tiple y el tenor de la fuente.
