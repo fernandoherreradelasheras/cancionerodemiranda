@@ -11,29 +11,23 @@ const SITE_URL = "https://cdm.humanoydivino.com"
 const ZENODO_DOI = "10.5281/zenodo.23321037"
 
 /* Status of the edition: updated by hand at each milestone */
-const STATUS_DATE = "octubre de 2026"
+const STATUS_DATE = "diciembre de 2026"
 
 const STATUS: { state: "done" | "in_progress" | "pending", title: string, items: string[] }[] = [
     {
         state: "done", title: "Terminado", items: [
             "Transcripción y revisión del texto poético de los 77 tonos.",
-            "Transcripción y revisión de la música de 76 tonos.",
+            "Transcripción y revisión de la música de los 77 tonos.",
             "Reconstrucción y revisión de la voz perdida en los 67 tonos que la necesitan.",
-            "Enlace nota a nota de la partitura con el facsímil en 76 tonos.",
-        ]
-    },
-    {
-        state: "in_progress", title: "En curso", items: [
-            "Transcripción musical del tono 71.",
-            "Reconstrucción del guion en los tonos que no lo conservan: 27 terminados y 2 en curso, de 30.",
-            "Revisión de los guiones reconstruidos: 28 revisados, de 30.",
-            "Estudios introductorios: 55 terminados y el resto en redacción.",
+            "Reconstrucción y revisión del guion en los 30 tonos que no lo conservan.",
+            "Revisión musical completa de los 72 tonos con voces reconstruidas.",
+            "Enlace nota a nota de la partitura con el facsímil en los 77 tonos.",
+            "Estudios introductorios de los 77 tonos.",
         ]
     },
     {
         state: "pending", title: "Pendiente", items: [
-            "Enlace de la partitura con el facsímil en el tono 28.",
-            "Revisión musical completa y revisión musical externa.",
+            "Revisión musical externa.",
         ]
     },
 ]
@@ -173,14 +167,14 @@ const About = () => (
                         <img className="narrow" src="/about/en-linea-texto.jpg" loading="lazy"
                             alt="Pestaña de texto poético del tono 44, con las coplas en portugués y los versos numerados" />
                     </div>
-                    <figcaption>Introducción y texto poético del tono 44, <em>Altiva peña
-                        respeitão</em>, el único del cancionero en portugués.</figcaption>
+                    <figcaption>Introducción y texto poético del tono 44, <em>Altiva penha
+                        respeitam</em>, el único del cancionero en portugués.</figcaption>
                 </figure>
 
                 <p><strong>El facsímil enlazado</strong> vincula cada nota de la transcripción con su
                     lugar en el manuscrito. En la vista dividida, Ctrl+clic sobre una nota de la
                     partitura la localiza y la resalta en el facsímil, y Ctrl+clic sobre una nota del
-                    facsímil lleva a la transcripción. El enlace está hecho en casi todos los tonos.</p>
+                    facsímil lleva a la transcripción. El enlace está hecho en los 77 tonos.</p>
 
                 <figure className="about-shot">
                     <img src="/about/facsimil-enlazado.jpg" loading="lazy"
@@ -332,6 +326,10 @@ const About = () => (
                     <dd>Facsímil enlazado nota a nota en casi todos los tonos y revisión del texto de
                         los 77. Primera versión de la edición archivada en Zenodo. Versiones de los
                         facsímiles más dañados con el traspaso de tinta atenuado.</dd>
+
+                    <dt>Diciembre de 2026</dt>
+                    <dd>Terminadas las introducciones y las reconstrucciones, y completado el enlace con
+                        el facsímil de los 77 tonos. Codificados el bajo cifrado y los calderones de las fuentes.</dd>
                 </dl>
 
                 <h2>Estado actual</h2>
