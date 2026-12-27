@@ -221,6 +221,8 @@ def correct_suspension_agents(measure, unit, prev_measure=None, prev_unit=4):
     Returns the list of corrections made."""
     by_tstamp = {}
     for harm in measure.findall(f".//{{{mei_ns}}}harm"):
+        if harm.find(f"{{{mei_ns}}}fb") is not None:
+            continue
         by_tstamp.setdefault(harm.get('tstamp'), []).append(harm)
 
     spans, corrections = None, []
@@ -321,7 +323,9 @@ def process_mei_files(file1_path, file2_path, output_path, mdiv=None):
     # Paired by position, not by @n: fix_mei_measure_ns.xsl numbers the analysis
     # from 1, so the numbering only coincides for the first mdiv of a score.
     for measure1, measure2 in zip(measures1, measures2):
-        harm_elements = measure2.findall(f".//{{{mei_ns}}}harm")
+        # The figured bass of the source (<harm><fb>) is not part of the analysis
+        harm_elements = [h for h in measure2.findall(f".//{{{mei_ns}}}harm")
+                         if h.find(f"{{{mei_ns}}}fb") is None]
 
         if harm_elements:
             for staff, tstamp, old, new, sus_staff in correct_suspension_agents(

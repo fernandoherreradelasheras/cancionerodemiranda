@@ -514,6 +514,35 @@ python pdf-generation/scripts/list_annotations.py [tono…] [--problems] [--json
   transmit has no written text to measure it against: every note in it is already
   editorial. Its accidentals are plain `@accid`, never an `<accid func="edit">`.
 
+### 5.1 Figured bass
+
+Where the source writes figures or loose accidentals over the *guion*, each one is a
+`<harm>` with an `<fb>`, placed below the *guion* staff and anchored to its bass note:
+
+```xml
+<harm xml:id="…" staff="5" startid="#n1abc" place="below"><fb><f>6</f><f>4</f></fb></harm>
+<harm xml:id="…" staff="5" startid="#n2abc" place="below"><fb><f>♯6</f></fb></harm>
+<harm xml:id="…" staff="5" startid="#n3abc" place="below"><fb><f>♯</f></fb></harm>
+```
+
+- **Only what the source writes.** No figure is added or completed, and a *guion* that is
+  editorial has none.
+- An accidental on its own is the third of the chord. It is not an alteration of the bass
+  note, which would be an `@accid` on the note itself.
+- Figures that sound together go in one `<fb>`, one `<f>` each, from highest to lowest. An
+  accidental that belongs to a number goes before it, in the same `<f>`.
+- Figures that follow one another are separate `<harm>`. The second is anchored to the note
+  tied in the next bar, or to a `@tstamp` when the bass note is not divided.
+- **Accidentals are modernised.** The source writes ♯ and ♭ for the major and minor
+  interval; the edition writes the sign that the resulting note carries. A ♭ over D with an
+  F♯ in the signature is encoded as ♮.
+- A doubtful reading gets a short `<annot>` on the bass note.
+
+`scripts/mei_figures.py insert` writes the figures from a JSON reading, and `check` reports
+which voice sings the note each figure asks for and whether any voice contradicts it. The
+`<harm type="rdiss">` elements of the dissonance analysis are unrelated: they have no
+`<fb>`.
+
 ## 6. Coloration
 
 Blackened notation is marked on the span it covers, not on the note heads:

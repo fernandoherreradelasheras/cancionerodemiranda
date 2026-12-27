@@ -74,6 +74,9 @@ VEROVIO_OPTIONS = {
     "lyric-height-factor": "1.2",
     "lyric-top-min-margin": "2.5",
     "lyric-line-thickness": "0.2",
+    # Only the figures of the guion are <harm>: clear of the stems, which reach
+    # them now that they are centred under the notehead (figured_bass_css).
+    "top-margin-harm": "2.5",
     "header": "auto",
     "footer": "encoded",
     "breaks": "smart",
@@ -646,9 +649,24 @@ def generate_mei(input_mei, order, tmp_dir, output_mei):
     result.write(output_mei, encoding="utf-8", xml_declaration=True)
 
 
+def figured_bass_css(mei_unit):
+    """CSS for the figures of the guion (<harm><fb>). Verovio starts them at the
+    centre of the notehead, in the roman of the lyrics; here they are centred
+    under it, bold and a little smaller, so they do not read as bar numbers or
+    lyrics. The accidentals come from the music font, which has no bold and needs
+    a size of its own. Sizes follow the unit: 1 MEI unit is 10 SVG units."""
+    unit = float(mei_unit) * 10
+    # Accidentals and digits are the innermost <tspan>s, told apart by @font-family.
+    return ("g.fb text{text-anchor:middle;font-synthesis:none;} "
+            "g.fb tspan{font-weight:bold;} "
+            f"g.fb tspan.text tspan{{font-size:{unit * 3.9:.0f}px;}} "
+            f"g.fb tspan.text tspan[font-family]{{font-size:{unit * 8.6:.0f}px;font-weight:normal;}}")
+
+
 def verovio_cmd(mei_file, mei_unit, mei_scale, out_svg, footnotes=False):
     """Build the verovio command from the named VEROVIO_OPTIONS/FLAGS."""
-    cmd = ["verovio", "--unit", mei_unit, "--scale", mei_scale]
+    cmd = ["verovio", "--unit", mei_unit, "--scale", mei_scale,
+           "--svg-css", figured_bass_css(mei_unit)]
     for key, value in VEROVIO_OPTIONS.items():
         cmd += [f"--{key}", value]
     cmd += VEROVIO_FLAGS

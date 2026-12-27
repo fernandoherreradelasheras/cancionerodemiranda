@@ -43,10 +43,10 @@ sexto y, al comienzo del segundo, un trazo vertical cortado por la rotura, que p
 una nota. Como los pentagramas que quedan vacíos no llevan clave, el estribillo del tiple 1º ocupaba los seis de la
 página, frente a los cuatro del tiple 2º y los cinco del tenor, señal de una parte larga y con pocos silencios.
 
-La ayuda principal viene del guion. Su parte lleva un cifrado que esta edición no transcribe y que a menudo señala notas
-que ninguna de las voces conservadas canta, de modo que han de estar en las perdidas. De ahí salen, entre otros, el sol♯
-del c. 22, el fa♯-mi del c. 50 y el re-do♯ con fa♯-mi de la cadencia del c. 51, el retardo re-do♯ del c. 70 y la séptima
-del c. 69, que el alto prepara con el sol del compás anterior.
+La ayuda principal viene del guion. Su parte lleva un cifrado que a menudo señala notas que ninguna de las voces
+conservadas canta, de modo que han de estar en las perdidas. De ahí salen, entre otros, el sol♯ del c. 22, el fa♯-mi del
+c. 50 y el re-do♯ con fa♯-mi de la cadencia del c. 51, el retardo re-do♯ del c. 70 y la séptima del c. 69, que el alto
+prepara con el sol del compás anterior.
 
 El pasaje más seguro es el solo inicial (cc. 1-7), que se da al tiple 1º. El bajo de los cc. 1-4 es casi el mismo que el
 de los cc. 13-16, donde el tiple 2º canta el motivo de los *¡ay!*, y el cifrado confirma el do♯ del c. 3. El solo toma

@@ -873,3 +873,27 @@ body {
   white-space: nowrap;
   border: 0;
 }
+
+/* Figured bass of the guion (<harm><fb>). Verovio starts the figures at the centre of the
+   notehead, in the roman of the lyrics: here they are centred under it, bold and a little
+   smaller, so they do not read as bar numbers. The accidentals come from the music font,
+   which has no bold, and need a size of their own. Same look as figured_bass_css() in
+   pdf-generation/generate-pdfs.py, for the default verovio unit (9). */
+.svg-container svg g.fb {
+  transform: translateY(135px);
+}
+
+.svg-container svg g.fb text {
+  text-anchor: middle;
+  font-synthesis: none;
+}
+
+.svg-container svg g.fb tspan.text tspan {
+  font-size: 351px;
+  font-weight: bold;
+}
+
+.svg-container svg g.fb tspan.text tspan[font-family] {
+  font-size: 774px;
+  font-weight: normal;
+}
