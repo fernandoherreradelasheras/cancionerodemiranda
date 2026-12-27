@@ -96,3 +96,14 @@ if [ -n "$mei_staged" ]; then
         exit 1
     fi
 fi
+
+# Ensure the witnesses declared in the <sourceDesc> are the ones shown by the
+# facsimile images of tonos.json. The script reads the staged content itself:
+# the staged tonos, or all of them when tonos.json or the script is staged.
+if git diff --cached --name-only | grep -qE '^(tonos/tonos\.json|tonos/.*\.mei|scripts/mei_check_sources\.py)$'; then
+    if ! output=$(python scripts/mei_check_sources.py --staged 2>&1); then
+        echo "pre-commit: las fuentes del <sourceDesc> no coinciden con las imágenes del facsímil:" >&2
+        echo "$output" | sed -e "s|^|  |" >&2
+        exit 1
+    fi
+fi

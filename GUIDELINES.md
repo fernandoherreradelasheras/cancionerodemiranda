@@ -715,6 +715,13 @@ folder suggests: in tono 46 the images in `T` are the Alto. The images in
 `others` are assigned one by one. An image without `part` is taken for the full
 score; any value other than a string is a configuration error in score-viewer.
 
+`scripts/mei_check_sources.py` checks that the witnesses declared in the
+`sourceDesc` are the ones the images show: the partbook of each image, the
+`@source` of its `perfRes` and the images the notes are linked to must agree. A
+new prefix in `others` has to be added to its `OTHERS` table. An image that only
+shows that a folio is missing (tono 55, Tiple 1º) goes in `LACUNAE`: its partbook
+is not declared as a witness.
+
 While the player runs, the facsimile follows a part onto its next image, and when
 the images cover more than one part the facsimile can show all of them side by
 side, each with its own pages. The staves of a part are found through the
@@ -794,6 +801,7 @@ otherwise, so run `--update` after any tool has touched a file.
 | `python scripts/ensure_note_ids.py <f.mei>` | mints the `xml:id` the footnote markers need |
 | `python scripts/mei_attr_order.py --check <f.mei>` | attribute order (enforced by the hook) |
 | `python scripts/build_index.py` | regenerates `tonos/index.json` (enforced by the hook) |
+| `python scripts/mei_check_sources.py [n]` | the `sourceDesc` agrees with the facsimile images (enforced by the hook) |
 | `python scripts/simplify_to_mei_basic.py --check <f.mei>` | the file still reduces to valid MEI Basic |
 | `python pdf-generation/generate-pdfs.py <n>` | builds both editions of one tono |
 
