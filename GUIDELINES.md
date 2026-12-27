@@ -543,6 +543,26 @@ which voice sings the note each figure asks for and whether any voice contradict
 `<harm type="rdiss">` elements of the dissonance analysis are unrelated: they have no
 `<fb>`.
 
+### 5.2 Fermatas
+
+Every fermata written in a source is encoded, in the parts that carry it, as a control event
+of the bar, anchored to the note:
+
+```xml
+<fermata startid="#n1abc"/>
+```
+
+- The sources draw it as a wide arc above the note, below it, or on both sides. It is encoded
+  once, without `@place`.
+- When the final note is tied over the barline, the fermata goes on the last note of the tie.
+- **Tonos with parts from more than one source** (Miranda and the CPMHL, for instance): if any
+  part has the fermata, all of them take it.
+- **Tonos with a single source** are not levelled: a part of the source without a fermata
+  stays without it. A reconstructed part takes it when more than half of the legible parts of
+  the source have it. When the editor levels one of these tonos anyway (tono 76, bar 44), a
+  note says which part has it in the source.
+- An arc over two or more notes is a slur.
+
 ## 6. Coloration
 
 Blackened notation is marked on the span it covers, not on the note heads:
