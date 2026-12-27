@@ -23,7 +23,7 @@ es la más clara y es la que sigue esta edición.
 ## Fuentes musicales
 
 El tono ***Nunca acabó de morir*** es otro de los agraciados por la concordancia complementaria entre el Cancionero de
-Miranda y el Cancionero Poético-Musical Hispano de Lisboa.
+Miranda y el Cancionero Poético-Musical Hispánico de Lisboa.
 
 Cuando estos dos cancioneros ayunos de la parte de alto presentan una concordancia complementaria normalmente se debe a
 una disposición vocal diferente al predominante SSAT que hace que el reparto de voces entre los libros de partes pudiera

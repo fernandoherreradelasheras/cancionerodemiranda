@@ -74,7 +74,7 @@ Tersícore*, *¡Oh, cuán bien despliega al aire…!* y *En esta obscura
 noche*. Fray Felipe de la Madre de Dios, el compositor más representado
 del Cancionero de Miranda, es también el más citado por Melo, con nueve
 poemas puestos en música, entre ellos *Rayaba el sol por las cumbres*,
-que se conserva en el Cancionero poético-musical hispano de Lisboa.
+que se conserva en el Cancionero Poético-Musical Hispánico de Lisboa.
 *Hola, tened, que Marica* no lleva en las *Obras métricas* ninguna
 indicación musical, y es el Cancionero de Miranda el que nos dice que
 este romance también se cantó, y con música de Lésbio.

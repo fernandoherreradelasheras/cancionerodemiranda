@@ -1,6 +1,6 @@
 El tono ***Cuando los deseos son tan divinos*** es el sexto de **Fray Felipe de la Madre de Dios** en el cancionero,
 tras los números 39 a 41, 47 y 48. En el Cancionero de Miranda la atribución figura en el guion (*de fr. Phelippe*).
-Existen otras dos fuentes musicales: el Cancionero poético-musical hispano de Lisboa (CPMHL), donde es anónimo, y el
+Existen otras dos fuentes musicales: el Cancionero Poético-Musical Hispánico de Lisboa (CPMHL), donde es anónimo, y el
 manuscrito Mus.ms. 2882 de la Bayerische Staatsbibliothek de Múnich, que lo atribuye a Fray Felipe en la portada
 (*Villancico a 4 humano Deseos sin esperanza fr. Phelipe de la Madre de Dios*) y en todas las partes. Encontramos el
 mismo texto (coplas 1ª, 2ª y 4ª, sin estribillo) con otra música en un tono del Cancionero de El Escorial E-E 173-12-15
@@ -80,7 +80,7 @@ los deseos*, ahora en valores más breves.
 
 ## La edición
 
-La voz del alto, perdida tanto en el Cancionero de Miranda como en el Cancionero poético-musical hispano de Lisboa, se
+La voz del alto, perdida tanto en el Cancionero de Miranda como en el Cancionero Poético-Musical Hispánico de Lisboa, se
 toma del manuscrito de Múnich. Se han enmendado cuatro de sus lecturas, que se señalan en el aparato: el sostenido de los
 cc. 19-20, que el copista pone ante el re y no ante el fa; el mi de *lástima* en el c. 43, que deja una novena sin
 resolver y el acorde de re sin tercera al final de la frase; y el ritmo de los cc. 77 y 78-79, que se iguala con el de

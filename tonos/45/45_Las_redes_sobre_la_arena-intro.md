@@ -57,7 +57,7 @@ la estrofa _viendo con cuánta pasión_, que el CPMHL omite.
 
 ## Fuentes musicales
 
-Existe otro testimonio poético musical de este tono en el Cancionero poético-musical hispánico de Lisboa donde sí se
+Existe otro testimonio poético-musical de este tono en el Cancionero Poético-Musical Hispánico de Lisboa donde sí se
 conserva la parte de guion/acompañamiento que tomamos para completar nuestra edición.
 
 ## La música

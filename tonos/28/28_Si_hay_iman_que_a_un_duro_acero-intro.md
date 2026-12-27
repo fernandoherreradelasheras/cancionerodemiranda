@@ -22,7 +22,7 @@ tronco. Lejos de asegurarle el gobierno de sí mismo, sus facultades refuerzan l
 
 Al conservarse en el Cancionero de Miranda una parte de alto, intuimos que se trata de un tono para tiple, dos altos y
 tenor en el que el alto que falta interpreta la parte a solo de las coplas. Por fortuna, existe una concordancia con el
-Cancionero Poético-Musical Hispano de Lisboa cuya parte de alto es parcialmente complementaria de la conservada en el
+Cancionero Poético-Musical Hispánico de Lisboa cuya parte de alto es parcialmente complementaria de la conservada en el
 Cancionero de Miranda. Esto es: la parte de alto allí conservada es la encargada de cantar la parte solista pero luego
 en la responsión a cuatro resulta ser la misma voz que la del Cancionero de Miranda. No es infrecuente esta situación ya
 que en otras concordancias entre ambos cancioneros las partes de los tiples aparecen intercambiadas entre coplas y
@@ -44,8 +44,8 @@ la pregunta queda abierta, como la deja el poema.
 ## La edición
 
 Para esta edición tomamos para el alto primero la sección a solo de la voz del alto conservada en el Cancionero
-Poético-Musical Hispano de Lisboa junto con la sección correspondiente de aquel guion, pues presenta ligeras diferencias
-con respecto al acompañamiento del guion del Cancionero de Miranda para esa parte a solo. La sección a cuatro de este
-alto primero resulta prácticamente idéntica en ambas fuentes pero tomamos la del Cancionero de Miranda por consonancia
-con el resto de voces y acompañamiento. Solamente ha sido necesario reconstruir la intervención del alto segundo en la
-responsión a cuatro.
+Poético-Musical Hispánico de Lisboa junto con la sección correspondiente de aquel guion, pues presenta ligeras
+diferencias con respecto al acompañamiento del guion del Cancionero de Miranda para esa parte a solo. La sección a
+cuatro de este alto primero resulta prácticamente idéntica en ambas fuentes pero tomamos la del Cancionero de Miranda
+por consonancia con el resto de voces y acompañamiento. Solamente ha sido necesario reconstruir la intervención del alto
+segundo en la responsión a cuatro.

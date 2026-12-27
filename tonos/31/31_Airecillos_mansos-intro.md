@@ -1,5 +1,5 @@
 El tono a 4 **Airecillos mansos** aparece como anónimo tanto en el
-Cancionero de Miranda como en el Cancionero poético-musical hispano de
+Cancionero de Miranda como en el Cancionero Poético-Musical Hispánico de
 Lisboa. El tercero de los testimonio conservados, en la colección de
 villancicos de la Biblioteca Pública de Évora, es el que nos informa de
 su autor mediante la anotación del apellido *Marques* en la parte del
@@ -36,14 +36,14 @@ omiten la última copla incluida en el pliego.
 
 La parte del libro de tenor de *Airecillos mansos* en el Cancionero de
 Miranda no lleva ninguna indicación específica pero su equivalente en el
-Cancionero poético-musical hispano de Lisboa está anotada como Alto. La
+Cancionero Poético-Musical Hispánico de Lisboa está anotada como Alto. La
 voz perdida en ambos cancioneros se corresponde con el alto 1º de la
 versión de Évora. La parte vocal es casi idéntica en las tres versiones,
 con un par de notas diferentes y alteraciones que aparecen escritas en
 una versión mientras que en otra se asumen como semitonia subintelecta.
 En la parte de acompañamiento, la copia de Évora y la del Cancionero de
-Miranda son iguales, mientras que la del Cancionero poético-musical
-hispano de Lisboa presenta alguna diferencias (sobre todo cambios de
+Miranda son iguales, mientras que la del Cancionero Poético-Musical
+Hispánico de Lisboa presenta alguna diferencias (sobre todo cambios de
 octava de algunos grupos de notas pero también en cuanto al reparto de
 algunas duraciones).
 
