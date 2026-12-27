@@ -24,9 +24,11 @@ La principal diferencia entre ambos testimonios es que el Cancionero Poético-Mu
 Hispánico de Lisboa incluye una parte de guion, por lo que utilizamos esa fuente para
 suplir la ausencia de acompañamiento en el nuestro. En lo demás, las dos copias están
 muy próximas: las coplas coinciden nota por nota en todas las voces, y las diferencias
-musicales, casi todas de escasa entidad, se concentran en el estribillo. El texto
-presenta también algunas diferencias menores, algunas claramente identificables como
-errores de copia.
+musicales, casi todas de escasa entidad, se concentran en el estribillo. Las notas
+finales de cada sección duran en la copia lisboeta la mitad que en la nuestra, con la
+excepción del guion, que cierra las coplas con una semibreve, pero el estribillo con una
+breve. El texto presenta también algunas diferencias menores, algunas claramente
+identificables como errores de copia.
 
 ## La música
 
