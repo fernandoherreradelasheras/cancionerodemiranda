@@ -36,9 +36,13 @@
             </xsl:attribute>
             <div>
                 <rend halign="left" valign="top">
+                    <!-- Lines above the marker: MARKER_DROP in coplas_overlay.py -->
+                    <rend fontsize="large">&#160;</rend><lb/>
+                    <rend fontsize="large">&#160;</rend><lb/>
+                    <rend fontsize="large">&#160;</rend><lb/>
                     <rend fontsize="large">{{ %% <xsl:value-of select="$section"/> %% }}</rend>
                     <xsl:call-template name="add_lines">
-                        <xsl:with-param name="lines" select="$lines"/>
+                        <xsl:with-param name="lines" select="$lines - 3"/>
                     </xsl:call-template>
                     <lb/>
                     <rend fontsize="large">&#160;</rend>

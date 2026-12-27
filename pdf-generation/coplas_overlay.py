@@ -47,6 +47,16 @@ def estimate_placeholder_lines(lines, stanzas):
     return int(stanza_size + (lines - 1) / stanza_size / cols * stanza_size + 3 * stanzas)
 
 
+# Blank lines coplas-placeholder.xsl leaves above the marker. Redacting it takes
+# every character whose box it touches, and the box of a music-font glyph (the
+# accidentals of the figured bass) reaches some 30 pt below its ink: the marker
+# has to sit clear of the last staff, and the coplas are placed where the space
+# begins. MARKER_PITCH is the distance between two of those lines, measured in
+# heights of the marker box.
+MARKER_DROP = 3
+MARKER_PITCH = 0.795
+
+
 # --- PDF placeholder handling + overlay -------------------------------------
 
 def find_and_remove_place_holder(section, pdf, tmp_dir):
@@ -65,7 +75,8 @@ def find_and_remove_place_holder(section, pdf, tmp_dir):
             page.add_redact_annot(found[0], '')  # Remove the placeholder text
             page.apply_redactions()  # apply the redaction now
             # convert the position from pdf units to cms
-            offset = 0.0352778 * found[0].bl.y
+            top = found[0].bl.y - MARKER_DROP * MARKER_PITCH * found[0].height
+            offset = 0.0352778 * top
             page_with_placeholder = idx + 1
 
     doc.save(f"{tmp_dir}/tmp-pdf-with-placeholder-hidden-{section}.pdf")
