@@ -61,8 +61,22 @@
 % No heading is numbered: the sections are created in the generate script with
 % "*", so the subsections of the introductions would be numbered 0.1, 0.2...
 \setcounter{secnumdepth}{0}
-% The table of contents (and the PDF bookmarks) of the books list only the tonos.
-\ifdefined\book\setcounter{tocdepth}{1}\fi
+% The table of contents (and the PDF bookmarks) of the books list only the
+% parts and, under them, the chapters of the study, the tonos and the appendices.
+\ifdefined\book
+  \setcounter{tocdepth}{1}
+  \AtBeginDocument{\hypersetup{bookmarksnumbered}}
+  \makeatletter
+  \renewcommand\@pnumwidth{2.2em} % the books pass page 1000
+  \renewcommand\@tocrmarg{3.2em}
+  \renewcommand*\l@part[2]{%
+    \addpenalty{-\@highpenalty}\addvspace{1.8em}%
+    {\parindent\z@ \rightskip\@pnumwidth \parfillskip-\@pnumwidth
+     \leavevmode\Large\scshape #1\hfil\nobreak\hb@xt@\@pnumwidth{\hss\normalfont\normalsize #2}\par}%
+    \nobreak\addvspace{0.6em}}
+  \renewcommand*\l@section{\@dottedtocline{1}{1em}{2em}}
+  \makeatother
+\fi
 
 
 

@@ -58,6 +58,11 @@ sys.path.append(str(PIPELINE_SCRIPTS_DIR))
 from kdp_preflight import ink_box  # noqa: E402  (the KDP score placement measures what the preflight checks)
 from strip_placeholders import strip_placeholders, with_alto_notice, reconstructed_voices  # noqa: E402  (the PDFs print only finished text)
 
+# Size of the music (Verovio's --unit) of the tonos without a "meiUnit" of their
+# own in tonos.json. At 8 many tonos with all their coplas underlaid miss a second
+# system per page by very little: 7.75 saves some 40 pages in each book.
+DEFAULT_MEI_UNIT = 7.75
+
 # Verovio engraving options, fixed for the whole cancionero (unit and scale are
 # per-tono). Reference: https://book.verovio.org/toolkit-reference/toolkit-options.html
 VEROVIO_OPTIONS = {
@@ -150,6 +155,7 @@ class Config:
     # pages; the license goes once on the credits page.
     book: bool = False
     isbn: str = ""
+    jobs: int = 0  # tonos built in parallel (see resolve_worker_count)
 
     @property
     def debug_log(self):
@@ -305,7 +311,10 @@ def resized_image(directory, file):
     resized_path = orig_path if resize == "100" else f'{orig_path}_{resize}.jpg'
     if not Path(resized_path).is_file():
         print(f'Resizing image {orig_path} {resize}%')
-        run(['magick', orig_path, '-resize', f'{resize}%', resized_path])
+        # Written aside and renamed: tonos built in parallel may share a folio.
+        partial = f'{resized_path}.{os.getpid()}.jpg'
+        run(['magick', orig_path, '-resize', f'{resize}%', partial])
+        os.replace(partial, resized_path)
     return resized_path
 
 
@@ -781,7 +790,7 @@ def add_titles(mei_file, poem):
 
 def generate_score(order, data, tmp_dir, buildType):
 
-    mei_unit = str(data.get('meiUnit', 8.0))
+    mei_unit = str(data.get('meiUnit', DEFAULT_MEI_UNIT))
     mei_scale = str(data.get('meiScale', 100))
     tmp_file = f"{tmp_dir}/tmp1.mei"
     generate_mei(data['meiFile'], order, tmp_dir, tmp_file)
@@ -1008,28 +1017,151 @@ def format_book_init(edition):
             + "\\tableofcontents\n\\clearpage\n")
 
 
+def book_part(doc, title):
+    """Open a part of a book: a right-hand page with only its title, with a blank
+    back, and its entry in the TOC."""
+    text = escape_latex(title)
+    blank = "\\null\\thispagestyle{empty}\\clearpage"
+    doc.line(f"\\clearpage\\ifodd\\value{{page}}\\else{blank}\\fi")
+    doc.line("\\thispagestyle{empty}\\phantomsection")
+    doc.line(f"\\addcontentsline{{toc}}{{part}}{{{text}}}")
+    doc.line("\\null\\vspace{\\stretch{2}}")
+    doc.line(f"{{\\centering\\Huge\\scshape\\textcolor{{iberianRed}}{{{text}}}\\par}}")
+    doc.line("\\vspace{\\stretch{3}}\\clearpage")
+    doc.line(blank)
+
+
+def book_heading(doc, title, number=None):
+    """Open a unit of a book (chapter of the study, tono, appendix) on a new page:
+    TOC entry, running head and heading."""
+    text = escape_latex(title)
+    # Spanish babel prints the dot after the number in the TOC, not in the bookmarks.
+    toc = f"\\numberline{{\\texorpdfstring{{{number}}}{{{number}.}}}}{text}" if number is not None else text
+    label = f"{number}. {text}" if number is not None else text
+    doc.line("\\clearpage").line("\\phantomsection")
+    doc.line(f"\\addcontentsline{{toc}}{{section}}{{{toc}}}")
+    doc.line(f"\\markright{{{text}}}")
+    doc.line(f"\\section*{{\\centering\\Huge {label}}}")
+
+
+# The study and the appendices printed by the books. Their outlines (titles, in
+# order, with their sections) are public; each text, once written, is read from
+# estudio/, which is not in the public repository and may be missing.
+STUDY_OUTLINE = BASE_DIR / "estudio-placeholder.md"
+STUDY_TEXTS_DIR = REPO_ROOT / "estudio" / "capitulos"
+APPENDICES_OUTLINE = BASE_DIR / "apendices-placeholder.md"
+APPENDICES_TEXTS_DIR = REPO_ROOT / "estudio" / "apendices"
+
+
+def split_chapter(md):
+    """(title, body) of a chapter: its level-1 heading and what follows it."""
+    first, _, body = md.lstrip().partition("\n")
+    if not first.startswith("# "):
+        raise ValueError(f"El texto no empieza por «# Título»: {first!r}")
+    return first[2:].strip(), body
+
+
+def load_chapters(outline_file, texts_dir):
+    """The chapters of an outline as [(title, markdown)], in its order. Chapter N
+    comes from texts_dir/NN-*.md if that file exists and from the outline
+    otherwise."""
+    outline = re.sub(r"<!--.*?-->", "", outline_file.read_text(encoding='utf-8'), flags=re.S)
+    chapters, pending = [], []
+    for n, chunk in enumerate(re.split(r"^(?=# )", outline.strip(), flags=re.M)[1:], 1):
+        written = sorted(texts_dir.glob(f"{n:02d}-*.md"))
+        if len(written) > 1:
+            raise ValueError(f"Hay más de un fichero para el número {n} de {texts_dir.name}: "
+                             + ", ".join(p.name for p in written))
+        if written:
+            chapters.append(split_chapter(strip_placeholders(written[0].read_text(encoding='utf-8'))))
+        else:
+            chapters.append(split_chapter(chunk))
+            pending.append(chapters[-1][0])
+    if pending:
+        print(f"AVISO: {texts_dir.name} en preparación ({len(pending)} de {len(chapters)}): "
+              + "; ".join(pending))
+    return chapters
+
+
+def add_chapter(doc, title, md, out, number=None):
+    run(['pandoc', '-o', out, '--from', 'markdown+autolink_bare_uris'], input_text=md)
+    book_heading(doc, title, number)
+    doc.input(out)
+
+
+def add_study(doc, tmp_dir):
+    """The part «Estudio». Returns the number of its last chapter."""
+    book_part(doc, "Estudio")
+    chapters = load_chapters(STUDY_OUTLINE, STUDY_TEXTS_DIR)
+    for n, (title, md) in enumerate(chapters, 1):
+        add_chapter(doc, title, md, f"{tmp_dir}/capitulo-{n:02d}.tex", n)
+    return len(chapters)
+
+
+def add_appendices(doc, tmp_dir):
+    book_part(doc, "Apéndices")
+    for n, (title, md) in enumerate(load_chapters(APPENDICES_OUTLINE, APPENDICES_TEXTS_DIR), 1):
+        add_chapter(doc, title, md, f"{tmp_dir}/apendice-{n:02d}.tex")
+
+
+def build_book_tono(data, buildType, out_dir):
+    """Body of one tono of a book, with its own debug.log and its output in
+    build.log so parallel workers don't interleave. Returns (body, error): the
+    error travels as text because our exceptions can't be pickled."""
+    os.makedirs(out_dir, exist_ok=True)
+    parent_tmp, CONFIG.tmp_dir = CONFIG.tmp_dir, out_dir
+    try:
+        with open(os.path.join(out_dir, "build.log"), "w") as lf, \
+             contextlib.redirect_stdout(lf), contextlib.redirect_stderr(lf):
+            body, _ = build_tono_body(data, buildType, out_dir, with_criterios=False)
+        return body, None
+    except Exception as e:
+        return None, f"{type(e).__name__}: {e}"
+    finally:
+        CONFIG.tmp_dir = parent_tmp
+
+
+def build_book_tonos(tonos, buildType, tmp_dir):
+    """The bodies of every tono of a book, in order, built in parallel: they
+    don't depend on each other, only the final LaTeX run needs them all."""
+    workers = resolve_worker_count(CONFIG.jobs, len(tonos))
+    print(f"Construyendo {len(tonos)} tonos con {workers} worker(s)...", flush=True)
+    bodies = {}
+    ctx = multiprocessing.get_context("fork")  # inherit the configured CONFIG
+    with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as ex:
+        futures = {ex.submit(build_book_tono, data, buildType, f"{tmp_dir}/t{data['number']}"): data
+                   for data in tonos}
+        for fut in as_completed(futures):
+            n = futures[fut]['number']
+            bodies[n], error = fut.result()
+            if error:
+                ex.shutdown(wait=False, cancel_futures=True)
+                sys.exit(f"FALLO en el tono {n} [{buildType}]: {error}\n"
+                         f"Ficheros intermedios en {tmp_dir}/t{n}")
+            print(f"  ✓ tono {n} ({len(bodies)}/{len(tonos)})", flush=True)
+    return [bodies[data['number']] for data in tonos]
+
+
 def build_book(tonos, buildType, tmp_dir):
-    """One LaTeX document with every tono: global cover + TOC + criteria, then
-    each tono's body (no per-tono cover), continuous page numbering, and
-    `acerca` once at the end. `tonos` is a list of prepared data dicts."""
+    """One LaTeX document with every tono: global cover + TOC, then three
+    parts: the study, closed by the edition criteria; the edition, with each
+    tono's body (no per-tono cover); and the appendices. Continuous page numbering
+    and `acerca` once at the end. `tonos` is a list of prepared data dicts."""
     edition = book_edition_label(buildType)
     (Path(tmp_dir) / 'values.tex').write_text(book_values_tex(edition))
 
     doc = Latex()
     doc.raw(format_book_init(edition))
-    doc.section("Criterios de edición musical").input(CRITERIOS_TEX[buildType])
+    last = add_study(doc, tmp_dir)
+    book_heading(doc, "Criterios de edición", last + 1)
+    doc.input(CRITERIOS_TEX[buildType])
+    book_part(doc, "Edición")
 
-    for data in tonos:
-        n, title = data['number'], data['title']
-        print(f"** Book: tono {n}: {title} [{buildType}] **")
-        out_dir = f"{tmp_dir}/t{n}"
-        body, _ = build_tono_body(data, buildType, out_dir, with_criterios=False)
-        doc.line("\\clearpage").line("\\phantomsection")
-        doc.line(f"\\addcontentsline{{toc}}{{section}}{{{n}. {escape_latex(title)}}}")
-        doc.line(f"\\markright{{{escape_latex(title)}}}")
-        doc.line(f"\\section*{{\\centering\\Huge {n}. {escape_latex(title)}}}")
+    for data, body in zip(tonos, build_book_tonos(tonos, buildType, tmp_dir)):
+        book_heading(doc, data['title'], data['number'])
         doc.raw(body)
 
+    add_appendices(doc, tmp_dir)
     doc.line("\\clearpage").input(acerca_tex()).raw("\\end{document}")
     return str(doc)
 
@@ -1040,12 +1172,14 @@ FACSIMILE_BOOK_LABEL = "Facsímiles"
 
 def build_facsimile_book(tonos, tmp_dir):
     """The facsimile annex to the editions built with --without-facsimile: a
-    global cover + TOC, then only each tono's facsimile pages, under the same
-    headings as the book so the two can be read side by side."""
+    global cover + TOC + study, then only each tono's facsimile pages, under the
+    same headings as the book so the two can be read side by side."""
     (Path(tmp_dir) / 'values.tex').write_text(book_values_tex(FACSIMILE_BOOK_LABEL))
 
     doc = Latex()
     doc.raw(format_book_init(FACSIMILE_BOOK_LABEL))
+    add_study(doc, tmp_dir)
+    book_part(doc, "Facsímiles")
 
     for data in tonos:
         n, title = data['number'], data['title']
@@ -1056,12 +1190,10 @@ def build_facsimile_book(tonos, tmp_dir):
         # No floats here, unlike add_image: a float page drifts away from the
         # heading, the TOC anchor and the running head that belong to it.
         for i, item in enumerate(data['facsimileItems']):
-            doc.line("\\clearpage")
             if i == 0:
-                doc.line("\\phantomsection")
-                doc.line(f"\\addcontentsline{{toc}}{{section}}{{{n}. {escape_latex(title)}}}")
-                doc.line(f"\\markright{{{escape_latex(title)}}}")
-                doc.line(f"\\section*{{\\centering\\Huge {n}. {escape_latex(title)}}}")
+                book_heading(doc, title, n)
+            else:
+                doc.line("\\clearpage")
             height = "0.8" if i == 0 else "0.9"
             doc.line("\\begin{center}")
             doc.line(f"\\captionof{{figure}}{{{item['name']}}}")
@@ -1069,14 +1201,36 @@ def build_facsimile_book(tonos, tmp_dir):
                      f"keepaspectratio]{{{resized_image('facsimil-images', item['file'])}}}")
             doc.line("\\end{center}")
 
+    add_appendices(doc, tmp_dir)
     doc.line("\\clearpage").input(acerca_tex()).raw("\\end{document}")
     return str(doc)
 
 
+# Cap on the LaTeX passes of a book (see render_book); two or three are enough.
+MAX_BOOK_PASSES = 5
+
+
+def render_book(tmp_dir, file):
+    """Run LaTeX until the TOC settles. The first pass has no TOC and the second
+    prints one with the page numbers of the first, which are wrong if the TOC
+    itself has pushed the rest of the book: only a pass that writes the same TOC
+    it has printed is good."""
+    toc = (Path(tmp_dir) / file).with_suffix('.toc')
+    printed = None
+    for n in range(1, MAX_BOOK_PASSES + 1):
+        print(f"Rendering book — pass {n}")
+        render_latex(tmp_dir, file)
+        written = toc.read_bytes()
+        if written == printed:
+            return
+        printed = written
+    print(f"AVISO: el índice no se estabiliza en {MAX_BOOK_PASSES} pasadas; revisa sus números de página")
+
+
 def generate_book(scores, status, tono_limit, book, tmp_dir):
-    """Prepare the tonos and render the whole-book PDF (two LaTeX passes for the
-    TOC). `book` is an EditionType or FACSIMILE_BOOK. `tono_limit` (1-based)
-    builds only the first N tonos, for testing."""
+    """Prepare the tonos and render the whole-book PDF. `book` is an EditionType
+    or FACSIMILE_BOOK. `tono_limit` (1-based) builds only the first N tonos, for
+    testing."""
     tonos = []
     for i, score in enumerate(scores):
         if tono_limit and i >= tono_limit:
@@ -1092,10 +1246,7 @@ def generate_book(scores, status, tono_limit, book, tmp_dir):
         latex_str = build_book(tonos, book, tmp_dir)
         name = f"{book.value.capitalize()}_libro{facsimile_suffix()}"
     (Path(tmp_dir) / 'tmp.tex').write_text(latex_str)
-    print(f"Rendering book ({len(tonos)} tonos) — pass 1/2")
-    render_latex(tmp_dir, 'tmp.tex')
-    print("Rendering book — pass 2/2 (table of contents)")
-    render_latex(tmp_dir, 'tmp.tex')
+    render_book(tmp_dir, 'tmp.tex')
 
     os.makedirs("output", exist_ok=True)
     out = f"output/Cancionero_de_Miranda_{name}{'_kdp' if CONFIG.kdp else ''}.pdf"
@@ -1511,6 +1662,7 @@ def main():
     CONFIG.kdp = args.kdp
     CONFIG.book = bool(args.book)
     CONFIG.isbn = args.isbn
+    CONFIG.jobs = args.jobs
     if args.kdp:
         CONFIG.facsimile_resize = "100"  # scans are 300 dpi; KDP wants that on paper
 
