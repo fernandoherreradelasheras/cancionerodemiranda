@@ -18,7 +18,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-import fitz
+import pymupdf
 
 BASE_DIR = Path(__file__).resolve().parent
 LATEX_DIR = BASE_DIR / "latex"
@@ -126,7 +126,7 @@ def cover_tex(pages, edition_label, blurb, isbn):
 
 
 def build(book_pdf, edition, isbn, out=None):
-    pages = fitz.open(book_pdf).page_count
+    pages = pymupdf.open(book_pdf).page_count
     label, blurb = EDITIONS[edition]
     out = out or str(Path(book_pdf).with_name(Path(book_pdf).stem + "_cover.pdf"))
     spine = pages * SPINE_PER_PAGE
@@ -150,7 +150,7 @@ def build(book_pdf, edition, isbn, out=None):
     shutil.move(f"{tmp}/cover.pdf", out)
     shutil.rmtree(tmp, ignore_errors=True)
 
-    r = fitz.open(out)[0].rect
+    r = pymupdf.open(out)[0].rect
     print(f"Portada generada: {out} ({r.width / 72:.3f} x {r.height / 72:.3f} in)")
     return out
 

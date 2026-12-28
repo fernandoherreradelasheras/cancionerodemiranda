@@ -10,7 +10,7 @@ import tempfile
 import subprocess
 import shutil
 import re
-import fitz
+import pymupdf
 import unicodedata
 import contextlib
 import multiprocessing
@@ -130,7 +130,7 @@ SHARED_ASSETS = [
 # PyMuPDF — so neither xsltproc/java/Saxon nor pdftk are needed.
 REQUIRED_TOOLS = ["verovio", "svgs2pdf", LATEX_RENDERED, "pandoc",
                   "magick", "git"]
-REQUIRED_PYTHON = ["lxml", "fitz", "pylatex"]
+REQUIRED_PYTHON = ["lxml", "pymupdf", "pylatex"]
 
 @dataclass
 class Config:
@@ -850,9 +850,9 @@ def score_includepdf(pdf_path):
         return f"\\includepdf[pages=-,{options}]{{{pdf_path}}}\n"
 
     mm = 72 / 25.4
-    doc = fitz.open(pdf_path)
+    doc = pymupdf.open(pdf_path)
     W, H = doc[0].rect.width / mm, doc[0].rect.height / mm
-    box = fitz.Rect()
+    box = pymupdf.Rect()
     for page in doc:
         box |= ink_box(page)
     x0, y0, x1, y1 = (v / mm for v in box)
@@ -943,6 +943,7 @@ def build_tono_document(data, buildType, tmp_dir):
     """Full single-tono document: cover + body + acerca."""
     doc = Latex()
     doc.raw(format_init())
+    doc.line(f"\\markright{{{escape_latex(data['title'])}}}")
     body, generated_score = build_tono_body(data, buildType, tmp_dir)
     doc.raw(body)
     doc.line("\\clearpage").input(acerca_tex()).raw("\\end{document}")
@@ -1253,7 +1254,7 @@ def generate_tono(data, status, tmp_dir, buildType):
             print(f"AVISO: no se pudo generar el MEI Basic: {exc}")
 
         # Embed the MEI as a document-level attachment (replaces pdftk attach_files).
-        doc = fitz.open(f'{tmp_dir}/tmp.pdf')
+        doc = pymupdf.open(f'{tmp_dir}/tmp.pdf')
         for attachment in attachments:
             doc.embfile_add(os.path.basename(attachment), Path(attachment).read_bytes(),
                             filename=os.path.basename(attachment))

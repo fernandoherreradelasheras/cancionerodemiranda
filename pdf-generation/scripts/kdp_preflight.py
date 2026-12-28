@@ -16,7 +16,7 @@ relying on a pass.
 """
 
 import sys
-import fitz
+import pymupdf
 
 IN = 72.0
 MM = IN / 25.4
@@ -46,22 +46,22 @@ def gutter_for(pages):
 def ink_box(page):
     """Bounding box of everything drawn on the page: vector paths, text and
     images. Whitespace-only text (spaces, empty lines) is ignored."""
-    box = fitz.Rect()
+    box = pymupdf.Rect()
     for d in page.get_drawings():
         box |= d["rect"]
     for block in page.get_text("dict")["blocks"]:
         if block["type"] == 1:  # image
-            box |= fitz.Rect(block["bbox"])
+            box |= pymupdf.Rect(block["bbox"])
             continue
         for line in block["lines"]:
             for span in line["spans"]:
                 if span["text"].strip():
-                    box |= fitz.Rect(span["bbox"])
+                    box |= pymupdf.Rect(span["bbox"])
     return box
 
 
 def check(pdf_path):
-    doc = fitz.open(pdf_path)
+    doc = pymupdf.open(pdf_path)
     failures, warnings = [], []
     n = doc.page_count
     print(f"{pdf_path}: {n} páginas")

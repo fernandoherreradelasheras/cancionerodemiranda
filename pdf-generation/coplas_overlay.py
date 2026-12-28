@@ -18,7 +18,7 @@ import math
 import shutil
 from pathlib import Path
 
-import fitz
+import pymupdf
 from pylatex.utils import escape_latex
 
 
@@ -67,7 +67,7 @@ def find_and_remove_place_holder(section, pdf, tmp_dir):
     page_with_placeholder = -1
     offset = -1
 
-    doc = fitz.open(pdf)
+    doc = pymupdf.open(pdf)
     search_term = f'{{{{ %% {section} %% }}}}'
     for idx, page in enumerate(doc):
         found = page.search_for(search_term)
@@ -143,8 +143,8 @@ def overlay_stanzas_on_page(music_pdf, stanzas_pdf, page_number):
     score page, in place. Replaces the pdftk extract/background/reassemble dance
     with one PyMuPDF operation: both pages are A4, so mapping the stanzas page
     onto the score page's rect drops the text at the reserved position."""
-    music = fitz.open(music_pdf)
-    stanzas = fitz.open(stanzas_pdf)
+    music = pymupdf.open(music_pdf)
+    stanzas = pymupdf.open(stanzas_pdf)
     target = music[page_number - 1]
     target.show_pdf_page(target.rect, stanzas, 0, overlay=False)
     stanzas.close()

@@ -58,9 +58,11 @@
 }
 
 
-% Remove subsection numbers (sections are created in the generate script with "*", so they don't need this)
-\let\oldsubsubsection\subsubsection
-\renewcommand{\subsubsection}{\oldsubsubsection*}
+% No heading is numbered: the sections are created in the generate script with
+% "*", so the subsections of the introductions would be numbered 0.1, 0.2...
+\setcounter{secnumdepth}{0}
+% The table of contents (and the PDF bookmarks) of the books list only the tonos.
+\ifdefined\book\setcounter{tocdepth}{1}\fi
 
 
 
@@ -70,6 +72,9 @@
 \fancyhead[LE]{\textcolor{iberianRed}{\small \textit{Cancionero de Miranda}}} % Left header
 \fancyhead[RO]{\textcolor{iberianRed}{\small \textit{\rightmark}}} % Right header
 \fancyfoot[C]{\thepage} % Center footer
+% The right header is the title of the tono, set with \markright in the generate
+% script: the subsections must not replace it.
+\renewcommand{\subsectionmark}[1]{}
 % Score pages (included PDFs engraved by Verovio, which prints its own
 % header): only the running page number, so the numbering stays continuous.
 \fancypagestyle{score}{\fancyhf{}\fancyfoot[C]{\thepage}\renewcommand{\headrulewidth}{0pt}}
