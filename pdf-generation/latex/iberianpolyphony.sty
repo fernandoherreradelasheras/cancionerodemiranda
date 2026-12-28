@@ -43,17 +43,13 @@
 \definecolor{iberianGold}{HTML}{896d00} % Gold accent
 
 % Page Background Watermark (optional)
-% In print (\kdp) the image is kept inside the margins: ink at the page edge
-% would force the whole file into KDP's bleed layout.
+% Not used in print (\kdp): the KDP cover is a separate file, and ink at the
+% page edge would force the whole file into KDP's bleed layout.
 \newcommand{\addcovermanuscriptbackground}{
     \AddToShipoutPictureBG*{%
-        \ifdefined\kdp
-            \AtPageCenter{\makebox(0,0){\includegraphics[width=\textwidth,height=\textheight]{manuscript_background.png}}}
-        \else
-            \AtPageLowerLeft{%
-                \includegraphics[width=\paperwidth,height=\paperheight]{manuscript_background.png} % Background image
-            }
-        \fi
+        \AtPageLowerLeft{%
+            \includegraphics[width=\paperwidth,height=\paperheight]{manuscript_background.png} % Background image
+        }%
     }
 }
 

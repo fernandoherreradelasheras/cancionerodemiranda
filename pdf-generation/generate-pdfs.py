@@ -997,43 +997,61 @@ def format_copyright_page(edition):
             "\\end{flushleft}\n\\clearpage\n")
 
 
-def format_book_init(edition):
-    """Book preamble + a global cover + the table of contents."""
-    kdp = "\\def\\kdp{true}\n" if CONFIG.kdp else ""
-    return ("\\documentclass[12pt, a4paper, twoside,hidelinks]{article}\n"
-            "\\def\\book{true}\n"
-            f"{kdp}"
-            "\\usepackage{iberianpolyphony}\n"
-            "\\addcovermanuscriptbackground\n"
-            "\\input{header.tex}\n"
-            "\\begin{document}\n"
-            "\\begin{titlepage}\n\\centering\n\\vspace*{3cm}\n"
-            "{\\Huge\\scshape \\textcolor{iberianRed}{Cancionero de Miranda}\\par}\n"
+def format_book_title_page(edition):
+    """First page of a book. On screen it doubles as the cover, with the manuscript
+    behind it. In print the cover is a separate file (build_cover.py), so this is a
+    plain title page: the same text in black."""
+    if CONFIG.kdp:
+        size, title, label = "\\LARGE", "Cancionero de Miranda", edition
+    else:
+        size = "\\Huge"
+        title = "\\textcolor{iberianRed}{Cancionero de Miranda}"
+        label = f"\\textcolor{{iberianGold}}{{{edition}}}"
+    return ("\\begin{titlepage}\n\\centering\n\\vspace*{3cm}\n"
+            f"{{\\Huge\\scshape {title}\\par}}\n"
             "\\vspace{1cm}\n"
-            f"{{\\Huge \\textcolor{{iberianGold}}{{{edition}}}\\par}}\n"
+            f"{{{size} {label}\\par}}\n"
             "\\vspace{1.5cm}\n"
-            "{\\fontsize{15}{18}\\selectfont Edición de Fernando Herrera de las Heras\\par}\n"
+            "{\\fontsize{13}{16}\\selectfont Edición de Fernando Herrera de las Heras\\par}\n"
             "\\vspace{2cm}\n\n"
             "\\parbox[b]{0.6\\textwidth}{\\centering\\itshape\\large "
             "Misçelanea de Tonos de varios autores a 4º do Pe. Dos. de Mirda "
             "da Costa Cappellão cantor da Cappella Real}\n"
-            "\\end{titlepage}\n"
+            "\\end{titlepage}\n")
+
+
+def format_book_init(edition):
+    """Book preamble + title page + credits + the table of contents."""
+    kdp = "\\def\\kdp{true}\n" if CONFIG.kdp else ""
+    background = "" if CONFIG.kdp else "\\addcovermanuscriptbackground\n"
+    return ("\\documentclass[12pt, a4paper, twoside,hidelinks]{article}\n"
+            "\\def\\book{true}\n"
+            f"{kdp}"
+            "\\usepackage{iberianpolyphony}\n"
+            f"{background}"
+            "\\input{header.tex}\n"
+            "\\begin{document}\n"
+            + format_book_title_page(edition)
             + format_copyright_page(edition)
             + "\\tableofcontents\n\\clearpage\n")
 
 
 def book_part(doc, title):
-    """Open a part of a book: a right-hand page with only its title, with a blank
-    back, and its entry in the TOC."""
+    """Open a part of a book: a page with only its title, and its entry in the TOC.
+    In print it is a right-hand page with a blank back; on screen there are no
+    sides, so no blank pages."""
     text = escape_latex(title)
     blank = "\\null\\thispagestyle{empty}\\clearpage"
-    doc.line(f"\\clearpage\\ifodd\\value{{page}}\\else{blank}\\fi")
+    doc.line("\\clearpage")
+    if CONFIG.kdp:
+        doc.line(f"\\ifodd\\value{{page}}\\else{blank}\\fi")
     doc.line("\\thispagestyle{empty}\\phantomsection")
     doc.line(f"\\addcontentsline{{toc}}{{part}}{{{text}}}")
     doc.line("\\null\\vspace{\\stretch{2}}")
     doc.line(f"{{\\centering\\Huge\\scshape\\textcolor{{iberianRed}}{{{text}}}\\par}}")
     doc.line("\\vspace{\\stretch{3}}\\clearpage")
-    doc.line(blank)
+    if CONFIG.kdp:
+        doc.line(blank)
 
 
 def book_heading(doc, title, number=None):

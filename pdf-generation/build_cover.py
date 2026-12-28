@@ -96,7 +96,7 @@ def cover_tex(pages, edition_label, blurb, isbn):
       \vspace{{0.6in}}
       {{\fontsize{{26}}{{30}}\selectfont\textcolor{{iberianGold}}{{{edition_label}}}\par}}
       \vspace{{0.6in}}
-      {{\fontsize{{16}}{{20}}\selectfont Edición de Fernando Herrera de las Heras\par}}
+      {{\fontsize{{14}}{{18}}\selectfont Edición de Fernando Herrera de las Heras\par}}
     }};
   \node[anchor=south, text width=4.8in, align=center]
     at ({front_l + TRIM_W / 2},{BLEED + SAFE + 1.0}) {{%
