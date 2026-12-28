@@ -97,6 +97,45 @@ if [ -n "$mei_staged" ]; then
     fi
 fi
 
+# Ensure the ties and slurs of the staged MEIs agree with the notes and the
+# lyrics: control events that point to the wrong note or tie two syllables
+# (lint), and notes of the first verse with neither a syllable nor a slur.
+# Neither script is published with the edition, so each check is skipped where
+# its script is not installed.
+lint=.claude/skills/mei-lint-controlevents/scripts/mei_lint_controlevents.py
+meikit=.claude/skills/mei-dump/scripts/meikit.py
+unsung=scripts/mei_check_notes_without_syl.py
+if [ -n "$mei_staged" ]; then
+    tmpdir=$(mktemp -d) || exit 1
+    failed=""
+    for f in $mei_staged; do
+        tmp="$tmpdir/$(basename "$f")"
+        git cat-file blob ":$f" > "$tmp" 2>/dev/null || continue
+        if [ -f "$lint" ] && [ -f "$meikit" ]; then
+            if ! output=$(python "$lint" --quiet "$tmp" 2>&1); then
+                failed=1
+                echo "pre-commit: errores en los eventos de control de $(rel "$f"):" >&2
+                echo "$output" | sed -e "/^==/d" >&2
+            fi
+        fi
+        # Tono 60 keeps the text underlay of its external editor.
+        case "$f" in tonos/60/*) continue ;; esac
+        if [ -f "$unsung" ]; then
+            if ! output=$(python "$unsung" --verse 1 "$tmp" 2>&1); then
+                failed=1
+                echo "pre-commit: notas sin sílaba ni ligadura en $(rel "$f"):" >&2
+                echo "$output" | grep -vE "^INFO|^[0-9]+ avisos" | sed -e "s|$tmpdir/||" -e "s|^|  |" >&2
+            fi
+        fi
+    done
+    rm -rf "$tmpdir"
+    if [ -n "$failed" ]; then
+        echo "  Hay que corregirlo a mano: comprobar si falta o sobra la ligadura, o si la" >&2
+        echo "  sílaba está mal colocada." >&2
+        exit 1
+    fi
+fi
+
 # Ensure the witnesses declared in the <sourceDesc> are the ones shown by the
 # facsimile images of tonos.json. The script reads the staged content itself:
 # the staged tonos, or all of them when tonos.json or the script is staged.
