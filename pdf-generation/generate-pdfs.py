@@ -36,6 +36,7 @@ MEI_NS = 'http://www.music-encoding.org/ns/mei'
 NSMAP = {"mei" : MEI_NS}
 MUSE = "MuseScore-Studio.AppImage"
 PRE_RELEASE = 1
+WEB_URL = "https://cdm.humanoydivino.com"
 BASE_URL = "https://raw.githubusercontent.com/fernandoherreradelasheras/cancionerodemiranda/main/tonos"
 # Default LaTeX engine. LuaLaTeX (UTF-8 native, fontspec/unicode-math) replaces
 # pdflatex; the preambles stay engine-aware via iftex, so --engine pdflatex still
@@ -116,7 +117,7 @@ SHARED_ASSETS = [
     "pdf-generation/generate-pdfs.py", "pdf-generation/coplas_overlay.py",
     "pdf-generation/poem_from_mei.py",
     "pdf-generation/latex/header.tex", "pdf-generation/latex/iberianpolyphony.sty",
-    "pdf-generation/latex/acerca.tex", "pdf-generation/latex/acerca-kdp.tex",
+    "pdf-generation/latex/acerca.tex", "pdf-generation/latex/acerca-cita.tex",
     "pdf-generation/latex/criterios-musicales-performer.tex",
     "pdf-generation/latex/criterios-musicales-scholar.tex",
     "pdf-generation/xslt/pgHead.xsl", "pdf-generation/xslt/coplas-placeholder.xsl",
@@ -831,6 +832,8 @@ def build_values_tex(data, version, buildType):
     tex += format_titles(data['number'], data['title'], data['music_author'], data['text_author'])
     tex += format_edition(buildType)
     tex += format_status(data)
+    # Address of the tono in the web edition (see web-app/src/tonoPath.js)
+    tex += f"\\def\\mytonolink{{\\url{{{WEB_URL}/tono/{data['number']}/{data['slug']}/}}}}\n"
     if CONFIG.pre_release:
         tex += "\\def\\prerelease{true}\n"
     return tex
@@ -943,9 +946,9 @@ def build_tono_body(data, buildType, out_dir, with_criterios=True):
 
 
 def acerca_tex():
-    """The closing 'about' page. The print one (KDP) promises no attached MEI:
-    KDP rejects attachments, and paper couldn't carry them anyway."""
-    return "acerca-kdp.tex" if CONFIG.kdp else "acerca.tex"
+    """The closing 'about' page. That of the books speaks of the volume, not of one
+    tono, and promises no attached MEI: only the PDFs of single tonos carry it."""
+    return "acerca-libro.tex" if CONFIG.book else "acerca.tex"
 
 
 def build_tono_document(data, buildType, tmp_dir):
@@ -960,7 +963,7 @@ def build_tono_document(data, buildType, tmp_dir):
 
 
 def book_edition_label(buildType):
-    return "Edición para intérpretes" if buildType is EditionType.PERFORMER else "Edición crítica"
+    return "Edición para intérpretes" if buildType is EditionType.PERFORMER else "Edición musicológica"
 
 
 def book_values_tex(edition):
@@ -986,7 +989,7 @@ def format_copyright_page(edition):
             "\\null\\vfill\n\\begin{flushleft}\\footnotesize\n"
             "\\textit{Cancionero de Miranda}. "
             f"{edition}.\\\\[1ex]\n"
-            "Edición de Fernando Herrera.\\\\[1ex]\n"
+            "Edición de Fernando Herrera de las Heras.\\\\[1ex]\n"
             f"{isbn}"
             "Publicado bajo licencia Creative Commons Atribución 4.0 (CC BY 4.0).\\\\[1ex]\n"
             "Fuentes, partituras y audio: \\url{https://cdm.humanoydivino.com}\\\\[1ex]\n"
@@ -1008,6 +1011,8 @@ def format_book_init(edition):
             "{\\Huge\\scshape \\textcolor{iberianRed}{Cancionero de Miranda}\\par}\n"
             "\\vspace{1cm}\n"
             f"{{\\Huge \\textcolor{{iberianGold}}{{{edition}}}\\par}}\n"
+            "\\vspace{1.5cm}\n"
+            "{\\fontsize{15}{18}\\selectfont Edición de Fernando Herrera de las Heras\\par}\n"
             "\\vspace{2cm}\n\n"
             "\\parbox[b]{0.6\\textwidth}{\\centering\\itshape\\large "
             "Misçelanea de Tonos de varios autores a 4º do Pe. Dos. de Mirda "

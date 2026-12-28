@@ -32,18 +32,18 @@ SPINE_TEXT_MIN_PAGES = 79
 BARCODE_W, BARCODE_H = 2.0, 1.2
 
 EDITIONS = {
-    "scholar": ("Edición crítica",
-                "Edición crítica de los 77 tonos humanos del \\textit{Cancionero de "
-                "Miranda}, con introducción, texto poético, aparato crítico y "
-                "transcripción musical de cada tono."),
+    "scholar": ("Edición musicológica",
+                "Los 77 tonos humanos del \\textit{Cancionero de Miranda} en "
+                "transcripción moderna, con la introducción, el texto poético y el "
+                "aparato crítico de cada tono, preparados para el estudio."),
     "performer": ("Edición para intérpretes",
                   "Los 77 tonos humanos del \\textit{Cancionero de Miranda} en "
                   "transcripción moderna, con la introducción y el texto poético de "
                   "cada tono, preparados para el atril."),
     "facsimile": ("Facsímiles",
                   "Reproducción de los libretes manuscritos de los 77 tonos humanos "
-                  "del \\textit{Cancionero de Miranda}, anexo a la edición crítica y a "
-                  "la edición para intérpretes."),
+                  "del \\textit{Cancionero de Miranda}, anexo a la edición musicológica y "
+                  "a la edición para intérpretes."),
 }
 
 SUBTITLE = ("Misçelanea de Tonos de varios autores a 4º do Pe. Dos. de Mirda "
@@ -95,6 +95,8 @@ def cover_tex(pages, edition_label, blurb, isbn):
       {{\fontsize{{40}}{{46}}\selectfont\scshape\textcolor{{iberianRed}}{{Cancionero de Miranda}}\par}}
       \vspace{{0.6in}}
       {{\fontsize{{26}}{{30}}\selectfont\textcolor{{iberianGold}}{{{edition_label}}}\par}}
+      \vspace{{0.6in}}
+      {{\fontsize{{16}}{{20}}\selectfont Edición de Fernando Herrera de las Heras\par}}
     }};
   \node[anchor=south, text width=4.8in, align=center]
     at ({front_l + TRIM_W / 2},{BLEED + SAFE + 1.0}) {{%
@@ -110,8 +112,6 @@ def cover_tex(pages, edition_label, blurb, isbn):
       {{\large\textcolor{{iberianGold}}{{{edition_label}}}\par}}
       \vspace{{0.5in}}
       {{\large {blurb}\par}}
-      \vspace{{0.4in}}
-      {{\large Edición de Fernando Herrera.\par}}
     }};
   \node[anchor=south west, text width={TRIM_W - 2 * SAFE - 0.5:.3f}in, align=left]
     at ({back_l + SAFE + 0.25},{BLEED + SAFE + BARCODE_H + 0.3}) {{%
