@@ -32,6 +32,82 @@ son *cobardes para mirar*, la libertad se ha trocado *en deseos tan cobarde* y u
 mirar*. En el estribillo la oposición se reparte entre los ojos y el deseo: *no se atreve la vista / a do se atrevió el
 deseo*, y por eso *es razón que desista*. La repetición final devuelve los ojos a su única ocupación, la de llorar.
 
+## Fuentes poéticas
+
+La cabeza del poema es también la de un villancico copiado sin atribución en el manuscrito E-Mn MSS/3700 (ff.
+184v-185r),[^cejador] el mismo códice en el que figuran los textos de los tonos 36, 67 y 77:
+
+[^cejador]: Editado por CEJADOR Y FRAUCA, Julio: *La verdadera poesía castellana. Floresta de la antigua lírica
+    popular*, t. VIII, Madrid, Arco/Libros, 1987, n.º 3112, pp. 134-135.
+
+> ¿Quién ha hecho a los mis ojos\
+> cobardes para mirar\
+> y quién no los tiene tristes,\
+> hechos fuentes de llorar?
+>
+> ¿Quién trocó presentes gustos\
+> por tan amargas memorias,\
+> y quién tan alegres glorias\
+> por tan continuos disgustos?
+>
+> Si desengaños injustos\
+> mis ojos suelen mirar,\
+> esto me los tiene tristes,\
+> hechos fuentes de llorar.
+>
+> Ya la pasada alegría\
+> solo como sombra veo,\
+> porque, si vive el deseo,\
+> la furia del mal porfía.
+>
+> Mis ojos la pena mía\
+> llorando suelen mostrar,\
+> y ansí se me han vuelto tristes,\
+> hechos fuentes de llorar.
+>
+> Tristes ojos, bien podéis\
+> descansar, pues no hay remedio,\
+> que, si el mal no tiene medio,\
+> jamás el fin le veréis.
+>
+> El daño que padecéis\
+> queréis llorando acabar,\
+> y es en vano si estáis tristes,\
+> hechos fuentes de llorar.[^lecturas]
+
+[^lecturas]: Transcripción con ortografía y puntuación modernizadas. El manuscrito trae *agmargas memoria* en el sexto
+    verso y *profia* en el decimosexto; en el vigésimo cuarto, la primera letra de *el fin* está corregida sobre otra.
+
+![E-Mn MSS/3700, f. 184v (izquierda) y f. 185r (derecha), con el villancico *Quién ha hecho a los mis ojos*.](assets/68_EMn_3700_184v-185r.jpg)
+
+Los dos textos comparten los cuatro versos de la cabeza, con una sola divergencia, *quién no los tiene tristes* en el
+MSS/3700 y *quién me los tiene tristes* en el tono, y difieren en todo lo demás: son dos glosas distintas de un mismo
+villancico. Aun así, sus primeras estrofas se parecen. Las dos empiezan por *¿Quién trocó…?* y las dos llevan *mirar* al
+segundo verso de la vuelta.
+
+La forma es la misma. Cada estrofa del MSS/3700 consta de una redondilla y de una vuelta de cuatro versos: el primero
+enlaza con la redondilla, el segundo recupera la rima de la cabeza y los dos últimos vuelven a *tristes* y a *hechos
+fuentes de llorar*. Es el esquema de las coplas segunda y tercera del tono, y también el de su estribillo una vez
+sumados los dos versos que la fuente manda repetir. El paralelo apoya la lectura de ese estribillo como segunda estrofa
+del villancico.
+
+Los dos últimos versos de la cabeza circulaban ya en el siglo XVI. El *Cartapacio de Francisco Morán de la Estrella*
+recoge una letra a lo divino del licenciado Alegría, fechada en 1582, que los dirige al Niño del pesebre:[^cartapacio]
+
+[^cartapacio]: DIFRANCO, Ralph A.; LABRADOR HERRAIZ, José J.; ZORITA, C. Ángel (eds.): *Cartapacio de Francisco Morán de
+    la Estrella*, Madrid, Patrimonio Nacional, 1989, n.º 896 (f. 259v), p. 440. La cita moderniza la ortografía.
+
+> ¡Vuestros divinales ojos,\
+> Niño Dios, que han de alegrar!\
+> ¡Ay! ¿Quién os los tiene tristes,\
+> hechos fuentes de llorar?
+
+La letra tiene la misma forma que las otras dos y repite enteros, al final de la vuelta, los dos últimos versos de la
+cabeza, como hace el tono al terminar el estribillo. Una versión a lo divino suele partir de un texto profano ya
+conocido, de modo que el villancico sería anterior a 1582. La fecha concuerda con la antigüedad que sugieren la forma y
+la lengua del poema, aunque solo alcanza a la cabeza: las estrofas que canta el tono no se conocen por otra fuente y
+pueden ser posteriores.
+
 ## La música
 
 La primera mitad de la copla va en bloque. El primer verso se recita casi sobre una misma nota en el tiple, el segundo
