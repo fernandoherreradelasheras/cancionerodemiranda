@@ -19,6 +19,39 @@ cada estrofa se añaden siempre los dos mismos versos finales: «Norabuena venga
 recurrencia les otorga una función semejante a la de un estribillo, pero no forman una sección métrica independiente:
 son versos octosilábicos que se integran plenamente en el romance y mantienen su organización métrica y su asonancia.
 
+## Fuentes poéticas
+
+Los versos tercero y cuarto de la segunda copla, «que adquiere solo en el alma / eterna la adoración», se leen también
+en un poema amoroso de **Agustín de Salazar y Torres** (1642-1675), publicado póstumo en la *Cythara de Apolo* con el
+epígrafe «Explica un amante lo ardiente de su amorosa pasión».[^1] Es la primera de sus coplas, romance con la misma
+asonancia en *ó*:
+
+[^1]: Agustín de Salazar y Torres, *Cythara de Apolo, varias poesías divinas y humanas. Primera parte*, Madrid,
+    Francisco Sanz, 1681, p. 226 (numerada por errata 426). El estribillo empieza *Oíd, oíd mis suspiros*.
+
+> Moradores destas selvas,\
+> si no conocéis al dios\
+> que adquiere solo en el alma\
+> eterna la adoración.
+
+![Primera copla del poema de Salazar y Torres en la *Cythara de Apolo* (Madrid, 1681), p.
+226](assets/16_citara_de_apolo_p226.jpg)
+
+Lo que en Salazar se dice del dios Amor, al que nombra la copla siguiente («si ignoráis quién es Amor»), se aplica en el
+tono a «la deidad más superior». Nada más comparten los dos poemas, y no hay indicio de cuál de ellos toma los versos
+del otro ni de si ambos los reciben de un tercero.
+
+El primer verso, en cambio, es una fórmula de los villancicos de Navidad. Lope de Vega abre con «Norabuena vengáis al
+mundo, / Niño de perlas» una de las canciones de los *Pastores de Belén* (1612), y sor Violante do Céu emplea «Norabuena
+venga al mundo» en dos villancicos al Nacimiento, distintos entre sí y del tono.[^2] La fórmula favorece la lectura
+devocional del poema, aunque no basta para decidirla.
+
+[^2]: Sor Violante do Céu, *Parnaso lusitano de divinos e humanos versos*, Lisboa, Miguel Rodrigues, 1733, t. I, pp.
+    375-376 (villancico XXIV), y t. II, pp. 482-484 (villancico LXVI). La relación con los versos de Lope la señala
+    Isabel Morujão, «*Parnaso Lusitano*. De humanos a divin(izad)os versos», *Via Spiritus* 32 (2025), pp. 85-115.
+
+![Comienzo de los dos villancicos al Nacimiento de sor Violante do Céu en el *Parnaso lusitano* (Lisboa, 1733): a)
+villancico XXIV, t. I, p. 375; b) villancico LXVI, t. II, p. 482](assets/16_parnaso_lusitano.jpg)
 
 ## La música
 
