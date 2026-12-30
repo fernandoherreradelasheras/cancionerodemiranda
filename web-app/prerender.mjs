@@ -21,6 +21,7 @@ import { DOMParser } from "@xmldom/xmldom"
 import { gfm, gfmHtml } from "micromark-extension-gfm"
 import { reconstructedVoices, stripPlaceholders, withAltoNotice } from "./scripts/strip-placeholders.mjs"
 import { legacyTonoPath, tonoPath } from "./src/tonoPath.js"
+import { TONOS_HEADING, TONOS_INTRO } from "./src/tonosIntro.js"
 
 const SITE = "https://cdm.humanoydivino.com"
 const SITE_NAME = "Cancionero de Miranda"
@@ -164,9 +165,9 @@ const renderHead = ({ title, description, path, jsonLd, canonical = path, image 
     return [HEAD_START, ...tags, HEAD_END].join("\n  ")
 }
 
-// Pages whose React view has its own <h1> (the home page and the progress report) mark their
-// static block as transient: main.tsx removes it once the app is up, so that the rendered
-// page has exactly one <h1>, as does the HTML as served. The tono pages and the list keep
+// Pages whose React view has its own <h1> (the home page, the progress report and the tono
+// list) mark their static block as transient: main.tsx removes it once the app is up, so that
+// the rendered page has exactly one <h1>, as does the HTML as served. The tono pages keep
 // theirs: the app shows the same title and text in its own view
 const writePage = (path, { head, body, transient }) => {
     let html = template
@@ -275,14 +276,24 @@ for (const [path, title, canonical, description, body, jsonLd, lastmodFiles] of 
 }
 
 // Tono list: linking every tono gives crawlers a path to them besides the sitemap
-const listItems = config.scores.map((score, i) => `    <li>${tonoLink(i + 1)}</li>`).join("\n")
+const listAuthors = (number) => {
+    const data = index.find((t) => t.number === number) ?? {}
+    const authors = [
+        isKnownAuthor(data.music_author) ? `Música: ${data.music_author}` : null,
+        isKnownAuthor(data.text_author) ? `Texto: ${data.text_author}` : null,
+    ].filter(Boolean)
+    return authors.length ? `. ${escapeHtml(authors.join(" · "))}` : ""
+}
+const listItems = config.scores.map((_, i) => `    <li>${tonoLink(i + 1)}${listAuthors(i + 1)}</li>`).join("\n")
+const listIntro = TONOS_INTRO.map((paragraph) => `    <p>${escapeHtml(paragraph)}</p>`).join("\n")
 writePage("/tonos/", {
     head: renderHead({ title: `Tonos · ${SITE_NAME}`, description: LIST_DESCRIPTION, path: "/tonos/" }),
-    body: `    <h1>Tonos del ${SITE_NAME}</h1>\n    <ol>\n${listItems}\n    </ol>`
+    body: `    <h1>${TONOS_HEADING}</h1>\n${listIntro}\n    <ol>\n${listItems}\n    </ol>`,
+    transient: true,
 })
 // The configuration is read through a symlink (src/assets/tonos-config.json), which git
 // dates by the link itself: the real file is the one that changes
-sitemap.push({ path: "/tonos/", lastmod: lastModified([`${TONOS_DIR}/tonos.json`]) })
+sitemap.push({ path: "/tonos/", lastmod: lastModified([`${TONOS_DIR}/tonos.json`, "src/tonosIntro.js"]) })
 
 // The files the score viewer reads from its basePath (see src/utils.tsx). dist/tonos is a
 // copy only when building locally with the public/tonos symlink; never write through a link
