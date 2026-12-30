@@ -7,10 +7,11 @@ cantan con la misma música, de dieciocho compases en ternario.
 El Cancionero de Miranda se abre con un bloque de 22 tonos breves sin estribillo. En ninguno de estos tonos aparece
 indicación acerca del compositor y tampoco se ha podido localizar ninguno por concordancias. Del mismo modo que los
 tonos de este bloque son homogéneos en cuanto a la forma, también parecen compartir un rasgo sobre su origen poético. De
-los siete tonos cuyo poeta se ha identificado, cinco son de autores portugueses: Frei António das Chagas (tonos 6, 10 y
-11), António Barbosa Bacelar (7) y Miguel de Barrios (9), cordobés de familia portuguesa. Los otros dos son de
-castellanos, Agustín de Salazar y Torres (18) y Antonio Hurtado de Mendoza (13), y de este último sólo es la primera
-copla.
+los siete tonos cuyo poeta se ha identificado, cinco son de autores portugueses o de familia portuguesa: tres de Frei
+António das Chagas (6, 10 y 11), uno del cordobés Miguel de Barrios (9) y el tono 7, que varios manuscritos copian como
+obra de Chagas y *A Fénix Renascida* imprime como de António Barbosa Bacelar, ambos portugueses. Los dos tonos restantes
+son de poetas castellanos, Agustín de Salazar y Torres (18) y Antonio Hurtado de Mendoza (13), y de este último sólo es
+la primera copla.
 
 ## El texto
 
