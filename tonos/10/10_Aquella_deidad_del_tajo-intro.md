@@ -27,7 +27,7 @@ El texto, que permanece inédito, se conserva en al menos cuatro fuentes manuscr
 
 * *Romances portugueses e castelhanos que compôs Frei António das Chagas
 antes de ser religioso*, P-Lant PT/TT/MSLIV/1726[^1] (p. 493-6)
-* Compilación poética P-Lant PT/TT/MSLIV/2844[^2]
+* Compilación poética P-Lant PT/TT/MSLIV/2844[^2] (pp. 247-251)
 * Compilación poética del autor titulada *Obras en que se incluyen
 romances líricos castellanos de Antonio da Fonseca Soares*, conservada
 en la Biblioteca de Ajuda, P-La 49-III-79 (p. 47-51).
@@ -36,6 +36,13 @@ insigne Fr. Antonio das Chagas*, GB-Lbl Egerton 660 (f.192)
 
 [^1]: Disponible en [https://digitarq.arquivos.pt/documentDetails/39bd8d5c5fa246bcabc087ac7edceb03](https://digitarq.arquivos.pt/documentDetails/39bd8d5c5fa246bcabc087ac7edceb03)
 [^2]: Disponible en [https://digitarq.arquivos.pt/documentDetails/9f1e66fea8fb48cc8edc270cdcd82889](https://digitarq.arquivos.pt/documentDetails/9f1e66fea8fb48cc8edc270cdcd82889)
+
+Maria de Lourdes Belchior Pontes señala además copias en Lisboa (P-Ln COD. 3549, p. 172; COD. 3566, f. 49; COD. 6430,
+p. 722), Coimbra (P-Cug ms. 351, f. 225v; ms. 357, f. 129v; ms. 384, f. 211v; ms. 2829, f. 463), Braga (P-BRp ms. 5, p.
+427) y Oporto (P-Pm ms. 1185).[^3] No se han podido cotejar para esta edición.
+
+[^3]: Maria de Lourdes Belchior Pontes, *Bibliografia de António da Fonseca Soares (Frei António das Chagas)*, Lisboa,
+    Centro de Estudos Filológicos, 1950, romances castellanos, n.º 12.
 
 ![Fragmento de la página 47 del manuscrito P-La 49-III-79](assets/10_P-La_49-III-79.jpg)
 
