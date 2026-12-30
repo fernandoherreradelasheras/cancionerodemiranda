@@ -1,7 +1,7 @@
-El tono *A dónde corres, arroyo* pone en música un romance en castellano de Antonio Barbosa Bacelar (1610 - 1663) que
-encontramos en la compilación manuscrita P-Lant PT/TT/MSLIV/2844. Toma de él cinco cuartetas octosílabas con rima aguda
-en á en los versos pares (*afán*, *mar*, *caudal*, *despeñar*…), con una misma música de veintitrés compases en compás
-ternario.
+El tono *A dónde corres, arroyo* pone en música un romance en castellano de **António da Fonseca Soares** (1631-1682),
+conocido como Frei António das Chagas tras tomar en 1662 el hábito de la orden franciscana, que *A Fénix Renascida*
+imprimió como obra de António Barbosa Bacelar (1610-1663). Toma de él cinco cuartetas octosílabas con rima aguda en á en
+los versos pares (*afán*, *mar*, *caudal*, *despeñar*…), con una misma música de veintitrés compases en compás ternario.
 
 ## El texto
 
@@ -18,24 +18,69 @@ y *por te mirar*, construcción más propia del portugués que del castellano.
 
 ## Fuentes poéticas
 
-En el siglo XVIII el romance de Barbosa sería incluido en el tomo segundo de *A Fénix Renascida*[^1] (p. 167), con el
-epígrafe portugués *A hum rio*. El poema tiene allí veintiuna cuartetas y un estribillo de cinco versos de arte menor
-(*Para, arroyo, no más, // para, no te despeñes…*), de las que el tono se queda con la 1ª, 2ª, 13ª, 17ª y 18ª. Deja
-fuera la larga digresión central sobre el pasado del arroyo, cuando era fuente y *ruiseñor de nieve*, y sobre su
-pretensión de hacerse temer del mismo Neptuno. Deja fuera también las tres cuartetas finales, en las que el poeta
-renuncia a aconsejarlo y lo abandona a su suerte (*Corre pues, loco arroyuelo*). La versión del cancionero termina así
-en el consejo, *te debes de reparar*, y no en el desengaño con que acaba el impreso. Que no tome el estribillo se
-explica por su lugar en el cancionero: ninguno de los tonos del bloque inicial lo lleva.
+### Testimonios
 
-El texto del tono coincide con el impreso salvo en algunas lecturas de las dos últimas cuartetas y, sobre todo,
-en el verso que sostiene todo el poema. Donde el impreso lee *esa ambición de ser más*, las tres voces del cancionero
-cantan *de ser mar*: la ambición genérica se convierte en la imagen concreta del arroyo que quiere ser mar, la misma a
-la que la música da el tratamiento más elaborado del tono.
+El romance se conserva impreso y manuscrito:
 
-![Página 167 del segundo volumen de A Fénix Renascida en su edición, edición de 1746](assets/07_fenis_renascida.jpg)
+* *A Fénix Renascida*, tomo segundo[^1], con el epígrafe portugués *A hum rio* (p. 168 en la edición de 1717, p. 167 en
+  la de 1746), entre los *Romances varios do Doutor Antonio Barbosa Bacellar*.
+* *Romances portugueses e castelhanos que compôs Frei António das Chagas antes de ser religioso*, P-Lant
+  PT/TT/MSLIV/1726[^2] (pp. 454-459), con el epígrafe *A un sugeto grande por su furtuna, y anbisiozo de tenerla mayor*.
+* Compilación poética P-Lant PT/TT/MSLIV/2844[^3].
 
 [^1]: Cancionero seicentista compilado en cinco partes por Matias Pereira da Silva entre 1716 y 1728. Copias digitales
     disponibles en [https://purl.pt/261/](https://purl.pt/261/)
+
+[^2]: Disponible en [https://digitarq.arquivos.pt/documentDetails/39bd8d5c5fa246bcabc087ac7edceb03](https://digitarq.arquivos.pt/documentDetails/39bd8d5c5fa246bcabc087ac7edceb03)
+
+[^3]: Disponible en [https://digitarq.arquivos.pt/documentDetails/9f1e66fea8fb48cc8edc270cdcd82889](https://digitarq.arquivos.pt/documentDetails/9f1e66fea8fb48cc8edc270cdcd82889)
+
+![Página 167 del segundo volumen de A Fénix Renascida en su edición de 1746](assets/07_fenis_renascida.jpg)
+
+![Página 455 del manuscrito P-Lant PT/TT/MSLIV/1726](assets/07_PT-TT-MSLIV-1726_p455.jpg)
+
+### Autoría
+
+Aunque *A Fénix Renascida* imprime el romance como obra de Barbosa Bacelar, la propia edición deja ver que la atribución
+era discutida: el compilador, que la defiende, abre la serie con la advertencia de que el lector hallará muchos de estos
+romances *em nome de outros Autores*, bien porque se los atribuyeran falsamente, bien porque ellos mismos se hicieran
+dueños de lo ajeno, según dice haber comprobado al cotejar *muytos manuscritos*.[^4] Este es uno de esos casos, y parece
+más fiable la atribución a Fonseca Soares, a cuyo nombre está el romance en el códice de la Torre do Tombo. Maria de
+Lourdes Belchior Pontes lo recoge entre sus romances castellanos y remite además a varios manuscritos de Coimbra y de la
+Biblioteca Nacional de Portugal.[^5] Dos de los de Coimbra, el 351 y el 384, llevan en el título el nombre de
+Fonseca,[^6] aunque eso no garantiza que todo lo que contienen sea suyo: el 384 trae también el romance del tono 65, que
+es de Esquilache.
+
+[^4]: *A Fenis renascida, ou obras poeticas dos melhores engenhos portuguezes*, II, Lisboa Occidental, Joseph Lopes
+    Ferreyra, 1717, p. 136.
+
+[^5]: Maria de Lourdes Belchior Pontes, *Bibliografia de António da Fonseca Soares (Frei António das Chagas)*, Lisboa,
+    Centro de Estudos Filológicos, 1950, romances castellanos, n.º 1: P-Cug ms. 351 (f. 238), 357 (f. 121) y 384 (f.
+    218v); P-Ln COD. 8576 (f. 63v) y COD. 3549 (p. 205), entre otros.
+
+[^6]: *Obras de Fonseca* y *Divinos e Humanos versos do Fonseca*. Carlos Eduardo Mendes de Moraes, «Os mss. 350 e 351
+    dos Reservados da BGUC», *Boletim da Biblioteca Geral da Universidade de Coimbra* 55 (2025), p. 332, y Pontes,
+    *Bibliografia*, p. X.
+
+La cuestión no puede darse por cerrada, pero otros dos indicios favorecen a Fonseca Soares. El impreso es posterior a la
+muerte de los dos poetas, y de Fonseca Soares son también otros tres romances del bloque inicial del cancionero (tonos
+6, 10 y 11), que no trae ninguno más atribuido a Barbosa Bacelar.
+
+### El romance y el tono
+
+Impreso y manuscrito de la Torre do Tombo traen las mismas veintiuna cuartetas, en el mismo orden, y un estribillo de
+arte menor (*Para, arroyo, no más, // para, no te despeñes…* en el impreso). El tono se queda con la 1ª, 2ª, 13ª, 17ª y
+18ª. Deja fuera la larga digresión central sobre el pasado del arroyo, cuando era fuente y *ruiseñor de nieve*, y sobre
+su pretensión de hacerse temer del mismo Neptuno. Deja fuera también las tres cuartetas finales, en las que el poeta
+renuncia a aconsejarlo y lo abandona a su suerte (*Corre pues, loco arroyuelo*). La versión del cancionero termina así
+en el consejo, *te debes de reparar*, y no en el desengaño con que acaba el romance. Que no tome el estribillo se
+explica por su lugar en el cancionero: ninguno de los tonos del bloque inicial lo lleva.
+
+El epígrafe del manuscrito descubre a quién se dirige la alegoría: el arroyo es un poderoso al que la fortuna ha
+engrandecido y que ambiciona más. El verso que sostiene el poema dice por eso, en los dos testimonios, *esa ambición de
+ser más*. Las tres voces del cancionero cantan *de ser mar*: la ambición genérica se convierte en la imagen concreta del
+arroyo que quiere ser mar, la misma a la que la música da el tratamiento más elaborado del tono. En lo demás el texto
+apenas se aparta de ellos, y solo en las dos últimas cuartetas.
 
 ## La música
 
@@ -51,7 +96,7 @@ A diferencia del tono 21 y de las coplas del 24, que tratan también corrientes 
 mantiene de principio a fin en ternario, como el 38, *Al compás de un arroyuelo*.
 
 Como en el tono anterior, al final de la copla el guion incluye un rojão, de apenas cuatro compases (cc. 24-27), que
-sirce de enlace instrumental de una copla con la siguiente.
+sirve de enlace instrumental de una copla con la siguiente.
 
 ## La edición
 
