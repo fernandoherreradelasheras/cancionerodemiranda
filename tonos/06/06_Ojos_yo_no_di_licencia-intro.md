@@ -30,6 +30,13 @@ Allí el romance consta sólo de cuatro cuartetas, cerradas con un rasgo caligr�
 diferencias mínimas, todas en la primera copla. De manera poco habitual, el tono añade dos cuartetas más, las dos
 últimas, que no aparecen en la compilación poética.
 
+La bibliografía de Maria de Lourdes Belchior Pontes señala otras cuatro copias del romance, que no se han podido cotejar
+para esta edición: P-Ln COD. 3549 (p. 185) y COD. 3566 (f. 64), P-Cug ms. 2829 (f. 470v) y P-EVp CXXX/1-17 (f.
+168).[^1] De ellas depende saber si las dos cuartetas finales pertenecen al romance o se añadieron para el tono.
+
+[^1]: Maria de Lourdes Belchior Pontes, *Bibliografia de António da Fonseca Soares (Frei António das Chagas)*, Lisboa,
+    Centro de Estudos Filológicos, 1950, romances castellanos, n.º 72.
+
 ## La música
 
 La copla es homofónica de principio a fin, con las voces silabeando juntas. El primer verso se repite (cc. 1-9), y en
