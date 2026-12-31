@@ -80,6 +80,39 @@ que no pueden remediar. La queja busca compañía en el llanto. En el Cancionero
 en la apelación del estribillo, y el contraste entre la belleza del entorno y el desconsuelo conserva toda su fuerza:
 quien ha puesto su dicha en la amada puede quedar a oscuras incluso cuando amanece.
 
+## Fuentes poéticas
+
+El poema es anónimo y solo se conoce por sus versiones cantadas. Sus dos primeros versos son, en orden inverso, los de
+un romance de **Francisco de Borja, príncipe de Esquilache**, como señaló Alejandro Vera a propósito del tono de
+Correa:[^vera]
+
+[^vera]: VERA, Alejandro: *Música vocal profana en el Madrid de Felipe IV: el Libro de Tonos Humanos (1656)*, Lleida,
+    Institut d'Estudis Ilerdencs, 2002, p. 224. El romance está en *Las obras en verso de don Francisco de Borja,
+    príncipe de Esquilache*, Amberes, Baltasar Moreto, 1654, «Romance XIX», pp. 408-409.
+
+> De la aspereza de un monte\
+> huyendo baja un arroyo,\
+> que más quiere despeñarse\
+> que sufrirle sus enojos.
+
+Los dos romances comparten también la disposición. En ambos el arroyo baja al valle y llega a las flores, aparece
+después un pastor (Lisardo en Esquilache, Lucindo en el tono) y el estribillo es su queja en primera persona. El de
+Esquilache dice así:
+
+> Arroyo de cristal,\
+> que corres tan veloz,\
+> ¡si así como tú huyes\
+> huir pudiera yo!
+
+Fuera del arranque no coincide, sin embargo, ningún verso, la asonancia es distinta (*o-o* en Esquilache, *o-e* en el
+tono) y el arroyo significa casi lo contrario. En Esquilache es el débil que *huye de un poderoso*, del monte soberbio,
+y el pastor envidia su libertad. En el tono el arroyo, una vez a salvo, se deja prender por los halagos del valle, y es
+esa cautividad gustosa la que prefigura la del amante.
+
+No hay forma segura de decidir cuál de los dos poemas tiene presente al otro. El de Esquilache no figuraba en la primera
+edición de sus obras (Madrid, 1648): en la de 1654 lleva la estrella con que el impresor señaló los versos añadidos. El
+tono de Romero, muerto en 1647, es anterior a las dos. El romance pudo conocerse antes manuscrito, pero también cabe que
+Esquilache partiera de una letra que ya se cantaba.
 
 ## Otras versiones musicales
 
