@@ -9,16 +9,16 @@ El poema articula dos planos de voz, y solo la última copla atribuye expresamen
 cinco anteriores. Estas se dirigen a la dama, a la que llaman *deidad* y presentan como capaz de enseñar *«cuándo es
 bien que llore el sol, / cuándo es bien que ría el cielo»*. La sexta revela que ese elogio se pone en boca de las aves:
 
-> Esto las voces decían  
-> de unos ruiseñores tiernos  
-> a la divina lisonja  
+> Esto las voces decían\
+> de unos ruiseñores tiernos\
+> a la divina lisonja\
 > de los males sin remedio.
 
 La voz que presenta esas palabras puede entenderse como la misma que, en el estribillo, se dirige a los ruiseñores y
 expresa la queja del amante. Ellos cantan *libres* y gozan de la dicha de que salga a escucharlos la aurora, que puede
 identificarse con la dama sin perder su sentido literal de amanecer. A ese canto se opone otro, hecho de sufrimiento:
 
-> ¡Ay!, ¡ay de quien es solo su canto  
+> ¡Ay!, ¡ay de quien es solo su canto\
 > prisiones, suspiros, memorias y llanto!
 
 La queja no aparece en primera persona, sino mediante la expresión general *«¡ay de quien…!»*, en la que puede
@@ -40,6 +40,28 @@ escucharos la aurora que veis*, con sinalefa triple en *sale a es-*, anticipa el
 y llanto*. Este último enumera los cuatro términos de la queja. Los tres primeros, *prisiones*, *suspiros* y
 *memorias*, son sustantivos trisílabos y llanos: esa coincidencia refuerza la regularidad rítmica de la enumeración,
 que culmina en el bisílabo *llanto*.
+
+## Fuentes poéticas
+
+Los dos primeros versos, *Deidad que divina enseñas / por lo apacible y sereno*, figuran entre los romances castellanos
+de **António da Fonseca Soares** (1631-1682), conocido como Frei António das Chagas, en la bibliografía de Maria de
+Lourdes Belchior Pontes, que remite a dos códices de la Biblioteca Geral de la Universidade de Coimbra: P-Cug ms. 350
+(f. 132v) y ms. 351 (f. 219).[^1] El segundo lleva por título *Obras de Fonseca* y dedica al poeta los ff. 122-283.[^2]
+
+[^1]: Maria de Lourdes Belchior Pontes, *Bibliografia de António da Fonseca Soares (Frei António das Chagas)*, Lisboa,
+    Centro de Estudos Filológicos, 1950, romances castellanos, n.º 21.
+
+[^2]: Según la descripción de Carlos Eduardo Mendes de Moraes y Carla Caroline de Oliveira Santos Beloto (orgs.), *Obra
+    poética de António da Fonseca Soares. Romances do Manuscrito 49-III-81 da Biblioteca da Ajuda de Portugal*, Aracaju,
+    Criação Editora, 2023, p. 466.
+
+La atribución es verosímil. Fonseca Soares es también el poeta de los tonos 6, 10, 11 y 40, el último con música del
+propio Fray Felipe, y el romance del tono 40 está en el mismo folio 219 del ms. 351. Queda por consultar el texto de los
+dos códices, y con él saber cuántas de las seis coplas traen y si conocen el estribillo. Se trata además de una
+atribución que pide cautela, porque el ms. 350 copia los poemas sin nombre de autor[^3] y porque a nombre de Fonseca
+Soares circularon romances que otras fuentes dan a otros poetas, como los de los tonos 7 y 65.
+
+[^3]: Pontes, *Bibliografia*, p. XI.
 
 ## La música
 
