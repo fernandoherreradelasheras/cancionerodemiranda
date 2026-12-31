@@ -28,6 +28,63 @@ cadencian en los mismos grados.
 [^1]: Quién dirá que tus dos niñas [Texto, partitura y facsímil]. CPMHL, II, 54 [LAMBEA
 & JOSA]. Disponible en http://hdl.handle.net/10261/25892
 
+## Difusión y pervivencia
+
+El romance tiene una versión a lo divino. En los villancicos que se cantaron en la capilla real de Lisboa en los
+maitines de la Navidad de 1678, los ojos son los del Niño:[^2]
+
+[^2]: *Villancicos, que se cantaram na Capella Real do muito alto, & muito poderoso Princepe D. Pedro nosso senhor. Nas
+    matinas, & festa do Natal*, [Lisboa], Antonio Craesbeeck de Mello, 1678, segundo nocturno, villancico IV. El
+    ejemplar consultado es el de la Biblioteca Nacional de Brasil (Río de Janeiro), colección Barbosa Machado,
+    reproducción digital or1543307.
+
+> Quién dirá que tus dos ojos,\
+> Niño, se tienen tal traza,\
+> que ellos de día y de noche\
+> se andan robando las almas.
+
+![Comienzo del villancico IV en el pliego de la capilla real de Lisboa, 1678. Biblioteca Nacional de Brasil, colección
+Barbosa Machado](assets/22_villancicos_capella_real_1678.jpg)
+
+De las cinco coplas con que se abre, la primera y la segunda corresponden a la 1ª y la 4ª del tono, esta con el mismo
+remate (*que no hay noche con dos albas*), y en la cuarta aparecen las *doradas pestañas*. Las otras dos no tienen
+equivalente en el tono. Sigue el estribillo *¡Ay, que me roban!, / ¡ay, que me matan!*, el mismo que llevan las coplas
+en el Cancionero Poético-Musical Hispánico de Lisboa, con un verso más (*No hay justicia en el mundo*).
+
+Una segunda tanda de coplas, sin correspondencia en el romance, lleva la metáfora criminal hasta el misterio de la
+Encarnación. El Niño es un *valentón* que anda salteando, y se sabe que es ladrón porque entró en una casa de la que
+*salió a media noche / sin que lo sintiese el alba* y, al irse con su tesoro, *dejó la puerta cerrada*.
+
+Lo más probable es que el villancico rehaga el romance, y no al contrario. Sus ojos roban *de día y de noche*, lo que
+desbarata la agudeza de la copla siguiente: *quien roba busca la noche*, y ellos, en cambio, *lo hacen por el medio
+día*. En el tono roban *a vista de todos*, y la idea se sostiene de principio a fin. El modelo sería una versión con
+estribillo, como la del Cancionero Poético-Musical Hispánico de Lisboa, y no las coplas solas que transmite el
+Cancionero de Miranda.
+
+El pliego lleva en la portada el año de 1678, y no es el único. La Biblioteca Nacional de Portugal conserva otro de la
+misma capilla, la misma fiesta, el mismo impresor y el mismo año, pero con villancicos distintos.[^3] La explicación más
+probable es que uno se imprimiera para la Navidad de 1677, fechado ya con el año entrante, y el otro para la de 1678. La
+tipografía permite distinguirlos, porque el impresor reutilizaba la composición de la portada de una fiesta a otra: la
+del pliego de Lisboa coincide con la de los villancicos de la Concepción de 1677, y la del pliego de Río de Janeiro, con
+la de los Reyes y la Concepción de 1678. En la Concepción de 1679 la portada ya es otra. *Quién dirá que tus dos ojos*
+se cantaría, por tanto, en la Navidad de 1678.
+
+[^3]: Ejemplar digitalizado en https://purl.pt/16798. Su primer villancico empieza *Blas y Antón, zagales únicos*, y el
+    del pliego de Río de Janeiro, *De la redención del hombre*.
+
+El pliego de Lisboa refuerza además la idea de que el modelo es el romance. Su villancico de la misa, *Es Amor un fuego,
+Niño*, es la versión a lo divino de *Es amor un vivo fuego*, el tono que sigue al nuestro en el Cancionero
+Poético-Musical Hispánico de Lisboa (n.º 55). Aquí la adaptación deja una huella clara: los *celos* del tono, que hacen
+de abanico del fuego, se cambian por *suspiros* en la primera copla, pero permanecen en el estribillo (*que de celos y
+amor / me siento abrasar*), donde no convienen al Niño. La capilla real habría vuelto así a lo divino, en dos Navidades
+seguidas, dos tonos contiguos de ese cancionero.
+
+El villancico de 1678, con su misma letra a lo divino, volvió a cantarse en la catedral de Coimbra en la Navidad de
+1689.[^4]
+
+[^4]: *Villancicos que se cantaram na See do illustrissimo senhor Dom Ioam de Mello, Bispo Conde. Nas matinas, & festa
+    do Natal de 1689*, Coimbra, Manoel Rodrigues de Almeyda, 1689, segundo nocturno, villancico V.
+
 ## La música
 
 Cada uno de los tres primeros versos es una frase con su propia cadencia. El primero, con
