@@ -53,6 +53,41 @@ son casi siempre igualmente válidas, a menudo el mismo acorde en distinta posic
 dos guiones choca con las voces son alteraciones omitidas o deslices de una posición en el pentagrama, y en cada caso la
 lectura del otro testimonio permite corregirlos.
 
+## Difusión y pervivencia
+
+La letra se cantó también con otra música. El Cancionero de El Escorial (E-E 173-12-15, n.º 48) trae las coplas 1ª, 2ª y
+4ª, sin el estribillo, en un tono anónimo a 4. De esta pieza solo queda el tiple 1º (f. 35r): el cuadernillo del alto
+está perdido, y en los del tiple 2º, el tenor y el acompañamiento, que sí se conservan, falta la hoja que le
+correspondía. El texto coincide con el de Miranda salvo en una palabra: lo que los deseos encuentran siempre son *los
+males*, y no *los bienes*, con lo que se pierde el contraste con los *peligros* del verso siguiente.
+
+La letra tiene además una versión a lo divino en los villancicos que se cantaron en la Navidad de 1665 en la capilla de
+D. Afonso VI, el rey que tenía a Fray Felipe como maestro de su Real Cámara desde 1661.[^2] El estribillo solo difiere
+en una palabra, *Cuando los desvelos / son tan divinos*, y en el romance los desvelos son los del Niño, enamorado de
+*una ingrata*, el alma.
+
+[^2]: *Villancicos que se cantarão na Capella do muito alto, & poderoso rey D. Affonso VJ. nosso senhor. Nas matinas, e
+    festa do Natal*, Lisboa, Henrique Valente de Oliveira, 1665, *Missa*, villancico IX.
+
+![Villancico IX del pliego de la capilla de D. Afonso VI, 1665](assets/49_villancicos_capella_real_1665.jpg)
+
+Las cuatro primeras coplas del villancico se corresponden en el mismo orden con las del tono, unas más de cerca que
+otras. La tercera tiene casi el mismo arranque, pero el *ay* no es en ella un delito, sino una prueba de amor:
+
+> ¿Qué importa que de las penas\
+> se retiren los alivios,\
+> si tenéis gloria en la pena\
+> y hasta en el *ay* sois más fino?
+
+La quinta ocupa el lugar de la copla que solo transmite el manuscrito de Múnich, y termina como ella, *porque sabe que
+sois mío*. El villancico pone además las coplas antes del estribillo, como Múnich y el CPMHL.
+
+Lo más probable es que el villancico rehaga la letra profana, y no al contrario. En el tono los deseos son el asunto del
+estribillo y también los destinatarios de las coplas, mientras que el romance del villancico se dirige al Niño y solo
+nombra los *desvelos* en su primer verso, en el mismo lugar que los *deseos* del tono. En la segunda copla, además, unos
+*suspiros* ocupan el puesto de los *incendios*, y se pierde la imagen que los unía al *sacrificio*. De ser así, el
+modelo incluía la copla de Múnich, y la letra circulaba en Lisboa antes de la Navidad de 1665.
+
 ## La música
 
 El estribillo se organiza en tres grandes bloques, uno por cada idea del texto. *Cuando los deseos son tan divinos* (cc.
