@@ -59,7 +59,7 @@ La atribución es verosímil. Fonseca Soares es también el poeta de los tonos 6
 propio Fray Felipe, y el romance del tono 40 está en el mismo folio 219 del ms. 351. Queda por consultar el texto de los
 dos códices, y con él saber cuántas de las seis coplas traen y si conocen el estribillo. Se trata además de una
 atribución que pide cautela, porque el ms. 350 copia los poemas sin nombre de autor[^3] y porque a nombre de Fonseca
-Soares circularon romances que otras fuentes dan a otros poetas, como los de los tonos 7 y 65.
+Soares circularon romances que otras fuentes dan a otros poetas, como el del tono 7.
 
 [^3]: Pontes, *Bibliografia*, p. XI.
 

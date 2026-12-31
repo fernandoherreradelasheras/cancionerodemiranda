@@ -24,6 +24,15 @@ verso de Don Francisco de Borja, Principe de Esquilache* publicadas en Amberes e
 agrupadas de tres en tres, y el estribillo tras cada grupo. El tono toma las cinco primeras y el estribillo, sin la
 agrupación de tres en tres.
 
+Maria de Lourdes Belchior Pontes recoge entre los romances castellanos de António da Fonseca Soares (Frei António das
+Chagas) uno con los mismos dos primeros versos, copiado en P-Cug ms. 384 (f. 233), un códice titulado *Divinos e Humanos
+versos do Fonseca*.[^1] La bibliografía solo da esos dos versos y el manuscrito no se ha podido consultar todavía, de
+modo que queda por comprobar si es el romance de Esquilache u otro distinto con el mismo comienzo, como los dos que
+empiezan *Deseos de un imposible* (tono 36).
+
+[^1]: Maria de Lourdes Belchior Pontes, *Bibliografia de António da Fonseca Soares (Frei António das Chagas)*, Lisboa,
+    Centro de Estudos Filológicos, 1950, romances castellanos, n.º 23; el título del códice, en la p. X.
+
 ## Otras versiones musicales
 
 Existe otro tono con este mismo romance compuesto por el **Marqués de Cábrega**, un solo humano que pone música a las
@@ -32,15 +41,15 @@ Catalunya traen esas cuatro coplas en el mismo orden y encadenan la cuarta con l
 cuidados* recibe la oración principal que no tiene en el impreso ni en el Cancionero de Miranda, donde queda como
 exclamación suelta: *lloro ausente y muero libre, / no digo que a verme vuelvas*. Se conservan tres copias diferentes:
 
-* Manuscrito E-Bbc M 1637-II/13 de la Biblioteca de Catalunya procedente de la Colegiata de Verdú[^1]
+* Manuscrito E-Bbc M 1637-II/13 de la Biblioteca de Catalunya procedente de la Colegiata de Verdú[^2]
 * Manuscrito E-Bbc M 738/5 de la Biblioteca de Catalunya procedente de la colección de Joan Carreras i Dagas
-* Folio 112 del manuscrito Gayangos-Barbieri E-Mn MSS/13622 de la Biblioteca Nacional de España[^2]
+* Folio 112 del manuscrito Gayangos-Barbieri E-Mn MSS/13622 de la Biblioteca Nacional de España[^3]
 
-[^1]: Esta fuente fue utilizada por Lola Josa y Mariano Lambea para la edición del tono incluída en "Todo es amor.
+[^2]: Esta fuente fue utilizada por Lola Josa y Mariano Lambea para la edición del tono incluída en "Todo es amor.
 Manojuelo Poético-Musical de Barcelona", 2013. El texto y la partitura de esta edición están disponibles libremente en
 [https://digital.csic.es/handle/10261/138298/](https://digital.csic.es/handle/10261/138298/)
 
-[^2]: Copia digital disponible en
+[^3]: Copia digital disponible en
 [http://bdh-rd.bne.es/viewer.vm?id=0000129924](http://bdh-rd.bne.es/viewer.vm?id=0000129924)
 
 El cartapacio P-Cug MM 54 de la Biblioteca Geral da Universidade de Coimbra incluye un tono a tres voces con el incipit

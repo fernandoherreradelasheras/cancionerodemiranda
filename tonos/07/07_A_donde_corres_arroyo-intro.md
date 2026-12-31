@@ -55,8 +55,7 @@ dueños de lo ajeno, según dice haber comprobado al cotejar *muytos manuscritos
 más fiable la atribución a Fonseca Soares, a cuyo nombre están P-Lant PT/TT/MSLIV/1726 y P-Ln COD. 13092. Maria de
 Lourdes Belchior Pontes lo recoge entre sus romances castellanos y remite además a varios manuscritos de Coimbra y a
 otros de la Biblioteca Nacional de Portugal.[^6] Dos de los de Coimbra, P-Cug ms. 351 y P-Cug ms. 384, llevan en el
-título el nombre de Fonseca,[^7] aunque eso no garantiza que todo lo que contienen sea suyo: P-Cug ms. 384 trae también
-el romance del tono 65, que es de Esquilache.
+título el nombre de Fonseca,[^7] aunque eso no garantiza que todo lo que contienen sea suyo.
 
 [^5]: *A Fenis renascida, ou obras poeticas dos melhores engenhos portuguezes*, II, Lisboa Occidental, Joseph Lopes
     Ferreyra, 1717, p. 136.
