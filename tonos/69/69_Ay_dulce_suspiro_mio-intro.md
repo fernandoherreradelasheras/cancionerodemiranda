@@ -44,8 +44,12 @@ que las veces que tú vas\
 hallarme do le envío.
 
 Los demás testimonios se apartan sobre todo en el tercer verso: *que verme donde tú vas* en el Cancionero de Medinaceli,
-*que cuando de mí te vas* en Silvestre y *que las veces que a Dios vas* en López de Úbeda. La canción de Silvestre dice
-así:[^silvestre]
+*que cuando de mí te vas* en Silvestre, *que las veces que a Dios vas* en López de Úbeda y *que, como de mí te vas* en
+un manuscrito de la Biblioteca Nacional que recoge Cejador.[^cejador] La canción de Silvestre dice así:[^silvestre]
+
+[^cejador]: CEJADOR Y FRAUCA, Julio: *La verdadera poesía castellana. Floresta de la antigua lírica popular*, t. I, n.º
+    678, p. 193. Toma la redondilla, que empieza *¡Ay dulce suspiro mío!*, de un manuscrito que cita solo por el título,
+    *De caminar a la perfección religiosa*.
 
 Dulce suspiro mío,\
 no quisiera dicha más\
@@ -67,12 +71,30 @@ que hallarme donde te envío.
     quisiera dicha más / que las veces que a Dios vas / hallarme donde te envío*.
 
 [^silvestre]: La copla coincide con la que Querol toma de *Poesías de Gregorio Silvestre*, ed. de A. Marín Ocete,
-    Granada, 1938. El primer verso de la cabeza, *Dulce suspiro mío*, tiene siete sílabas; los demás testimonios traen
-    *¡Oh, dulce suspiro mío!*.
+    Granada, 1938. El primer verso de la cabeza, *Dulce suspiro mío*, tiene siete sílabas; los demás testimonios lo
+    completan con *¡Oh!* o con *¡Ay!*.
 
-Todos estos testimonios riman *más* con *vas*. La forma del tono, con *mí* y *ti* en los versos centrales, se encuentra
-fuera del Cancionero de Miranda en las *Obras poéticas líricas* de Eugenio Gerardo Lobo (1738), bajo el epígrafe
-«Redondilla que le dio una dama para glosar».[^lobo] Se transcribe aquí con ortografía y puntuación modernizadas:
+Todos estos testimonios riman *más* con *vas*, y en todos los que traen el último verso es el amante quien quiere
+*hallarse* donde envía el suspiro. Conserva las rimas, pero no ese final, un mote copiado en las *Flores de poesia de
+diuerssos autores* de la Biblioteca Geral de la Universidade de Coimbra (P-Cug ms. 1080, f. 26v):[^coimbra]
+
+¡Ay!, dulce suspiro mío,\
+no quisiera de ti más\
+que, cuando de mí te vas,\
+hallarte donde te envío.
+
+[^coimbra]: *Catálogo de manuscritos* de la Biblioteca da Universidade de Coimbra, publicado con su *Boletim*, códice
+    1080, p. 212. No se ha consultado el manuscrito. Los versos se toman del catálogo, que lee *Ay dulce suspiro mio /
+    no quisiera de ti mâs / q̃ quando de mi te uaz / hallarte donde te embio*, y se transcriben con ortografía y
+    puntuación modernizadas.
+
+El *¡Ay!* inicial, *de ti* y *hallarte* son también las lecturas del tono. Al mote le sigue en el manuscrito una glosa
+de Fernão Correa, de la que el catálogo solo da el primer verso, *Suspiro que vas al cielo*, ajeno a las coplas del
+tono.
+
+La forma del tono, con *mí* y *ti* en los versos centrales, se encuentra fuera del Cancionero de Miranda en las *Obras
+poéticas líricas* de Eugenio Gerardo Lobo (1738), bajo el epígrafe «Redondilla que le dio una dama para glosar».[^lobo]
+Se transcribe aquí con ortografía y puntuación modernizadas:
 
 ¡Ay!, dulce suspiro mío,\
 cuando te apartas de mí,\
@@ -87,16 +109,18 @@ La glosa de Lobo es distinta de las coplas del tono. El epígrafe presenta la re
 glosar, por lo que no debe confundirse la autoría de la glosa con la de su cabeza. La coincidencia entre el tono y la
 redondilla de Lobo es casi completa. Solo cambia el último verso, que en el tono trae *a do* donde Lobo dice *donde* (la
 forma *do* está ya en el *hallarme do le envío* de Belém), y *hallarte* por *hallarme*. Esta segunda variante afecta al
-sentido: *hallarme donde te envío*, como en toda la tradición anterior, expresa el deseo del amante de encontrarse en el
-lugar al que manda el suspiro; *hallarte a do te envío* expresa el deseo de encontrar allí al propio suspiro. Se
-conserva la lectura *hallarte* del tono, sin corregirla por comparación con los testimonios poéticos.
+sentido: *hallarme donde te envío*, como en Silvestre, expresa el deseo del amante de encontrarse en el lugar al que
+manda el suspiro; *hallarte a do te envío* expresa el deseo de encontrar allí al propio suspiro. El mote de Coimbra, que
+trae la misma lectura, hace pensar que *hallarte* no es una errata del tono, sino una variante que circuló con la
+redondilla.
 
 Lobo, nacido en 1679, ofrece un testimonio dieciochesco de la pervivencia de esta tradición. La edición de *Selva de las
 musas* impresa en Cádiz en 1717 se anuncia en su portada como reimpresión; el estudio de Javier Álvarez Amo sitúa
 ediciones de sus obras escogidas desde 1714.[^lobo-ediciones] En cualquier caso, la fecha de impresión no excluye una
 circulación manuscrita anterior. Las coincidencias permiten relacionar el tono y la redondilla glosada por Lobo, pero no
 bastan para establecer una dependencia directa entre ellos. Cabe pensar en una reelaboración de la cabeza antigua que
-circuló después con independencia de ella.
+circuló después con independencia de ella. El mote de Coimbra, que une las rimas antiguas con las lecturas *de ti* y
+*hallarte*, podría representar un estado intermedio.
 
 [^lobo-ediciones]: Véanse la introducción de Javier Álvarez Amo a su edición de las *Obras poéticas líricas* (op. cit.)
     y la descripción bibliográfica que incluye de la edición de 1717.
