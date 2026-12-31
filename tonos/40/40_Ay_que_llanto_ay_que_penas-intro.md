@@ -21,6 +21,12 @@ El poema está recogido en el manuscrito de la Biblioteca de Ajuda 49-III-79 (f.
 una estrofa en cuarto lugar ausente en nuestro tono (_no es mucho que a lo insensible / de sus tristezas se venza, / si,
 ella lo vence todo, no resiste a sus tristezas_) y coloca el estribillo (que aparece titulado como tal) tras las coplas.
 
+Maria de Lourdes Belchior Pontes señala otra copia, que no se ha podido cotejar para esta edición, en P-Cug ms. 351 (f.
+219).[^1] En ese mismo folio sitúa el romance del tono 60, *Deidad que divina enseñas*.
+
+[^1]: Maria de Lourdes Belchior Pontes, *Bibliografia de António da Fonseca Soares (Frei António das Chagas)*, Lisboa,
+    Centro de Estudos Filológicos, 1950, romances castellanos, n.º 51.
+
 ## La música
 
 Como en el tono 39, el estribillo es mucho más extenso que las coplas, cuarenta y siete compases frente a veintitrés,
